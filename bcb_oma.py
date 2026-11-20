@@ -409,7 +409,9 @@ def fechas_revisadas() -> set[str]:
 def oma_diario(d: date) -> None:
     url_busqueda = f"{SITE}?q=moneda-mercado-diario&field_fecha_omas_value[value][date]={d:%d/%m/%Y}"
     pdfs = enlaces_pdf(get(url_busqueda).text)
-    if d < date.today():                          # hoy puede publicarse más tarde
+    # Se marca como revisado si ya tiene reporte, o si pasaron más de 14 días sin
+    # publicarse (feriado). Así los días recientes sin PDF se vuelven a consultar.
+    if pdfs or d < date.today() - timedelta(days=14):
         with FECHAS_OMA.open("a") as fh:
             fh.write(d.isoformat() + "\n")
     if not pdfs:
@@ -654,8 +656,19 @@ def main() -> None:
                     print(f"{d}: error ({e}); se reintentará en la próxima corrida")
                 time.sleep(1)
             d += timedelta(days=1)
+    elif a.fecha:
+        oma_diario(datetime.strptime(a.fecha, "%Y-%m-%d").date())
     elif not a.solo_subastas:
-        oma_diario(datetime.strptime(a.fecha, "%Y-%m-%d").date() if a.fecha else date.today())
+        # Uso diario: revisa hoy y los días hábiles de las últimas 2 semanas que aún no
+        # tienen reporte (el BCB a veces publica con retraso).
+        revisadas = fechas_revisadas()
+        for k in range(14, -1, -1):
+            d = date.today() - timedelta(days=k)
+            if d.weekday() < 5 and d.isoformat() not in revisadas:
+                try:
+                    oma_diario(d)
+                except Exception as e:  # noqa: BLE001
+                    print(f"{d}: error ({e})")
     if not a.sin_subastas:
         subastas(historico=a.historico)
 

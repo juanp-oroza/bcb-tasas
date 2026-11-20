@@ -201,9 +201,16 @@ def main() -> None:
             procesar(d)
             time.sleep(1)  # cortesía con el servidor del BCB
             d += timedelta(days=1)
+    elif a.fecha:
+        procesar(datetime.strptime(a.fecha, "%Y-%m-%d").date())
     else:
-        d = datetime.strptime(a.fecha, "%Y-%m-%d").date() if a.fecha else date.today()
-        procesar(d)
+        # Uso diario: hoy y los días hábiles de las últimas 3 semanas que aún no están
+        # en el CSV (el BCB suele subir estos PDF con varios días de retraso).
+        hechas = set(pd.read_csv(CSV)["fecha"]) if CSV.exists() else set()
+        for k in range(21, -1, -1):
+            d = date.today() - timedelta(days=k)
+            if d.weekday() < 5 and d.isoformat() not in hechas:
+                procesar(d)
 
 
 if __name__ == "__main__":
