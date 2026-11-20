@@ -1,0 +1,31 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+RESULTADOS DE SUBASTA BONOS DEL TGN-C 30 / 2019 24/07/2019
+(en miles) Pág 1 de 1
+Monto Monto Motivo de
+Emisor T.R.
+Demandado Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 20.000 Plazo: 3640días / 10años
+Serie: BTNC05201930 TRN: 3,20 %
+20.000 C 3,2000 % 20.000
+* 20.000 3,2000 % 20.000
+Monto Ofertado: 60.000 Plazo: 5460días / 15años
+Serie: BTNC07801930 TRN: 3,60 %
+60.000 C 3,6000 % 60.000
+* 60.000 3,6000 % 60.000
+Monto Ofertado: 200.000 Plazo: 7280días / 20años
+Serie: BTNC10401930 TRN: 3,80 %
+100.000 C 3,8000 % 100.000
+* 100.000 3,8000 % 100.000
+Monto Ofertado: 120.000 Plazo: 18200días / 50años
+Serie: BTNC26001930 TRN: 4,10 %
+20.000 C 4,1000 % 20.000
+* 20.000 4,1000 % 20.000
+* Tasas promedio ponderado de adjudicación.
+Motivo de rechazo:
+DPM = Decisión de política monetaria D = BCB
+DPF = Decisión de política fiscal C = TGN
+Sistema de Subasta Electrónica

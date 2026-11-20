@@ -1,0 +1,5 @@
+# PDF originales: pesan mucho; el texto extraído (data/txt) sí se sube
+data/pdf/
+__pycache__/
+*.pyc
+.venv/

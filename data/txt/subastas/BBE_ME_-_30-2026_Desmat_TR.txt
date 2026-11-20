@@ -1,0 +1,30 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA BONOS BCB 30 / 2026
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+DóLARES AMERICANOS
+Cantidad Ofertada: 10.000 Plazo: 1820días / 5 años
+Serie: BBE002602630 TRN: 4,33 %
+10.000 BCB 4,3320 10.000
+1) 10.000 4,3320 10.000
+Cantidad Ofertada: 10.000 Plazo: 2184días / 6 años
+Serie: BBE003122630 TRN: 4,39 %
+10.000 BCB 4,3946 10.000
+1) 10.000 4,3946 10.000
+Cantidad Ofertada: 10.000 Plazo: 2548días / 7 años
+Serie: BBE003642630 TRN: 4,46 %
+10.000 BCB 4,4582 10.000
+1) 10.000 4,4582 10.000
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vgutierrez@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta Fecha:20/07/2026 16:26:30

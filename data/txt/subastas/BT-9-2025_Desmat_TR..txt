@@ -1,0 +1,26 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA BONOS TGN 9 / 2025
+TGN
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+Cantidad Ofertada: 200.000 Plazo: 364días / 1 años
+Serie: BTNC00522509 TRN: 4,50 %
+17.500 TGN 4,5000 17.500
+1) 17.500 4,5000 17.500
+Cantidad Ofertada: 200.000 Plazo: 728días / 2 años
+Serie: BTNC01042509 TRN: 5,30 %
+3.000 TGN 5,3000 3.000
+17.500 TGN 5,3000 17.500
+1) 20.500 5,3000 20.500
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta Fecha:26/02/2025 16:25:52

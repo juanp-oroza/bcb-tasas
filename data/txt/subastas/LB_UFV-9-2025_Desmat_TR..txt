@@ -1,0 +1,58 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS BCB 9 / 2025
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+UNIDAD DE FOMENTO DE VIVIENDA
+Cantidad Ofertada: 10.000 Plazo: 182días / 6 meses
+Serie: LBU000262509
+2.000 BCB -1,8000 -1,8200 -1,7900 2.000
+500 BCB -1,5000 -1,5100 -1,4900 0 DPM
+2.000 BCB 2,1000 2,0800 2,1100 0 DPM
+1) 4.500 -1,8000 -1,8200 -1,7900 2.000
+Cantidad Ofertada: 10.000 Plazo: 273días / 9 meses
+Serie: LBU000392509
+750 BCB -2,5000 -2,5500 -2,4900 750
+3.000 BCB -2,4000 -2,4400 -2,3900 3.000
+2.000 BCB -2,2000 -2,2400 -2,1900 2.000
+750 BCB -2,1000 -2,1300 -2,0900 0 DPM
+3.000 BCB -2,0000 -2,0300 -2,0000 0 DPM
+1.878 BCB -2,0000 -2,0300 -2,0000 0 DPM
+2.000 BCB -1,9000 -1,9300 -1,9000 0 DPM
+750 BCB -1,9000 -1,9300 -1,9000 0 DPM
+500 BCB -1,7500 -1,7700 -1,7500 0 DPM
+1) 14.628 -2,3435 -2,3900 -2,3400 5.750
+Cantidad Ofertada: 15.000 Plazo: 364días / 1 años
+Serie: LBU000522509
+3.000 BCB -3,0000 -3,0900 -3,0000 3.000
+2.863 BCB -3,0000 -3,0900 -3,0000 2.863
+1.000 BCB -3,0000 -3,0900 -3,0000 1.000
+3.000 BCB -2,8000 -2,8800 -2,8000 0 DPM
+3.715 BCB -2,5500 -2,6200 -2,5500 0 DPM
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 1 de 2
+SEOMA-reporteResultadoSubasta Fecha:26/02/2025 16:26:11
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+UNIDAD DE FOMENTO DE VIVIENDA
+3.000 BCB -2,5500 -2,6200 -2,5500 0 DPM
+3.000 BCB -2,4000 -2,4600 -2,4000 0 DPM
+1.000 BCB -2,2500 -2,3000 -2,2500 0 DPM
+500 BCB -1,9000 -1,9400 -1,9000 0 DPM
+1) 21.078 -3,0000 -3,0900 -3,0000 6.863
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 2 de 2
+SEOMA-reporteResultadoSubasta Fecha:26/02/2025 16:26:11

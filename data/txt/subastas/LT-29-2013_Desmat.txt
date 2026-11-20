@@ -1,0 +1,30 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+17/7/2013
+RESULTADO DE SUBASTA LETRAS DEL TESORO 29 / 2013 Pág. 1 de 1
+AGRUPADOS
+(en miles)
+Monto Monto Motivo de Posturas
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo Agrupadas
+Moneda Nacional
+Monto Ofertado: 120,000 Plazo 182días
+Serie LTN000261329
+15,000 99.120 1.7561% 1.7407% 1.7637% 0 PI 1
+* 15,000 00.000 0.0000% 0.0000% 0.0000% 1
+Moneda Nacional
+Monto Ofertado: 200,000 Plazo 273días
+Serie LTN000391329
+15,000 98.631 1.8303% 1.8053% 1.8344% 0 PI 1
+* 15,000 00.000 0.0000% 0.0000% 0.0000% 1
+Moneda Nacional
+Monto Ofertado: 330,000 Plazo 364días
+Serie LTN000521329
+20,000 20,000 D 98.066 1.9505% 1.9127% 1.9503% 20,000 1
+* 20,000 98.066 1.9505% 1.9127% 1.9503% 20,000 1
+Total Final: 50,000 20,000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV

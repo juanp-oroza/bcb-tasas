@@ -1,0 +1,128 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado Abierto Información del 10-11-2025 al 11-11-2025
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+UFV
+Fecha Compra Venta
+11/11/2025 6,86 6,96 2,96526
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+OfertaVigente del 07/11/2025 al 11/11/2025
+Valor Emisor Plazo (días) p P ro e t r e io cc d i o ó n d e (a) Ca d n i t s id p a o d n i d b e le v s a l ( o b r ) es TR (%)
+LB-MN BCB 182 - 195.926 8,4403
+LR-MN BCB 273 91 450.000 8,8000
+LR-MN BCB 364 91 396.724 9,1500
+BT-MN 9,50% TGN 546 - 236.000 9,5000
+a) En días, corresponde a los títulos con opción de rescate anticipado. El periodo de protección se contabiliza a partir de la fecha de emisión de los valores
+rescatables. Cuando la colocación de estos valores se realice en días posteriores a la fecha de emisión, a través de Mesa de Dinero, el periodo de
+protección se ajustará según el plazo restante que corresponda.
+b) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+B. OPERACIONES DE REPORTO
+Reportos Vigentes al 10/11/2025
+Moneda Saldo al T. Premio Prom. Monto Plaz (d o í a P s r ) om.
+MN 10/11/2025 7,97% 193.141.300,00 42
+Total Vigente 193.141.300,00
+Vencimientos Reportos de11/11/2025
+No hubo vencimientos
+Oferta diaria de Reportos Vigente del 06/11/2025 al 12/11/2025
+Para Valores Públicos y Valores de Emisores Privados (DPF y Bonos Temáticos en MN)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo Tasa de
+Disponib 3 le 0 - a 0 6 p - a 2 r 0 ti 2 r 5 de fecha: Subasta (c) Subasta Mesa (e) Mesa Máximo (días) Valoración (f)
+MN 750.000.000 8,00% 8,29% 8,50% 8,82% 45 9,50%
+c) Tasa vigente del 06/11/2025 al 12/11/2025
+d) TEA referencial calculada para un plazo de 45 días (MN).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa de valoración para valores públicos BCB (9,50%) y TGN (13,00%). Para MN con valores de emisores privados: DPF AAA (15,00%), DPF AA1 (16,00%), DPF AA2 (16,30%), DPF AA3 (17,00%),
+DPF A1(17,70%), DPF A2(18,30%) y Bonos Temáticos AAA (11,25%), AA1 (11,50%), AA2 (11,75%), AA3 (12,00%), A1 (12,25%), A2 (12,50%). Admisión de DPF en MN emitidos hasta el 30/06/2025.
+g) No existe Oferta de Reporto en Moneda Extranjera (ME).
+Tasas para Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (i) ME TEA (h)
+1er 8,20% 8,54% 8,00% 8,32%
+2do 8,50% 8,86% 8,50% 8,86%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES PÚBLICOS EN SUBASTA
+Semana 46/2025
+Miércoles 12/11/2025 Apertura: Hrs. 9:00 am.
+Valor Emisor Cierre p P ro e t r e io c d ci o ó n d e (j ) Moneda ( P d la ía z s o ) Modalidad Cantidad (k)
+LB-MN BCB 09:30 - MN 29 Competitiva 1.000
+LB-MN BCB 09:40 - MN 64 Competitiva 1.000
+LB-MN BCB 09:50 - MN 92 Competitiva 1.000
+LB-MN BCB 10:00 - MN 183 Competitiva 250.000
+LR-MN BCB 10:10 91 MN 274 Competitiva 450.000
+LR-MN BCB 10:20 91 MN 365 Competitiva 500.000
+BT-MN 7,90% TGN 10:00 - MN 2.913 Competitiva 300.000
+BT-MN 8,00% TGN 10:10 - MN 3.277 Competitiva 300.000
+BT-MN 8,10% TGN 10:20 - MN 3.641 Competitiva 250.000
+BT-MN 8,30% TGN 10:30 - MN 5.461 Competitiva 50.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+(k) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II. MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al:
+Mín. Máx. Prom. (**) Plazo Prom. Monto Mín. Máx. Prom. (**) Plazo Prom. Monto
+4-nov - - - - - - - - - -
+5-nov - - - - - - - - - -
+6-nov - - - - - - - - - -
+7-nov - - - - - - - - - -
+10-nov - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio ponderado por monto.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 10/11/2025
+Instrumentos (en M dó o l n a t r o e s n e a g m o e c r i i a c d a o n os) Moneda Instrumentos Emisores 1 - 7 8 T - a 1 s 5 as de rendimie 1 n 6 t o - 2 s 2 egún rango d 2 e 3 p - l a 3 z 0 o en días 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 113.308,03 BEC 4,75% 5,40% 5,40% 3,56%
+Bonos del Banco Central de Bolivia 43.346,90 BGA 5,40%
+Bonos de Largo Plazo 139.290,81 BIS 4,75% 3,50%
+Bonos BCB Prepagables BME 5,40% 3,80%
+DPF
+Bonos Verdes, Sociales y/o Sostenibles BNB 5,50% 5,40% 3,50%
+Bonos del Tesoro FEF 5,50%
+BOB
+Cupones de Bonos FFO 5,40%
+Letras del Tesoro FPR 6,80%
+Depósitos a Plazo Fijo 9.753.637,93 BLP GRB 3,00%
+Letras del Banco Central de Bolivia 1.228.459,33 LBS BCB 3,00%
+Letras BCB Prepagables PGB GRB 3,00%
+Pagarés Bursátiles 29.154,52 VTD PRC 3,00%
+Valores de Contenido Crediticio 13.112,87 BBS BCB -12,00%
+UFV
+Total 11.320.310,39 LBS BCB -12,00%
+Fuente: BBV BBB FIE 1,00%
+USD
+BLP POL 1,00%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 10/11/2025
+Mercado Bursátil
+Prom. Ponderado Tasas
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 4,49% 4,49% 3,50% 6,80%
+MU
+ME
+MY
+MV
+Fuente: BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO
+Plazo EEUU Chile $ (k) Méx MN(j) Libor ($us)
+semanas 10-nov.-2025 Var. (%) Diaria 4-nov.-2025 Var. (%) 10-nov.-2025 Var. (%) Diaria 10-nov.-2025 Var. (%) Diaria
+4 3,95 (0,10%) 4,72 (0,00%) 7,30 (0,00%) 4,96 (0,00%)
+13 3,74 -(0,03%) - 7,23 (0,00%) 4,85 (0,00%)
+26 3,65 -(0,03%) - 7,29 (0,00%) 4,68 (0,00%)
+52 - - - 7,37 (0,00%) 6,04 (0,00%)
+Prime Rate 7 ,00 (0,00%)
+Fed Funds 3,87 (0,00%)
+(j) Mercado Primario
+(k) Tasa equivalente a 2 semanas.
+B. TIPOS DE CAMBIO
+Tipo de Cambio (l) al10-nov.-2025
+Var. (%) Diaria Var. (%) Diaria
+Argentina 1.420,24 (1,16%) México 18,38 -(0,09%)
+Brasil 5,30 -(0,04%) Uruguay 39,77 -(0,01%)
+Chile 938,80 -(7,16%) Reino Unido 0,76 (0,00%)
+Perú 3,37 -(0,01%) Unión Europea 0,87 (0,01%)
+(l) Respecto al dólar

@@ -1,0 +1,20 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+30/8/2017
+RESULTADO DE SUBASTA BONOS DEL TESORO 35 / 2017 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 10,000 Plazo 18200días / 50 años 0.0000%3.9738%
+0.0000%
+Serie BTNC26001735 TRN 4.10 %
+10,000 102.741 3.9738% -0.0542% -0.0535% 0 ER
+* 10,000 0
+* Tasa promedio ponderado de adjudicación
+Motivo de rechazo:
+E = Exceso de demanda D=BCB
+ER = Exceso de Rendimiento C=TGN
+Diseño : NTV

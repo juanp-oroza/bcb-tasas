@@ -1,0 +1,23 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS RESCATABLES BCB 37 / 2024
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+Cantidad Ofertada: 300.000 Plazo: 364días / 1 años
+Serie: LRNR00522437
+50.019 BCB 4,1600 3,9900 4,1600 50.019
+20.841 BCB 4,1600 3,9900 4,1600 20.841
+100.000 BCB 4,1700 4,0000 4,1700 0 DPM
+1) 170.860 4,1600 3,9900 4,1600 70.860
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: jvega@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta Fecha:11/09/2024 14:16:44

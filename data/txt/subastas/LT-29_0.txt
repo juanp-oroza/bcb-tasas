@@ -1,0 +1,48 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+20/7/2011
+RESULTADO DE SUBASTA LETRAS DEL TESORO 29 / 2011 Pág. 1 de 1
+AGRUPADOS
+(en miles)
+Monto Monto Motivo de Posturas
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo Agrupadas
+Moneda Nacional Indexada a la UFV (En UFVs)
+Monto Ofertado: 1,000 Plazo 364días
+Serie LTU000521129
+120 120,000 D 99.999 0.0010% 0.0010% 0.0010% 120 120
+240 240,000 D 99.999 0.0010% 0.0010% 0.0010% 240 240
+264 264,000 D 99.999 0.0010% 0.0010% 0.0010% 264 264
+115 115,000 D 99.999 0.0010% 0.0010% 0.0010% 115 115
+237 237,000 D 99.999 0.0010% 0.0010% 0.0010% 237 237
+204 204,000 D 99.999 0.0010% 0.0010% 0.0010% 204 204
+78 78,000 D 99.999 0.0010% 0.0010% 0.0010% 78 78
+7 7,000 D 99.999 0.0010% 0.0010% 0.0010% 7 7
+72 72,000 D 99.999 0.0010% 0.0010% 0.0010% 72 72
+125 125,000 D 99.999 0.0010% 0.0010% 0.0010% 125 125
+87 87,000 D 99.999 0.0010% 0.0010% 0.0010% 87 87
+52 52,000 D 99.999 0.0010% 0.0010% 0.0010% 52 52
+190 190,000 D 99.999 0.0010% 0.0010% 0.0010% 190 190
+1,000 99.900 0.0990% 0.0989% 0.0990% 0 E 1
+* 1,792,000 99.999 0.0010% 0.0010% 0.0010% 1,791 1,792
+Moneda Nacional
+Monto Ofertado: 65,000 Plazo 91días
+Serie LTN000131129
+1,000 1,000 D 99.843 0.6221% 0.6211% 0.6235% 1,000 1
+1,000 1,000 D 99.840 0.6340% 0.6330% 0.6355% 1,000 1
+* 2,000 99.842 0.6260% 0.6251% 0.6275% 2,000 2
+Moneda Nacional
+Monto Ofertado: 90,000 Plazo 182días
+Serie LTN000261129
+7,000 7,000 D 99.364 1.2661% 1.2580% 1.2700% 7,000 1
+* 7,000 99.364 1.2661% 1.2580% 1.2700% 7,000 1
+Moneda Extranjera
+Monto Ofertado: 100 Plazo 91días
+Serie LTE000131129
+100 100 D 99.955 0.1781% 0.1780% 0.1782% 100 1
+* 100 99.955 0.1781% 0.1780% 0.1782% 100 1
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV

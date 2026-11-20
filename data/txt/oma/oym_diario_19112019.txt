@@ -1,0 +1,146 @@
+Información del 18-11-2019 al 19-11-2019
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+19/11/2019 6,86 6,96 2,32410
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+No existe oferta
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo en días F. Vencimiento
+MN 07/11/2019 3,00 21.814.400,00 43 20/12/2019
+MN 08/11/2019 3,00 590.714,45 24 02/12/2019
+MN 08/11/2019 3,00 60.950.656,84 45 23/12/2019
+MN 08/11/2019 3,25 58.768.802,00 45 23/12/2019
+MN 11/11/2019 3,00 24.727.277,43 45 26/12/2019
+MN 11/11/2019 3,50 55.982.912,34 45 26/12/2019
+MN 11/11/2019 4,00 19.312.940,60 45 26/12/2019
+MN 12/11/2019 3,00 43.974.551,28 45 27/12/2019
+MN 12/11/2019 3,25 49.573.905,47 45 27/12/2019
+MN 13/11/2019 3,00 17.677.513,38 30 13/12/2019
+MN 13/11/2019 3,00 32.130.515,46 33 16/12/2019
+MN 13/11/2019 3,00 26.785.494,42 35 18/12/2019
+MN 13/11/2019 3,00 15.157.010,81 36 19/12/2019
+MN 13/11/2019 3,00 18.417.896,94 44 27/12/2019
+MN 14/11/2019 3,30 101.286.158,13 15 29/11/2019
+MN 14/11/2019 3,00 6.025.584,93 29 13/12/2019
+MN 14/11/2019 3,00 4.727.727,59 33 17/12/2019
+MN 14/11/2019 3,50 66.050.560,00 35 19/12/2019
+MN 14/11/2019 3,00 3.344.439,03 43 27/12/2019
+MN 14/11/2019 3,10 18.565.530,32 43 27/12/2019
+MN 15/11/2019 3,30 103.932.965,49 14 29/11/2019
+MN 15/11/2019 3,21 4.925.830,07 45 30/12/2019
+MN 15/11/2019 3,20 7.698.682,07 42 27/12/2019
+MN 15/11/2019 3,20 15.137.046,28 28 13/12/2019
+MN 15/11/2019 3,10 37.143.052,31 45 30/12/2019
+MN 15/11/2019 3,00 3.101.757,66 42 27/12/2019
+MN 15/11/2019 3,00 13.171.265,32 35 20/12/2019
+MN 15/11/2019 3,00 10.940.052,24 32 17/12/2019
+MN 18/11/2019 3,05 2.048.356,28 45 02/01/2020
+MN 18/11/2019 3,00 10.038.005,55 45 02/01/2020
+MN 18/11/2019 3,00 7.650.200,73 30 18/12/2019
+MN 18/11/2019 3,55 173.989.635,95 45 02/01/2020
+Total Vigente Bs 1.035.641.441,37
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 14/11/2019 al 20/11/2019
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (f) Tasa TEA (f) Plazo (En días) Tasa de
+Disponible desde 7-11-19 Subasta (e) Subasta Mesa (g) Mesa Máximo Valoración (h)
+MN 200.000.000 3,00% 3,04% 3,50% 3,55% 45 8,00%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+e) Tasa vigente del 14/11/2019 al 20/11/2019.
+f) TEA referencial calculada para un plazo de 45 días (MN) y 15 días (ME).
+g) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+h) Tasa utilizada para determinar el Valor de Ida en una operación de reporto. Para MN con valores de emisores privados: DPF AAA (9,50%) y DPF AA1 (10,00%). Para MN-UFV la tasa es 6,00%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 14/11/2019 al 20/11/2019
+Moneda Monto Disponible Tasa TEA (e) Tasa TEA (e) Plazo (En días)
+Semanal Subasta (d) Subasta Mesa (f *) Mesa Máximo
+MN 1.000.000.000,00 3,00% 3,04% 3,50% 3,55% 45
+ME 25.000.000,00 4,00% 4,08% 4,50% 4,60% 15
+f) TEA referencial calculada para un plazo de 45 días (MN) y 15 días (ME).
+f *) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+iii. Créditos con garantía del Fondo RAL (i)
+Tramos MN TEA (j) ME TEA (j)
+1er 3,50% 3,56% 5,50% 5,65%
+2do 4,00% 4,08% 6,00% 6,18%
+i) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+j) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 47/2019
+miércoles 20/11/2019 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre pr P o e t r e i c o c d i o ó n d e (j ) Moneda Plazo (En días) Modalidad Cantidad
+LB-MN BCB 09:10 - MN 91 Competitiva 100.000
+BT-MN 3,20% TGN 09:10 - MN 3.640 Competitiva 20.000
+BT-MN 3,60% TGN 09:20 - MN 5.460 Competitiva 60.000
+BT-MN 3,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 4,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 4,10% TGN 09:50 - MN 18.200 Competitiva 120.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+12-nov 6,75% 7,50% 7,30% 10 125.000 2,80% 2,80% 2,80% 5 4.000
+13-nov 5,50% 8,00% 6,42% 6 100.000 - - - - -
+14-nov 8,00% 8,00% 8,00% 6 135.000 - - - - -
+15-nov 8,00% 8,00% 8,00% 7 90.000 2,80% 2,80% 2,80% 3 8.000
+18-nov 8,00% 8,20% 8,05% 4 125.000 2,80% 2,80% 2,80% 4 3.000
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN EL RUEDO DE LA BOLSA BOLIVIANA DE VALORES 18/11/2019
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 763.384,88 BGA 8.30% 8.30%
+Bonos del Banco Central de Bolivia BIS 8.03% 8.30% 8.10%
+Bonos de Largo Plazo 184.372,09 BME 9.00% 8.30% 8.30% 8.10%
+Bonos Municipales BNB 8.30% 8.30%
+Bonos del Tesoro DPF BSO 8.15% 8.30%
+Cupones de Bonos BTB 9.00%
+Depósitos a Plazo Fijo 25.315.148,42 BFO 8.19% 8.10%
+Letras del Banco Central de Bolivia FIE 8.30% 8.36%
+Letras BCB Prepagables FPR 9.00% 7.00%
+Pagarés Bursátiles FSL 9.20% 9.20% 8.80%
+Valores de Contenido Crediticio 344.795,13 BS BNB 7.80%
+Total 26.607.700,53 BSO 8.10%
+Fuente: BBV BBB FEF 7.00%
+FIE 9.00%
+NUT 7.00%
+BLP
+SBC 9.00% 7.83%
+CRP 8.00%
+FUB 8.00%
+VTD PMC 7.00%
+VCR 8.00%
+VTC 7.00%
+DPF BUN 1.00%
+USD
+BLP IOL 0.85%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 18/11/2019
+Mercado Bursátil Mercado Extrabursátil Consolidado
+Prom. Ponderado Tasas Prom. Tasas Prom. Tasas
+Moneda CVT Reporto General Min Max Extrabursátil Min Max General Min Max
+Plazos Hasta 45 Días
+ME 0.98% 0.98% 0.85% 1.00%
+MN 5.50% 8.41% 8.36% 5.50% 9.21%
+MV
+Fuente:BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(m) Libor ($us)
+TIPO DE CAMBIO (e) al18-nov-19
+semanas 18-nov-2019 12-nov-2019 12-nov-2019 18-nov-2019 18-nov-2019
+4 1,57 - - 7,45 1,724 Argentina 59,480 Japón 108,630
+13 1,53 - - 7,46 1,899 Reino Unido 0,771 México 19,296
+26 1,53 - - 7,31 1,919 Brasil 4,201 Perú 3,374
+52 - - - 7,07 1,953 Chile 772,660 Unión Europea 0,9027
+Prime Rate 4,75
+Fed Funds 1,55
+(m) Mercado Secundario. (e) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

@@ -1,0 +1,39 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+23/3/2016
+RESULTADO DE SUBASTA LETRAS RESCATABLES DEL BCB12 / 2016 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 250,000 Plazo 183 días
+Serie LRNR00261612
+120,000 D 99.843 0.3093% 0.3089% 0.3096% 120,000
+120,000 D 99.840 0.3153% 0.3148% 0.3155% 120,000
+4,000 D 99.834 0.3271% 0.3266% 0.3274% 4,000
+3,525 D 99.833 0.3291% 0.3285% 0.3293% 899
+20,000 D 99.833 0.3291% 0.3285% 0.3293% 5,101
+4,000 99.831 0.3330% 0.3325% 0.3333% 0 E
+250,000 99.829 0.3370% 0.3364% 0.3372% 0 E
+4,000 99.829 0.3370% 0.3364% 0.3372% 0 E
+* 525,525 99.841 0.3133% 0.3128% 0.3135% 250,000
+Monto Ofertado: 200,000 Plazo 274 días
+Serie LRNR00391612
+200,000 D 99.734 0.3504% 0.3495% 0.3506% 200,000
+4,000 99.721 0.3676% 0.3666% 0.3678% 0 E
+* 204,000 99.734 0.3504% 0.3495% 0.3506% 200,000
+Monto Ofertado: 150,000 Plazo 365 días
+Serie LRNR00521612
+2,500 D 99.560 0.4359% 0.4340% 0.4359% 2,500
+4,000 D 99.547 0.4488% 0.4468% 0.4488% 3,831
+150,000 D 99.547 0.4488% 0.4468% 0.4488% 143,669
+150,000 99.546 0.4498% 0.4478% 0.4498% 0 E
+4,000 99.545 0.4508% 0.4488% 0.4508% 0 E
+* 310,500 99.547 0.4488% 0.4468% 0.4488% 150,000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV

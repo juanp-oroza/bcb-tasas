@@ -1,0 +1,117 @@
+Al: 12-Jun-2012
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us.11-Jun-2012 Venta Efectiva $us.12-Jun-2012 UFV
+12-Jun-2012 6.86 6.96 0.00 0.00 1.75864
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN - - - - -
+Total Vigente Bs. 0.00
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0.00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 08/06/2012 al 13/06/2012
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 25,000,000.00 4.00% 4.08% 4.50% 4.60% 15 9.00%
+ME 5,000,000.00 4.00% 4.08% 4.50% 4.60% 15 12.50%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME, para colaterales en UFV es 7%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 08/06/2012 al 13/06/2012
+Moneda Saldo Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 125,000,000.00 4.00% 4.08% 4.50% 4.60% 15
+ME 25,000,000.00 4.00% 4.08% 4.50% 4.60% 15
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía en el Fondo RAL
+Tramos MN TEA a) ME TEA a)
+1er 5.50% 5.65% 5.50% 5.65%
+2do 6.00% 6.18% 6.00% 6.18%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+B. SUBASTA PÚBLICA DE VALORES PÚBLICOS Y SERVICIOS DE DEPÓSITOS BANCARIOS
+i. Subasta Electrónica de Valores Públicos de la semana 24/2012
+Miercoles 13/06/12 Apertdura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo Modalidad Cantidad
+LT-MN BCB 09:10 MN 91 Competitiva 90,000
+LT-MN BCB 09:20 MN 182 Competitiva 90,000
+LT-MN BCB 09:30 MN 273 Competitiva 70,000
+LT-MN BCB 09:40 MN 364 Competitiva 100,000
+BT-MN 2,00% BCB 09:50 MN 728 Competitiva 50,000
+BT-MN 2,50% TGN 10:00 MN 1,456 Competitiva 1,000
+BT-MN 2,80% TGN 10:10 MN 2,184 Competitiva 1,000
+BT-MN 3,00% TGN 10:20 MN 2,912 Competitiva 2,000
+BT-MN 3,20% TGN 10:30 MN 3,640 Competitiva 5,000
+BT-MN 3,60% TGN 10:40 MN 5,460 Competitiva 10,000
+BT-MN 3,80% TGN 10:50 MN 7,280 Competitiva 30,000
+BT-MN 4,00% TGN 11:00 MN 10,920 Competitiva 200,000
+(*) Valores en Moneda Nacional indexada a la Unidad de Fomento de Vivienda (UFV).
+ii.Subasta para Servicio Extendido de Depósitos Bancarios (SED-ME)
+No existe oferta para SED-ME
+iii.Subasta para Servicio Restringido de Depósitos Bancarios (SRD-ME)
+No existe oferta para SRD-ME
+iv. Créditos con cargo al Servicio Extendido de Depósitos (SED-ME)
+No existe oferta para SED-ME
+5.50% 7 días
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS CON PLAZO HASTA 30 DÍAS
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+04-Jun 0.50% 0.50% 0.50% 2 15,000 - - - - -
+05-Jun - - - - - 0.50% 0.55% 0.53% 2 5,000
+06-Jun - - - - - - - - - -
+08-Jun 0.50% 0.50% 0.50% 6 30,000 0.50% 0.70% 0.66% 4 4,000
+11-Jun - - - - - - - - - -
+B. OPERACIONES INTERBANCARIAS CON PLAZO MAYOR A 30 DIAS Y OTRAS OPERACIONES (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+04-Jun - - - - - 0.50% 0.50% 0.50% 7 1,000
+05-Jun - - - - - - - - - -
+06-Jun 0.50% 0.50% 0.50% 2 15,000 0.55% 0.55% 0.55% 2 1,000
+08-Jun - - - - - 0.55% 0.55% 0.55% 3 2,000
+11-Jun - - - - - 0.55% 0.50% 0.51% 10 3,194
+(*) Incluye operaciones de Banco Los Andes, Banco Solidario, Mutuales y FFPs
+III.INDICADORES MACROECONOMICOS (En Millones)
+Fecha al: Emisión (*) Reservas (*) Dep. Banc. Dep. No Banc.
+04-Jun 27,895.00 12,470.18 9.475,31 2,007.24
+05-Jun 27,948.52 12,470.74 9.442,51 2,007.83
+06-Jun 28,037.08 12,461.54 9.491,45 2,011.32
+08-Jun 28,163.87 12,696.99 9,571.84 2,011.95
+11-Jun 28,381.18 12.635,33 p) n.d. n.d.
+(n.d.) No disponible
+(p) Dato preliminar
+(*) A partir de fecha 17-09-2010, la Emisión y Reservas se muestran con dos decimales.
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+EFECTIVO TITULOS EFECTIVO TITULOS
+Fecha al:
+MN ME MUFV MN ME MUFV MN ME MUFV MN ME MUFV
+04-Jun 3331.80 80.14 17.89 4.05 -1.66 0.04 2801.04 91.92 20.33 0.34 1.66 0.00
+05-Jun 3191.75 77.70 17.90 -6.84 3.43 -0.01 3191.75 77.70 17.90 -6.84 3.43 -0.01
+06-Jun 3619.85 91.60 17.89 2.79 -0.72 0.02 3405.80 84.65 17.89 -2.02 1.36 0.00
+08-Jun 3863.87 69.55 17.89 4.07 1.31 0.03 3573.83 82.61 17.89 0.70 0.83 0.01
+11-Jun 3660.92 57.31 17.88 -4.94 -1.64 -0.01 3669.14 75.27 17.88 0.86 0.61 0.01
+(p) datos preliminares.
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(m) Libor
+semanas 11-Jun-12 5-Jun-12 5-Jun-12 11-Jun-12 11-Jun-12 TIPO DE CAMBIO (e) al 11/Junio/2012
+4 0.04 - - - 0.241 Argentina 4.488 Japón 79.409
+13 0.08 - - - 0.468 Reino Unido 0.646 México 14.087
+26 0.14 12.12 - 3.82 0.737 Brasil 2.055 Perú 2.684
+36 (*) - 12.35 - - -
+52 - - - - 1.070 Chile 503.613 Unión Europea 0.8011
+104 - 14.20 - - -
+Prime Rate 3.25
+Fed Funds 0.16
+(m) Mercado Secundario (e) Respecto al dólar
+(*) 35 semanas
+ATENTAMENTE
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

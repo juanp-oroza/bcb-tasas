@@ -1,0 +1,34 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+24/10/2007
+RESULTADO DE SUBASTA LETRAS DEL TESORO 43 / 2007 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV (En UFVs)
+Monto Ofertado 100.000 Plazo 364 días
+Serie LTU00520743
+1.000 D 97,770 2,2558% 2,2055% 2,2555% 1.000
+1.000 D 97,770 2,2558% 2,2055% 2,2555% 1.000
+3.000 D 97,770 2,2558% 2,2055% 2,2555% 3.000
+1.247 D 97,769 2,2568% 2,2065% 2,2566% 1.247
+3.000 D 97,769 2,2568% 2,2065% 2,2566% 3.000
+8.000 D 97,769 2,2568% 2,2065% 2,2566% 8.000
+* 17.247 97,769 2,2568% 2,2065% 2,2566% 17.247
+Moneda Nacional
+Monto Ofertado 50.000 Plazo 91 días
+Serie LTN00130743
+4.000 D 98,253 7,0341% 6,9112% 7,2211% 4.000
+6.000 D 98,253 7,0341% 6,9112% 7,2211% 6.000
+* 10.000 98,253 7,0341% 6,9112% 7,2211% 10.000
+Monto Ofertado 120.000 Plazo 364 días
+Serie LTN00520743
+4.500 D 92,084 8,5020% 7,8290% 8,4981% 4.500
+* 4.500 92,084 8,5020% 7,8290% 8,4981% 4.500
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

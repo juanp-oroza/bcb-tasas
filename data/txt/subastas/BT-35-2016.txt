@@ -1,0 +1,42 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+31/8/2016
+RESULTADO DE SUBASTA BONOS DEL TESORO 35 / 2016 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 2,000 Plazo 3640 días / 10 años 0.0000%5.0000%
+0.0000%
+Serie BTNC05201635 TRN 3.20 %
+2,000 100.000 3.2000% 0.0000% 0.0000% 0 PI
+* 2,000 0
+Monto Ofertado: 2,000 Plazo 5460 días / 15 años 0.0000%5.0000%
+0.0000%
+Serie BTNC07801635 TRN 3.60 %
+2,000 100.000 3.6000% 0.0000% 0.0000% 0 PI
+* 2,000 0
+Monto Ofertado: 1,000 Plazo 7280 días / 20 años 0.0000%5.0000%
+0.0000%
+Serie BTNC10401635 TRN 3.80 %
+1,000 100.000 3.8000% 0.0000% 0.0000% 0 PI
+* 1,000 0
+Monto Ofertado: 15,000 Plazo 10920días / 30 años 3.4100%3.4100%
+3.4100%
+Serie BTNC15601635 TRN 4.00 %
+15,000 C 111.089 3.4100% -0.3656% -0.3461% 15,000
+15,000 110.294 3.4495% -0.3394% -0.3225% 0 E
+15,000 110.288 3.4498% -0.3392% -0.3223% 0 E
+* 45,000 111.089 3.4100% -0.3656% -0.3461% 15,000
+Monto Ofertado: 10,000 Plazo 18200días / 50 años 0.0000%3.5900%
+0.0000%
+Serie BTNC26001635 TRN 4.10 %
+10,000 111.865 3.5900% -0.2347% -0.2215% 0 PI
+* 10,000 0
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV

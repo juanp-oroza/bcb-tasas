@@ -1,0 +1,113 @@
+Información del 23-06-2021 al 24-06-2021
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+24/6/2021 6,86 6,96 2,36818
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 25/06/2021 al 29/06/2021
+No existe oferta regular
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo en días F. Vencimiento
+MN 21/05/2021 6,00 23.162.000,00 60 20/07/2021
+MN 28/05/2021 6,00 17.937.600,00 60 27/07/2021
+MN 18/06/2021 6,00 41.518.400,00 6 24/06/2021
+MN 22/06/2021 6,00 33.376.100,00 2 24/06/2021
+Total Vigente 115.994.100,00
+ii. Reportos Excepcionales vigentes
+No existen reportos excepcionales vigentes
+iii. Oferta diaria de Reportos
+Vigente del 24/06/2021 al 30/06/2021
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (e) Tasa TEA (e) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (d) Subasta Mesa (f) Mesa Máximo Valoración (g)
+MN 250.000.000 6,00% 6,15% 6,50% 6,68% 60 11,00%
+ME 5.000.000 6,50% 6,71% 7,00% 7,24% 15 15,00%
+d) Tasa vigente del 24/06/2021 al 30/06/2021.
+e) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+f) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+g) Tasa para determinar el Valor de Ida en una operación de reporto. Para MN con valores de emisores privados: DPF AAA (12,50%) ,DPF AA1 (13,00%), DPF AA2 (13,70%), DPF AA3 (14,60%) y DPF A1(15,70). Para MN-UFV la tasa es 9,00%
+iv. Tasas para Créditos con garantía del Fondo RAL( h)
+Tramos MN TEA (i) ME TEA (i)
+1er 8,00% 8,32% 8,50% 8,86%
+2do 8,50% 8,86% 9,00% 9,41%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 26/2021
+miércoles 30/06/2021 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre pr P o e t r e i c o c d ió o n d e (j ) Moneda Plazo (En días) Modalidad Cantidad de Titulos(k)
+LB-MN BCB 09:10 - MN 91 Competitiva 20.000
+BT-MN 4,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 5,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 5,10% TGN 09:50 - MN 18.200 Competitiva 200.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+(k) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+16-jun - - - - - 1,00% 1,00% 1,00% 14 5.000
+17-jun 6,00% 6,00% 6,00% 12 1.000 - - - - -
+18-jun 5,00% 5,00% 5,00% 7 50.000 1,00% 1,00% 1,00% 7 2.000
+22-jun 5,00% 5,00% 5,00% 7 40.000 - - - -
+23-jun - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 23/06/2021
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 1.679.216,93 BEC 1,70%
+Bonos del Banco Central de Bolivia BGA 1,70% 2,12%
+Bonos de Largo Plazo 56.885,57 BIS 2,39%
+Bonos Municipales BME 2,33% 1,77% 2,50%
+Bonos del Tesoro 252.490,61 BNB 2,49%
+Cupones de Bonos BSO 2,87% 2,40% 2,40%
+Letras del Tesoro DPF BTB 1,70% 170,56%
+Depósitos a Plazo Fijo 21.969.751,73 BUN 1,80%
+Letras del Banco Central de Bolivia FEF 2,50% 2,53%
+Letras BCB Prepagables FF0 1,96% 2,50%
+Pagarés Bursátiles BS FIE 1,85% 1,82%
+Valores de Contenido Crediticio 731.593,96 F PR 8,00%
+Total 24.689.938,80 NFB 1,74%
+Fuente: BBV BIS 3,50%
+BME 3,50%
+BBB
+BNB 2,80% 3,50%
+BTB 3,50%
+BLP POL 3,70%
+BTS TGN 4,70%
+PCI 4,07% 4,20%
+VT D
+PMA 4,00%
+USD DPF FIE 0,50%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 23/06/2021
+}
+Mercado Bursátil
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 2.36% 2.36% 1.70% 8.00%
+MU
+ME 0.50% 0.50% 0.50% 0.50%
+MY
+MV
+Fuente:BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(k) Libor ($us)
+TIPO DE CAMBIO (l) al 23-jun.-2021
+semanas 23-jun.-2021 14-jun.-2021 14-jun.-2021 23-jun.-2021 23-jun.-2021
+4 0,04 - 0,25 4,07 0,092 Argentina 95,533 Japón 111,010
+13 0,04 - 0,39 4,15 0,147 Reino Unido 0,716 México 20,202
+26 0,05 - - 4,46 0,159 Brasil 4,968 Perú 3,980
+52 - - - 4,93 0,244 Chile 735,000 Unión Europea 0,8386
+Prime Rate 3,25
+Fed Funds 0 ,10
+(k) Mercado Secundario. (l) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

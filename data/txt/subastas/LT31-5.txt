@@ -1,0 +1,50 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+31/5/2006
+RESULTADO DE SUBASTA LETRAS DEL TESORO 22 / 2006 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV (En UFVs)
+Monto Ofertado 15.000 Plazo 364 días
+Serie LTU00520622
+15.000 D 97,0100 3,0483% 2,9571% 3,0478% 15.000
+15.000 96,7140 3,3603% 3,2499% 3,3597% 0 E
+15.000 96,6770 3,3994% 3,2865% 3,3988% 0 E
+500 96,3400 3,7573% 3,6198% 3,7565% 0 E
+1.000 96,3100 3,7893% 3,6495% 3,7885% 0 E
+1.000 96,3000 3,7999% 3,6593% 3,7991% 0 E
+3.000 96,3000 3,7999% 3,6593% 3,7991% 0 E
+15.000 96,2990 3,8010% 3,6603% 3,8002% 0 E
+* 65.500 97,0100 3,0483% 2,9571% 3,0478% 15.000
+Moneda Nacional
+Monto Ofertado 10.000 Plazo 91 días
+Serie LTN00130622
+500 D 98,9000 4,4000% 4,3516% 4,4729% 500
+5.000 D 98,8760 4,4971% 4,4466% 4,5733% 5.000
+500 98,7150 5,1497% 5,0835% 5,2496% 0 PI
+* 6.000 98,8780 4,4890% 4,4387% 4,5649% 5.500
+Monto Ofertado 15.000 Plazo 182 días
+Serie LTN00260622
+1.000 D 97,2230 5,6499% 5,4930% 5,7288% 1.000
+1.000 D 97,1750 5,7504% 5,5879% 5,8321% 1.000
+15.000 D 97,1590 5,7839% 5,6196% 5,8666% 13.000
+15.000 97,1510 5,8006% 5,6354% 5,8838% 0 E
+3.000 97,1500 5,8027% 5,6374% 5,8860% 0 E
+500 96,6620 6,8306% 6,6026% 6,9460% 0 E
+* 35.500 97,1640 5,7734% 5,6097% 5,8558% 15.000
+Monto Ofertado 20.000 Plazo 364 días
+Serie LTN00520622
+2.000 D 93,0210 7,4202% 6,9023% 7,4172% 2.000
+1.000 D 93,0010 7,4430% 6,9221% 7,4400% 1.000
+20.000 D 92,9790 7,4682% 6,9438% 7,4652% 17.000
+8.000 92,9610 7,4888% 6,9616% 7,4857% 0 E
+20.000 92,9530 7,4979% 6,9696% 7,4949% 0 E
+* 51.000 92,9840 7,4625% 6,9389% 7,4594% 20.000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

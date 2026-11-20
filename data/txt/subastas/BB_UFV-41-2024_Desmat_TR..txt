@@ -1,0 +1,31 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA BONOS BCB 41 / 2024
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+UNIDAD DE FOMENTO DE VIVIENDA
+Cantidad Ofertada: 60.000 Plazo: 364días / 1 años
+Serie: BBU000522441 TRN: 0,92 %
+6.990 BCB 0,9200 6.990
+1.970 BCB 0,9200 1.970
+3.150 BCB 0,9200 3.150
+3.940 BCB 0,9200 3.940
+11.827 BCB 0,9200 11.827
+3.940 BCB 0,9200 3.940
+1) 31.817 0,9200 31.817
+Cantidad Ofertada: 60.000 Plazo: 728días / 2 años
+Serie: BBU001042441 TRN: 1,40 %
+3.940 BCB 1,4000 3.940
+8.000 BCB 1,4000 8.000
+1) 11.940 1,4000 11.940
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta Fecha:09/10/2024 15:32:10

@@ -1,0 +1,28 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS RESCATABLES BCB 48 / 2025
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+Cantidad Ofertada: 500.000 Plazo: 273días / 9 meses
+Serie: LRNR00392548
+2.500 BCB 8,8000 8,2500 8,8900 2.500
+106.863 BCB 9,0500 8,4700 9,1500 106.863
+1) 109.363 9,0443 8,4600 9,1400 109.363
+Cantidad Ofertada: 550.000 Plazo: 364días / 1 años
+Serie: LRNR00522548
+1.150 BCB 9,1500 8,3800 9,1500 1.150
+109.504 BCB 9,4000 8,5800 9,4000 109.504
+1) 110.654 9,3974 8,5800 9,3900 110.654
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta Fecha:26/11/2025 14:42:11

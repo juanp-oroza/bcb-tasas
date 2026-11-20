@@ -1,0 +1,50 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+13/7/2005
+RESULTADO DE SUBASTA LETRAS DEL TESORO 28 / 2005 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado 10.000 Plazo 91 días
+Serie LTN00130528
+10.000 D 98,5180 5,9511% 5,8629% 6,0847% 10.000
+1.000 98,5060 6,0000% 5,9103% 6,1358% 0 E
+1.000 98,5060 6,0000% 5,9103% 6,1358% 0 E
+1.000 98,5060 6,0000% 5,9103% 6,1358% 0 E
+1.000 98,5040 6,0081% 5,9182% 6,1443% 0 E
+* 14.000 98,5180 5,9511% 5,8629% 6,0847% 10.000
+Monto Ofertado 10.000 Plazo 182 días
+Serie LTN00260528
+10.000 D 96,5910 6,9811% 6,7431% 7,1015% 10.000
+* 10.000 96,5910 6,9811% 6,7431% 7,1015% 10.000
+Monto Ofertado 15.000 Plazo 364 días
+Serie LTNC0520528
+500 C 90,3450 10,5694% 9,5489% 10,5634% 500
+500 C 90,3450 10,5694% 9,5489% 10,5634% 500
+500 C 90,3450 10,5694% 9,5489% 10,5634% 500
+500 C 90,3450 10,5694% 9,5489% 10,5634% 500
+500 C 90,3450 10,5694% 9,5489% 10,5634% 500
+500 C 90,3450 10,5694% 9,5489% 10,5634% 500
+500 C 90,3450 10,5694% 9,5489% 10,5634% 500
+500 C 90,3450 10,5694% 9,5489% 10,5634% 500
+15.000 C 90,2370 10,7004% 9,6557% 10,6943% 11.000
+* 19.000 90,2660 10,6652% 9,6270% 10,6591% 15.000
+Moneda Extranjera
+Monto Ofertado 1.000 Plazo 91 días
+Serie LTE00130528
+100 D 99,2470 3,0015% 2,9789% 3,0353% 83
+100 D 99,2470 3,0015% 2,9789% 3,0353% 83
+1.000 D 99,2470 3,0015% 2,9789% 3,0353% 833
+100 99,2350 3,0497% 3,0264% 3,0846% 0 PI
+* 1.300 99,2470 3,0015% 2,9789% 3,0353% 999
+Monto Ofertado 1.000 Plazo 364 días
+Serie LTEC0520528
+1.000 C 95,9820 4,1402% 3,9738% 4,1393% 1.000
+* 1.000 95,9820 4,1402% 3,9738% 4,1393% 1.000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente

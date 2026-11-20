@@ -1,0 +1,49 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+21/9/2016
+RESULTADO DE SUBASTA BONOS DEL TESORO 38 / 2016 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 5,000 Plazo 3640 días / 10 años 1.2386%1.2386%
+1.2386%
+Serie BTNC05201638 TRN 3.20 %
+5,000 C 118.590 1.2386% -1.8386% -1.6721% 5,000
+5,000 118.587 1.2389% -1.8383% -1.6719% 0 E
+* 10,000 118.590 1.2386% -1.8386% -1.6721% 5,000
+Monto Ofertado: 5,000 Plazo 5460 días / 15 años 1.9000%1.9000%
+1.9000%
+Serie BTNC07801638 TRN 3.60 %
+5,000 C 122.310 1.9000% -1.4710% -1.3191% 5,000
+* 5,000 122.310 1.9000% -1.4710% -1.3191% 5,000
+Monto Ofertado: 10,000 Plazo 7280 días / 20 años 2.9998%2.9998%
+2.9998%
+Serie BTNC10401638 TRN 3.80 %
+10,000 C 112.063 2.9998% -0.5965% -0.5616% 10,000
+10,000 112.061 2.9999% -0.5964% -0.5615% 0 E
+10,000 112.061 2.9999% -0.5964% -0.5615% 0 E
+10,000 112.061 2.9999% -0.5964% -0.5615% 0 E
+10,000 112.061 2.9999% -0.5964% -0.5615% 0 E
+* 50,000 112.063 2.9998% -0.5965% -0.5616% 10,000
+Monto Ofertado: 50,000 Plazo 10920días / 30 años 3.3946%3.3946%
+3.3946%
+Serie BTNC15601638 TRN 4.00 %
+50,000 C 111.402 3.3946% -0.3759% -0.3553% 50,000
+50,000 111.301 3.3995% -0.3726% -0.3523% 0 E
+50,000 111.200 3.4045% -0.3692% -0.3494% 0 E
+50,000 111.160 3.4065% -0.3679% -0.3482% 0 E
+50,000 111.150 3.4070% -0.3676% -0.3479% 0 E
+* 250,000 111.402 3.3946% -0.3759% -0.3553% 50,000
+Monto Ofertado: 5,000 Plazo 18200días / 50 años 2.6900%2.6900%
+2.6900%
+Serie BTNC26001638 TRN 4.10 %
+5,000 C 138.854 2.6900% -0.7685% -0.6472% 5,000
+* 5,000 138.854 2.6900% -0.7685% -0.6472% 5,000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV

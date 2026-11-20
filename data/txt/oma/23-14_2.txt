@@ -1,0 +1,132 @@
+Al: 23-abr-2014
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us.22-abr-2014 Venta Efectiva $us.23-abr-2014 UFV
+23-abr-2014 6,86 6,96 0,00 0,00 1,93661
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 03/04/2014 al 09/05/2014
+Título Moneda Plazo (D R í e a s s t ) a nte Cantidad de Valores TD TR TEA P U % **
+CD (1) MN 344 2.099.000 4,4958% 4,6976% 4,7025% 95,704
+(1) En cumplimiento a las determinaciones del Acta de Directorio N° 017/2014, la oferta esta exclusivamente a las Entidades que Administra los fondos del Sistema Integral de Pensiones y las Entidades Aseguradoras y Reaseguradoras.
+** El precio unitario esta calculado para el día miércoles 23-04-2014
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN 10/04/2014 5,00 56.339.415,52 14 24/04/2014
+MN 10/04/2014 5,00 54.350.309,29 15 25/04/2014
+MN 11/04/2017 5,00 17.133.423,94 13 24/04/2014
+MN 11/04/2014 5,00 9.406.079,55 14 25/04/2014
+MN 15/04/2014 5,00 38.751.369,64 14 29/04/2014
+MN 15/04/2014 5,00 40.076.153,52 15 30/04/2014
+MN 16/04/2014 5,00 42.308.441,85 12 28/04/2014
+MN 16/04/2014 5,00 36.840.789,60 13 29/04/2014
+MN 17/04/2014 5,00 55.472.635,84 11 28/04/2014
+MN 17/04/2014 5,00 51.731.518,54 15 02/05/2014
+MN 21/04/2014 5,00 63.007.808,50 14 05/05/2014
+MN 21/04/2014 5,00 71.016.281,12 15 06/05/2014
+MN 22/04/2014 5,00 69.448.126,37 15 07/05/2014
+MN 23/04/2014 5,00 67.214.518,33 15 08/05/2014
+Total Vigente Bs 673.096.871,61
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0,00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 17/04/2014 al 23/04/2014
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 76.903.128 5,00% 5,12% 5,50% 5,65% 15 10,00%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME, para colaterales en UFV es 8.00%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 17/04/2014 al 23/04/2014
+Moneda Saldo Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 76.903.128,39 5,00% 5,12% 5,50% 5,65% 15
+ME 25.000.000 4,00% 4,08% 4,50% 4,60% 15
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía del Fondo RAL (1)
+Tramos MN TEA a) ME TEA a)
+1er 6,50% 6,71% 5,50% 5,65%
+2do 7,00% 7,25% 6,00% 6,18%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+C. SUBASTA PÚBLICA DE VALORES PÚBLICOS Y SERVICIOS DE DEPÓSITOS BANCARIOS
+i. Subasta Electrónica de Valores Públicos de la semana 17/2014
+miércoles 23/04/14 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo Modalidad Cantidad
+LT-MN BCB 09:10 MN 91 Competitiva 100.000
+LT-MN BCB 09:20 MN 182 Competitiva 150.000
+LT-MN BCB 09:30 MN 273 Competitiva 290.000
+LT-MN BCB 09:40 MN 364 Competitiva 500.000
+BT-MN 2,00% BCB 09:50 MN 728 Competitiva 360.000
+BT-MN 2,50% TGN 09:10 MN 1.456 Competitiva 1.000
+BT-MN 2,80% TGN 09:20 MN 2.184 Competitiva 1.000
+BT-MN 3,00% TGN 09:30 MN 2.912 Competitiva 1.000
+BT-MN 3,20% TGN 09:40 MN 3.640 Competitiva 1.000
+BT-MN 3,60% TGN 09:50 MN 5.460 Competitiva 10.000
+BT-MN 3,80% TGN 10:00 MN 7.280 Competitiva 30.000
+BT-MN 4,00% TGN 10:10 MN 10.920 Competitiva 50.000
+BT-MN 4,50% TGN 10:20 MN 18.200 Competitiva 100.000
+No existe oferta para SED-ME
+iii.Subasta para Servicio Restringido de Depósitos Bancarios (SRD-ME)
+No existe oferta para SRD-ME
+iv. Créditos con cargo al Servicio Extendido de Depósitos (SED-ME)
+No existe oferta para SED-ME
+5,50% 7 días
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS CON PLAZO HASTA 30 DÍAS
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+15-abr - - - - - 1,40% 1,40% 1,40% 10 3.000
+16-abr - - - - - 1,40% 1,40% 1,40% 4 7.500
+17-abr - - - - - 1,40% 1,40% 1,40% 7 4.500
+21-abr 4,90% 4,90% 4,90% 18 14.000 1,40% 1,40% 1,40% 7 3.500
+22-abr - - - - - - - - - -
+B. OPERACIONES INTERBANCARIAS CON PLAZO MAYOR A 30 DIAS Y OTRAS OPERACIONES (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+15-abr - - - - - 1,40% 1,40% 1,40% 7 3.000
+16-abr 6,00% 6,00% 6,00% 7 10.000 1,40% 1,40% 1,40% 7 2.500
+17-abr 4,00% 4,00% 4,00% 11 30.000 2,00% 2,00% 2,00% 5 1.000
+21-abr 5,20% 5,20% 5,20% 28 20.000 1,40% 2,00% 1,50% 7 4.000
+22-abr - - - - - 1,40% 2,00% 1,58% 9 4.000
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Banco Los Andes, Banco Solidario, Mutuales y FFPs
+III.INDICADORES MACROECONOMICOS (En Millones)
+Fecha al: Emisión Bs (*) Reservas $us (*) Dep. Banc. $us Dep. No Banc. $us
+15-abr 34.980,46 14.712,34 13.088,13 2.466,06
+16-abr 34.882,37 14.661,94 13.047,32 2.467,52
+17-abr 34.888,11 14.636,34 13.005,80 2.463,51
+21-abr 34.788,36 14.615,58 12.993,34 2.466,80
+22-abr 34.760,19 14.610,31 p) n.d. n.d.
+(n.d.) No disponible
+(p) Dato preliminar
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+EFECTIVO TITULOS EFECTIVO TITULOS
+Fecha al: MN ME MUFV MN ME MUFV MN ME MUFV MN ME MUFV
+15-abr 3.303,40 130,83 -0,17 35,11 7,87 -0,01 3.223,03 153,43 -0,09 10,61 0,20 0,00
+16-abr 3.163,28 129,78 -1,69 11,18 3,28 0,00 3.216,39 150,80 -0,26 10,68 0,54 0,00
+17-abr 2.804,73 125,70 -2,41 10,91 -2,08 0,00 3.175,22 148,29 -0,48 10,70 0,28 0,00
+21-abr 2.856,97 121,68 -0,99 -19,68 -2,35 0,00 3.073,10 141,55 -0,93 8,58 -0,41 0,00
+22-abr 2.565,67 131,46 -1,55 -12,87 -3,44 0,00 2.565,67 131,46 -1,55 -12,87 -3,44 0,00
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 22- E ab E r U -2 U 014 22 A - r a g b r $ - 2 ( 0 *) 14 2 C 2 h - i a l b e r $ - 2 ( 0 * 1 * 4 ) 2 M 2- é a x b M r-2 N 0 (m 14 ) 22-a L b ib r- o 2 r 014 TIPO DE CAMBIO (e) al 21-abril-2014
+4 0,01 - 3,75 - 0,152 Argentina 8,001 Japón 102,609
+13 0,02 27,80 - - 0,229 Reino Unido 0,594 México 13,057
+26 0,05 - - 0,322 Brasil 2,242 Perú 2,784
+36 - - - -
+52 - 29,28 - - 0,548 Chile 562,250 Unión Europea 0,7244
+104 - - - - -
+Prime Rate 3,25
+Fed Funds 0,10
+(m) Mercado Secundario (e) Respecto al dólar
+(*) En Argentina, las TR corresponden: a 13 y 52 semanas
+(**) Chile, la TR corresponde a 4 semanas.
+Atentamente.
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

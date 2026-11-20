@@ -1,0 +1,37 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS BCB 27 / 2025
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+UNIDAD DE FOMENTO DE VIVIENDA
+Cantidad Ofertada: 20.000 Plazo: 182días / 6 meses
+Serie: LBU000262527
+700 BCB -3,2001 -3,2500 -3,1700 700
+20.000 BCB -3,2000 -3,2500 -3,1700 19.300
+1.968 BCB -3,1500 -3,2000 -3,1300 0 DPM
+3.936 BCB -3,1500 -3,2000 -3,1300 0 DPM
+500 BCB -2,5000 -2,5300 -2,4800 0 DPM
+1) 27.104 -3,2000 -3,2500 -3,1700 20.000
+Cantidad Ofertada: 20.000 Plazo: 273días / 9 meses
+Serie: LBU000392527
+6.000 BCB -3,4000 -3,4900 -3,3900 6.000
+500 BCB -3,3000 -3,3800 -3,2900 0 DPM
+1.000 BCB -3,3000 -3,3800 -3,2900 0 DPM
+1.000 BCB -2,8000 -2,8600 -2,7900 0 DPM
+1) 8.500 -3,4000 -3,4900 -3,3900 6.000
+Cantidad Ofertada: 30.000 Plazo: 364días / 1 años
+Serie: LBU000522527
+6.000 BCB -3,6000 -3,7400 -3,6000 6.000
+800 BCB -2,5000 -2,5600 -2,5000 0 DPM
+1) 6.800 -3,6000 -3,7400 -3,6000 6.000
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta Fecha:02/07/2025 14:58:28

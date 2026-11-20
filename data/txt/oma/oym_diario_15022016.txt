@@ -1,0 +1,118 @@
+Información del 12-02-2016 al 15-02-2016
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us. 12-feb-2016 Venta Efectiva $us. 15-feb-2016 UFV
+15-feb-2016 6,86 6,96 0 0 2,10674
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 12/02/2016 al 16/02/2016
+Periodo de Cantidad de valores
+Valor Moneda Plazo Restante (En días) Protección (a) (b) T.D. TR TEA P U % (c)
+LR MN 179 91 120.000 0,0020% 0,0020% 0,0020% 99,999
+LR MN 270 91 150.000 0,0013% 0,0013% 0,0013% 99,999
+LR MN 361 91 200.000 0,0010% 0,0010% 0,0010% 99,999
+BR 2,00% MN 725 91 130.000 - 0,0005% 104,043
+a) En dias, corresponde a los títulos con opción de rescate anticipado. El periodo de protección se contabiliza a partir de la fecha de emisión de los valores rescatables. Cuando la colocación de estos valores se realice en días posteriores a la fecha de emisión, a través de Mesa de Dinero, el periodo de
+protección se ajustará según el plazo restante que corresponda.
+b) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+c) El precio unitario esta calculado para el día lunes 15-02-2016.
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN - - - - -
+Total Vigente Bs 0,00
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0,00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 11/02/2016 al 17/02/2016
+Moneda Saldo Diario Tasa TEA (e) Tasa TEA e) Plazo (En días) Tasa de
+Disponible desde 23-10-14 Subasta (d) Subasta Mesa (f) Mesa Máximo Valoración g)
+MN 600.000.000 2,50% 2,53% 3,00% 3,04% 15 7,50%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+d) Tasa vigente del 11/02/2016 al 17/02/2016
+e) TEA referencial calculada para un plazo de 15 días.
+f) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+¿0 g) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME. Para colaterales en UFV la tasa es 5,50%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 11/02/2016 al 17/02/2016
+Moneda Saldo Disponible Tasa TEA (h) Tasa TEA (h) Plazo (En días)
+Semanal Subasta (*) Subasta Mesa (i) Mesa Máximo
+MN 3.000.000.000 2,50% 2,53% 3,00% 3,04% 15
+ME 25.000.000 4,00% 4,08% 4,50% 4,60% 15
+h) TEA referencial calculada para un plazo de 15 días.
+i) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía del Fondo RAL (j)
+Tramos MN TEA (k) ME TEA (k)
+1er 4,00% 4,08% 5,50% 5,65%
+2do 4,50% 4,60% 6,00% 6,18%
+j) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+k) TEA calculada para un plazo de 7 días.
+c C. DEPÓSITO ESPECIAL DE REGULACIÓN MONETARIA (DERM -3)
+i. Oferta del 11/02/2016 al 26/02/2016
+Oferta agotada en la sesión de fecha 11/02/2016
+D. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 07/2016
+miércoles 17/02/16 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Periodo de (l ) protección Moneda Plazo (En días) Modalidad Cantidad
+LR-MN BCB 09:20 91 MN 182 Competitiva 120.000
+LR-MN BCB 09:30 91 MN 273 Competitiva 150.000
+LR-MN BCB 09:40 91 MN 364 Competitiva 200.000
+BR-MN 2,00% BCB 09:50 91 MN 728 Competitiva 130.000
+BT-MN 2,50% TGN 09:10 - MN 1.456 Competitiva 1.000
+BT-MN 2,80% TGN 09:20 - MN 2.184 Competitiva 1.000
+BT-MN 3,00% TGN 09:30 - MN 2.912 Competitiva 1.000
+BT-MN 3,20% TGN 09:40 - MN 3.640 Competitiva 1.000
+BT-MN 3,60% TGN 09:50 - MN 5.460 Competitiva 1.000
+BT-MN 3,80% TGN 10:00 - MN 7.280 Competitiva 1.000
+BT-MN 4,00% TGN 10:10 - MN 10.920 Competitiva 1.000
+BT-MN 4,10% TGN 10:20 - MN 18.200 Competitiva 10.000
+BT-MN 4,30% TGN 10:30 - MN 36.400 Competitiva 20.000
+(l) En días, corresponde a los títulos con opción de rescate anticipado.
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+04-feb - - - - - - - - - -
+05-feb 1,00% 1,00% 1,00% 10 12.000 - - - - -
+10-feb 1,00% 1,00% 1,00% 15 88.000 0,90% 1,00% 0,99% 8 32.000
+11-feb 1,00% 1,00% 1,00% 8 20.000 - - - - -
+12-feb 1,00% 1,00% 1,00% 10 27.000 - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+III.INDICADORES MACROECONOMICOS (En Millones)
+Fecha al: Em B is s i ón Reservas $us Bancos Múltiples Dep B ó a s n it c o o s s d P e y l m S e is s tema Financ N ie o r B o a ( n $ c u o s s ) BDP SAM
+04-feb 41.396,10 12.763,52 18.712,71 1.021,28 1.196,75 152,11
+05-feb 41.453,46 12.889,62 18.683,05 1.029,58 1.196,57 152,11
+10-feb 41.478,75 12.878,39 18.628,10 1.007,73 1.192,86 152,11
+11-feb 41.507,26 12.924,25 18.564,16 1.032,80 1.190,71 152,11
+12-feb 41.444,60 12.998,74 (p) n.d. n.d. n.d. n.d.
+(n.d.) No disponible
+(p) Dato preliminar
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+Fecha al: EFECTIVO TITULOS EFECTIVO TITULOS
+MN (*) ME MN (*) ME MN (*) ME MN (*) ME
+04-feb 13.625,72 313,10 23,34 3,85 13.355,81 327,41 4,14 -5,88
+05-feb 13.578,68 338,16 11,00 3,67 13.383,67 328,76 5,00 -4,69
+10-feb 13.401,35 347,33 -9,48 3,77 13.381,82 333,60 2,20 -3,65
+11-feb 11.177,95 322,29 -21,00 3,28 13.161,89 332,53 0,15 -3,01
+12-feb 11.468,61 335,62 -12,25 4,45 13.008,05 332,82 -1,02 -2,30
+(n.d.) No disponible
+(p) datos preliminares. #
+A partir de fecha 21-01-2015 los datos del enceje diario y promedio, corresponden al Sistema Financiero. 0
+(*) Incluye cifras de MN-UFV.
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 12- E fe E b U -2 U 016 9-f A e r b g - 2 $ 0 16 9- C fe h b il - e 2 0 $ 1 6 1 M 2 é -f x e b M -2 N 0 ( 1 m 6 ) 12-f L e i b b - o 2 r 016 TIPO DE CAMBIO (e) al12-feb-16
+4 0,24 - - 3,24 0,427 Argentina 14,788 Japón 113,390
+13 0,28 - - 3,38 0,617 Reino Unido 0,689 México 18,900
+26 0,38 - - 3,54 0,858 Brasil 4,000 Perú 3,507
+36 - - - - -
+52 - - - 3,62 1,117 Chile 705,880 Unión Europea 0,8890
+104 - - - - -
+Prime Rate 3 ,50
+Fed Funds 0,38
+(m) Mercado Secundario (e) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

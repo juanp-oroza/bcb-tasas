@@ -1,0 +1,124 @@
+Información de-05-04-2021 al 06-04-2021
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+06/04/2021 6,86 6,96 2,36372
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 01/04/2021 al 06/04/2021
+No existe oferta regular
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo en días F. Vencimiento
+MN 10/02/2021 2,00 2.303.000,00 57 08/04/2021
+MN 12/02/2021 2,00 12.427.200,00 60 13/04/2021
+MN 18/02/2021 3,00 55.781.200,00 60 19/04/2021
+MN 19/02/2021 3,00 27.618.500,00 60 20/04/2021
+MN 22/02/2021 3,00 43.452.700,00 60 23/04/2021
+MN 08/03/2021 3,00 18.228.400,00 60 07/05/2021
+MN 12/03/2021 4,00 9.557.800,00 60 11/05/2021
+MN 15/03/2021 4,00 12.387.000,00 60 14/05/2021
+MN 22/03/2021 4,00 10.499.000,00 60 21/05/2021
+MN 30/03/2021 4,00 9.847.600,00 58 27/05/2021
+Total Vigente 202.102.400,00
+ii. Reportos Excepcionales vigentes
+Moneda F. Operación T P . r P o r m em ed io io % Monto *) Plazo en días F. Vencimiento
+MN Ent. No Bancarias 07/01/2021 0,20 9.297.743,90 90 07/04/2021
+MN Ent. No Bancarias 14/01/2021 0,50 72.330.091,66 90 14/04/2021
+MN Ent. No Bancarias 21/01/2021 0,48 24.824.110,94 90 21/04/2021
+MN Ent. No Bancarias 28/01/2021 0,50 4.281.573,12 90 28/04/2021
+Total Vigente 110.733.519,62
+iii. Oferta diaria de Reportos
+Vigente del 01/04/2021 al 07/04/2021
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (e) Tasa TEA (e) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (d) Subasta Mesa (f) Mesa Máximo Valoración (g)
+MN 250.000.000 5,00% 5,11% 5,50% 5,63% 60 10,00%
+ME 5.000.000 5,50% 5,65% 6,00% 6,18% 15 14,00%
+d) Tasa vigente del 01/04/2021 al 07/04/2021.
+e) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+f) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+g) Tasa para determinar el Valor de Ida en una operación de reporto. Para MN con valores de emisores privados: DPF AAA (11,50%) ,DPF AA1 (12,00%), DPF AA2 (12,70%), DPF AA3 (13,60%) y DPF A1(14,70). Para MN-UFV la tasa es 8,00%
+iv. Tasas para Créditos con garantía del Fondo RAL( h)
+Tramos MN TEA (i) ME TEA (i)
+1er 7,00% 7,25% 7,50% 7,78%
+2do 7,50% 7,78% 8,00% 8,32%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 14/2021
+miércoles 07/04/2021 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre pr P o e t r e i c o c d ió o n d e (j ) Moneda Plazo (En días) Modalidad Cantidad de Titulos(k)
+LB-MN BCB 09:10 - MN 91 Competitiva 20.000
+BT-MN 4,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 5,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 5,10% TGN 09:50 - MN 18.200 Competitiva 200.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+(k) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+29-mar - - - - - - - - - -
+30-mar 6.00% 6.00% 6.00% 17 70.000 - - - - -
+31-mar 6.00% 6.00% 6.00% 13 50.000 - - - - -
+01-abr 6.00% 7,00% 6,13% 12 94.000 - - - - -
+05-abr 6.00% 6.00% 6.00% 9 75.000 - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 05/04/2021
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 1.929.302,84 BEC 1.10%
+Bonos del Banco Central de Bolivia BGA 1.66%
+Bonos de Largo Plazo 686.366,00 BIS 1.10% 1.10%
+Bonos Municipales BSO 1.39%
+Bonos del Tesoro 2.637.604,00 DPF BTB 1.10% 1.10%
+Cupones de Bonos 509.100,26 BUN 1.60%
+Letras del Tesoro FEF 1.10%
+Depósitos a Plazo Fijo 18.049.886,85 FFO 1.10%
+Letras del Banco Central de Bolivia BS FIE 3.45% 1.10% 1.10% 1.17%
+Letras BCB Prepagables BME 3.50% 3.50%
+Pagarés Bursátiles BNB 3.50% 1.90%
+BBB
+Valores de Contenido Crediticio 72.762,54 FFO 3.75%
+Total 23.885.022,49 FIE 3.19%
+Fuente: BBV NIB 3.00% 3.50%
+BLP
+NUT 2.80%
+BTS TGN 5.00% 5.50%
+CUP TGN 5.50% 5.50%
+-2.637.604,00 VTD PMC 2.80%
+UFV DPF FFO 2.50%
+BUN BUN 0.60%
+USD
+BBB BNB 0.30%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 05/04/2021
+}
+Mercado Bursátil
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 1.73% 1.73% 1.10% 3.50%
+MU 2.50% 2.50% 2.50% 2.50%
+ME 0.60% 0.60% 0.60% 0.60%
+MY
+MV
+Fuente:BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(k) Libor ($us)
+TIPO DE CAMBIO (l) al 5-abr-2021
+semanas 5-abr-2021 1-abr-2021 1-abr-2021 5-abr-2021 5-abr-2021
+4 0,02 - - 4,14 0,110 Argentina 92,162 Japón 110,170
+13 0,02 - - 4,17 0,200 Reino Unido 0,719 México 20,358
+26 0,03 - - 4,31 0,201 Brasil 5,665 Perú 3,694
+52 - - - 4,78 0,281 Chile 720,550 Unión Europea 0,8467
+Prime Rate 3,25
+Fed Funds 0 ,07
+(k) Mercado Secundario. (l) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

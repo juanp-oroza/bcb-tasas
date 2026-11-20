@@ -1,0 +1,84 @@
+Información del 11-08-2016 al 12-08-2016
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+12-ago-2016 6.86 6.96 2.14361
+No existe oferta
+No existen operaciones Vigentes.
+Moneda Saldo Diario Tasa TEA (e) Tasa TEA e) Plazo (En días) Tasa de
+Disponible desde 23-10-14 Subasta (d) Subasta Mesa (f) Mesa Máximo Valoración g)
+MN 600,000,000 2.50% 2.53% 3.00% 3.04% 15 7.50%
+ME 5,000,000 4.00% 4.08% 4.50% 4.60% 15 12.50%
+d) Tasa vigente del 11/08/2016 al 17/08/2016
+e) TEA referencial calculada para un plazo de 15 días.
+f) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+¿0 g) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME. Para colaterales en UFV la tasa es 5,50%
+Moneda Saldo Disponible Tasa TEA (e) Tasa TEA (e) Plazo (En días)
+Semanal Subasta (d) Subasta Mesa (f) Mesa Máximo
+MN 3,000,000,000 2.50% 2.53% 3.00% 3.04% 15
+ME 25,000,000 4.00% 4.08% 4.50% 4.60% 15
+Tramos MN TEA (k) ME TEA (i)
+1er 4.00% 4.08% 5.50% 5.65%
+2do 4.50% 4.60% 6.00% 6.18%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+c
+No existe oferta
+Valor Emisor Cierre pr P o e t r e i c o c d i o ó n d e (j ) Moneda Plazo (En días) Modalidad Cantidad
+LB-MN BCB 09:10 - MN 91 Competitiva 150,000
+LR-MN BCB 09:20 91 MN 182 Competitiva 250,000
+LR-MN BCB 09:30 91 MN 273 Competitiva 100,000
+LR-MN BCB 09:40 91 MN 364 Competitiva 100,000
+BT-MN 2,50% TGN 09:10 - MN 1,456 Competitiva 1,000
+BT-MN 2,80% TGN 09:20 - MN 2,184 Competitiva 1,000
+BT-MN 3,00% TGN 09:30 - MN 2,912 Competitiva 1,000
+BT-MN 3,20% TGN 09:40 - MN 3,640 Competitiva 1,000
+BT-MN 3,60% TGN 09:50 - MN 5,460 Competitiva 1,000
+BT-MN 3,80% TGN 10:00 - MN 7,280 Competitiva 1,000
+BT-MN 4,00% TGN 10:10 - MN 10,920 Competitiva 1,000
+BT-MN 4,10% TGN 10:20 - MN 18,200 Competitiva 10,000
+BT-MN 4,30% TGN 10:30 - MN 36,400 Competitiva 20,000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+05-ago 1.60% 1.99% 1.65% 9 133,000 1.45% 1.45% 1.45% 7 12,750
+08-ago 2.00% 2.00% 2.00% 4 30,000 - - - - -
+09-ago 1.55% 1.55% 1.55% 7 50,000 1.40% 1.40% 1.40% 7 4,000
+10-ago 1.50% 1.55% 1.54% 8 135,000 1.40% 1.40% 1.40% 7 2,000
+11-ago - - - - - 1.40% 1.40% 1.40% 7 3,000
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+(**) Promedio Ponderado por monto y plazo.
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 75,655.98 BBB BTB 0.90
+Bonos del Banco Central de Bolivia NUT 0.80
+Bonos de Largo Plazo 402,838.92 BLP PIL 0.70
+Bonos del Tesoro 3,658,892.13 TCB 0.72
+Cupones de Bonos BTS TGN 0.20
+Depósitos a Plazo Fijo 13,186,185.99 BEC 0.90 0.50 0.50 0.50
+Letras del Banco Central de Bolivia BS BGA 0.40
+Letras BCB Prepagables BIS 0.53
+Pagarés Bursátiles BME 0.40
+DPF
+Valores de Contenido Crediticio BNB 0.80
+Total 17,323,573.02 BSO 1.20
+Fuente: BBV CLA 0.44
+FEF 0.50 0.50
+BUN 0.16
+USD DPF
+CLA 0.35
+Fuente: BBV
+B. TIPOS DE CAMBIO
+se P m la a z n o as 11-a E g E o U -2 U 016 9 A -a r g g o $ -2 ( 0 * 1 ) 6 9- C ag h o il - e 2 0 $ 16 1 M 1- é a x g o M -2 N 0 ( 1 m 6 ) 1 L 1 i - b a o g r o - ( 2 $ 0 u 1 s 6 ) TIPO DE CAMBIO (e) al11-ago-16
+4 0.26 29.75 3.48 4.25 0.518 Argentina 14.674 Japón 101.980
+13 0.28 28.20 - 4.34 0.818 Reino Unido 0.772 México 18.254
+26 0.43 27.05 - 4.60 1.204 Brasil 3.142 Perú 3.302
+36 - 26.85 - - -
+52 - - - 4.80 1.525 Chile 642.940 Unión Europea 0.8977
+104 - - - - -
+Prime Rate 3 .50
+Fed Funds 0.40
+(m) Mercado Secundario (e) Respecto al dólar
+(*) En Argentina (ultimas adjudicaciones), las TR corresponden: a 5,14,29 y 36 semanas.

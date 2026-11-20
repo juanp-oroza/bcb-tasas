@@ -1,0 +1,110 @@
+Información del 03-12-2021 al 06-12-2021
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+06/12/21 6,86 6,96 2,37238
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 03/12/2021 al 07/12/2021
+No existe oferta
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen operaciones de reporto vigentes
+ii. Oferta diaria de Reportos
+i. Vigente del 02/12/2021 al 08/12/2021
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (c) Subasta Mesa (e) Mesa Máximo Valoración (f)
+MN 250.000.000 6,00% 6,15% 6,50% 6,68% 60 11,00%
+ME 5.000.000 6,50% 6,71% 7,00% 7,24% 15 15,00%
+c) Tasa vigente del 02/12/2021 al 08/12/2021
+d) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa para determinar el Valor de Ida en una operación de reporto. Para MN con valores de emisores privados: DPF AAA (12,50%) ,DPF AA1 (13,00%), DPF AA2 (13,70%), DPF AA3 (14,60%) y DPF A1(15,70). Para MN-UFV la tasa es 9,00%
+iii. Tasas para Créditos con garantía del Fondo RAL (g)
+Tramos MN TEA (h) ME TEA (h)
+1er 8,00% 8,32% 8,50% 8,86%
+2do 8,50% 8,86% 9,00% 9,41%
+g) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+h) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 49/2021
+miércoles 08/12/2021 Apertura: Hrs.9:00 am.
+Emisor Cierre pr P o e t r e i c o c d i o ó n d e (i ) Moneda Plazo (En días) Modalidad Cantidad de Titulos(j)
+LR-MN BCB 09:20 91 MN 273 Competitiva 50.000
+BT-MN 4,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 5,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 5,10% TGN 09:50 - MN 18.200 Competitiva 200.000
+(i) En días, corresponde a los títulos con opción de rescate anticipado.
+(j) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+29-nov 4,50% 4,50% 4,50% 10 50.000 - - - - -
+30-nov - - - - - - - - - -
+1-dic 8,00% 8,00% 8,00% 6 6.860 - - - - -
+2-dic 8,50% 8,50% 8,50% 27 8.000 - - - - -
+3-dic 4,50% 4,50% 4,50% 7 90.000 - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 3/12/2021
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 337.144,03 BEC 2,04%
+Bonos del Banco Central de Bolivia BGA 3,74%
+Bonos de Largo Plazo 189.702,40 BME 4,00% 2,00% 3,05%
+Bonos Municipales BSO 5,00% 3,40% 3,76%
+Bonos del Tesoro 4.490.219,50 BTB 2,00% 2,72%
+Cupones de Bonos 518.192,42 BUN 4,00%
+DPF
+Letras del Tesoro FEF 2,00%
+Depósitos a Plazo Fijo 24.006.003,94 FFO 2,25% 2,20%
+Letras del Banco Central de Bolivia FIE 4,00% 1,92% 3,00%
+Letras BCB Prepagables FPR 8,00%
+Pagarés Bursátiles BS FSL 4,00%
+Valores de Contenido Crediticio 198.733,89 NFB 2,00% 2,27%
+Total 29.739.996,18 BEC 3,00%
+Fuente: BBV BBB BTB 3,50%
+FEF 3,50%
+IEL 3,00%
+BLP
+NUT 3,00% 3,00%
+BTS TGN 3,39%
+CUP TGN 3,45%
+FUB 4,00%
+VTD
+PMC 3,00% 3,00% 3,00%
+DPF FFO 0,60%
+USD
+BLP BNL 0,65%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 3/12/2021
+}
+Mercado Bursátil
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 3,14% 3,14% 0,80% 8.00%
+MU
+ME 0.60% 0.60% 0.60% 0.60%
+MY
+MV
+Fuente:BBV
+(*) Incluye cifras de MN-UFV.
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(j) Libor ($us)
+TIPO DE CAMBIO (l) al 3-dic.-2021
+semanas 3-dic.-2021 30-nov.-2021 30-nov.-2021 3-dic.-2021 3-dic.-2021
+4 0,04 - - 5,23 0,10 Argentina 101,16 Japón 112,61
+13 0,04 - 3,93 5,53 0,19 Reino Unido 0,75 México 21,36
+26 0,09 - - 5,85 0,27 Brasil 5,65 Perú 4,08
+52 - - - 6,51 0,46 Chile 841,25 Unión Europea 0,88
+Prime Rate 3,25
+Fed Funds 0,08
+(j) Mercado Secundario. (l) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

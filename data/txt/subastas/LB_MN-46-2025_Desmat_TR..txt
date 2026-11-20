@@ -1,0 +1,28 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS BCB 46 / 2025
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+Cantidad Ofertada: 1.000 Plazo: 92días / 3 meses
+Serie: LBN000132546
+1.000 BCB 6,8000 6,6800 6,9700 0 DPM
+1) 1.000 0,0000
+Cantidad Ofertada: 250.000 Plazo: 183días / 6 meses
+Serie: LBN000262546
+15.000 BCB 8,4600 8,1100 8,6400 15.000
+2.700 BCB 9,5000 9,0600 9,7200 0 DPM
+1) 17.700 8,4600 8,1100 8,6400 15.000
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta
+Fecha:12/11/2025 15:00:53

@@ -1,0 +1,108 @@
+Información del 11-10-2022 al 12-10-2022
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+12/10/22 6,86 6,96 2,39570
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 07/10/2022 al 11/10/2022
+No hubo demanda
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen reportos vigentes
+ii. Oferta diaria de Reportos
+i. Vigente del 06/10/2022 al 12/10/2022
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (c) Subasta Mesa (e) Mesa Máximo Valoración (f)
+MN 250.000.000 6,00% 6,15% 6,50% 6,68% 60 11,00%
+ME 5.000.000 6,50% 6,71% 7,00% 7,24% 15 15,00%
+c) Tasa vigente del 06/10/2022 al 12/10/2022.
+d) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa para determinar el Valor de Ida en una operación de reporto con valores públicos. Para MN con valores de emisores privados:
+DPF AAA (12,50%) ,DPF AA1 (13,00%), DPF AA2 (13,70%), DPF AA3 (14,60%) y DPF A1(15,70), Para MN-UFV la tasa es 9,00%.
+iii. Tasas para Créditos con garantía del Fondo RAL (g)
+Tramos MN TEA (h) ME TEA (h)
+1er 8,00% 8,32% 8,50% 8,86%
+2do 8,50% 8,86% 9,00% 9,41%
+g) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+h) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 41/2022
+Miércoles 12/10/2022 Apertura: Hrs. 9:00 am.
+Emisor Cierre pr P o e t r e i c o c d i o ó n d e (i ) Moneda Plazo (En días) Modalidad Cantidad (j)
+LB-MN BCB 09:10 - MN 28 Competitiva 10.000
+LB-MN BCB 09:20 - MN 63 Competitiva 10.000
+LB-MN BCB 09:30 - MN 91 Competitiva 10.000
+LB-MN BCB 09:40 - MN 182 Competitiva 10.000
+LR-MN BCB 09:50 91 MN 273 Competitiva 10.000
+BT-MN 4,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 5,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 5,10% TGN 09:50 - MN 18.200 Competitiva 200.000
+(i) En días, corresponde a los títulos con opción de rescate anticipado.
+(j) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II. MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+5-oct 7,50% 7,50% 7,50% 20 3.800 2,00% 2,00% 2,00% 6 500
+6-oct - - - - - - - - - -
+7-oct - - - - - - - - - -
+10-oct - - - - - - - - - -
+11-oct - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio Ponderado por monto.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 11/10/2022
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Instrumentos Emisores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 447.495,97 BEC 4,00%
+Bonos del Banco Central de Bolivia BGA 6,79%
+Bonos de Largo Plazo 15.397,59 BIS 3,86% 4,00% 3,90% 4,00% 4,00%
+Bonos Municipales BME 4,95% 4,50% 4,20%
+Bonos del Tesoro 17.644.654,09 BNB 4,10% 3,80% 4,00%
+Cupones de Bonos 3.633.676,70 BSO 8,11% 4,76% 3,90% 4,20%
+Letras del Tesoro DPF BTB 3,80% 3,75%
+Depósitos a Plazo Fijo 33.926.812,79 BUN 4,00%
+Letras del Banco Central de Bolivia FEF 4,50%
+Letras BCB Prepagables BS FFO 4,40% 4,20%
+Pagarés Bursátiles FIE 4,13% 4,39% 4,15%
+Valores de Contenido Crediticio 152,58 FSL 5,00% 4,55%
+Total 55.668.189,72 NFB 4,00%
+Fuente: BBV BNB 4,20%
+BBB FEF 4,50%
+FFO 4,50%
+BLP DIN 4,00%
+Z BTS TGN 5,00% 5,00%
+CUP TGN 5,00% 5,00%
+VTD PTL 3,50%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 11/10/2022
+}
+Mercado Bursátil
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 5,01% 5,01% 3,75% 9,00%
+MU
+ME
+MY
+MV
+Fuente:BBV
+(*) Incluye cifras de MN-UFV,
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(j) Libor ($us)
+TIPO DE CAMBIO (l) al 11-oct.-2022
+semanas 11-oct.-2022 11-oct.-2022 11-oct.-2022 11-oct.-2022 11-oct.-2022
+4 2,95 - - 8,93 3,35 Argentina 150,69 Japón 145,81
+13 3,50 - - 9,90 3,94 Reino Unido 0,91 México 20,09
+26 4,03 - - 10,35 4,45 Brasil 5,27 Perú 3,97
+52 - - - 10,99 5,10 Chile 928,28 Unión Europea 1,03
+Prime Rate 6,25
+Fed Funds 3 ,08
+(j) Mercado Secundario. (l) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

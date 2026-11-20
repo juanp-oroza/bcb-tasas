@@ -1,0 +1,23 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA BONOS RESCATABLES 6 / 2024
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%)
+Demandada Adjudicad Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV
+Cantidad Ofertada: 40.000 Plazo: 728días / 2 años
+Serie: BRUR01042406 TRN: 1,40 %
+500 BCB 2,6000 0 DPM
+1) 500 0
+1) Tasas promedio ponderado de adjudicación
+Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: jvega@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta
+Fecha:07/02/2024 14:22:17

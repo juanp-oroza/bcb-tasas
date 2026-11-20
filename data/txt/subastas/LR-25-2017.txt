@@ -1,0 +1,24 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+22/6/2017
+RESULTADO DE SUBASTA LETRAS RESCATABLES DEL BCB 25 / 2017 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor T.R. P.U. % T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 100,000 Plazo 182 días
+Serie LRNR00261725
+600 0.2500% 99.874 0.2497% 0.2502% 0 ER
+0.000
+* 600 0
+Monto Ofertado: 100,000 Plazo 364 días
+Serie LRNR00521725
+3,059 0.2500% 99.748 0.2494% 0.2500% 0 ER
+0.000
+* 3,059 0
+* Tasas promedio ponderado de adjudicación
+Motivo de rechazo:
+E = Exceso de demanda D=BCB
+ER = Exceso de Rendimiento C=TGN

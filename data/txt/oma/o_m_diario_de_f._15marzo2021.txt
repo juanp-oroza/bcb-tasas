@@ -1,0 +1,146 @@
+Información de-12-03-2021 al 15-03-2021
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+15/03/2021 6,86 6,96 2,36174
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 12/03/2021 al 16/03/2021
+Valor TR De (% sc ) uento Moneda Plazo en días (*) P p e r r o i t o e d c o ci d ón e (a) C v a a n lo ti r d e a s d ( b d ) e TR Efect. % (c)
+BT 5,0000 MN 10.920 - 40.000 5,0000
+BT 5,1000 MN 18.200 - 30.000 5,1000
+Total Bs 70.000
+a) En dias, corresponde a los títulos con opción de rescate anticipado. El periodo de protección se contabiliza a partir de la fecha de emisión de los valores rescatables. Cuando la colocación de estos valores se realice en días posteriores a la fecha
+de emisón, a través de Mesa de Dinero, el periodo de protección se ajustará según el plazo restante que corresponda.
+b) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+c) Tasa de rendimiento efectiva.
+i.i. COLOCACIONES EN MESA DE DINERO DE LA SEMANA 10/2021 del 12/03/2021
+Valor (a) Emisor Moneda Plazo en días Co F lo e c c a h c a ió n C v a a n lo ti r d e a s d ( b d ) e TR Efect. % (c)
+BTNC26002110 TGN MN 18.200 12/03/2021 50.000 5,1000
+Total Bs
+b) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+c) Tasa de rendimiento efectiva.
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo en días F. Vencimiento
+MN 14/01/2021 2,00 15.363.500,00 60 15/03/2021
+MN 15/01/2021 2,00 4.620.382,10 60 16/03/2021
+MN 15/01/2021 2,00 10.153.900,00 60 16/03/2021
+MN 20/01/2021 2,00 1.860.277,95 58 19/03/2021
+MN 20/01/2021 2,00 18.761.000,00 58 19/03/2021
+MN 21/01/2021 2,00 13.256.300,00 60 22/03/2021
+MN 28/01/2021 2,00 1.004.326,72 60 29/03/2021
+MN 29/01/2021 2,00 1.971.277,16 60 30/03/2021
+MN 29/01/2021 2,00 12.443.800,00 60 30/03/2021
+MN 04/02/2021 2,00 1.950.500,00 55 31/03/2021
+MN 10/02/2021 2,00 2.303.000,00 57 08/04/2021
+MN 12/02/2021 2,00 12.427.200,00 60 13/04/2021
+MN 18/02/2021 3,00 55.781.200,00 60 19/04/2021
+MN 19/02/2021 3,00 27.618.500,00 60 20/04/2021
+MN 22/02/2021 3,00 43.452.700,00 60 23/04/2021
+MN 08/03/2021 3,00 18.228.400,00 60 07/05/2021
+MN 12/03/2021 4,00 9.557.800,00 60 11/05/2021
+Total Vigente 250.754.063,93
+ii. Reportos Excepcionales vigentes
+Moneda F. Operación T P . r P o r m em ed io io % Monto *) Plazo en días F. Vencimiento
+MN Ent. Bancarias 31/12/2020 0,20 173.933.247,70 90 31/03/2021
+MN Ent. No Bancarias 31/12/2020 0,20 38.758.798,67 90 31/03/2021
+MN Ent. No Bancarias 07/01/2021 0,20 9.297.743,90 90 07/04/2021
+MN Ent. No Bancarias 07/01/2021 0,20 8.686.456,62 90 07/04/2021
+MN Ent. No Bancarias 14/01/2021 0,50 72.330.091,66 90 14/04/2021
+MN Ent. No Bancarias 21/01/2021 0,48 29.399.673,88 90 21/04/2021
+MN Ent. No Bancarias 28/01/2021 0,50 4.281.573,12 90 28/04/2021
+Total Vigente 336.687.585,55
+iii. Oferta diaria de Reportos
+Vigente del 11/03/2021 al 17/03/2021
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (e) Tasa TEA (e) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (d) Subasta Mesa (f) Mesa Máximo Valoración (g)
+MN 250.000.000 4,00% 4,07% 4,50% 4,59% 60 9,00%
+ME 5.000.000 4,50% 4,60% 5,00% 5,12% 15 13,00%
+d) Tasa vigente del 11/03/2021 al 17/03/2021.
+e) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+f) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+g) Tasa para determinar el Valor de Ida en una operación de reporto. Para MN con valores de emisores privados: DPF AAA (10,50%) ,DPF AA1 (11,00%), DPF AA2 (11,70%), DPF AA3 (12,60%) y DPF A1(13,70). Para MN-UFV la tasa es 7,00%
+iv. Tasas para Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (i) ME TEA (i)
+1er 6,00% 6,18% 6,50% 6,71%
+2do 6,50% 6,71% 7,00% 7,25%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 11/2021
+miércoles 17/03/2021 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre pr P o e t r e i c o c d i o ó n d e (j ) Moneda Plazo (En días) Modalidad Cantidad de Titulos(k)
+LB-MN BCB 09:10 - MN 91 Competitiva 20.000
+BT-MN 4,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 5,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 5,10% TGN 09:50 - MN 18.200 Competitiva 200.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+(k) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+08-mar - - - - - - - - - -
+09-mar 6,70% 6,70% 6,70% 12 45.000 - - - - -
+10-mar 6,50% 6,50% 6,50% 7 24.000 - - - - -
+11-mar - - - - - - - - - -
+12-mar 6,50% 6,50% 6,50% 10 40.000 - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 12/03/2021
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 156.066,99 BEC 1.10% 1.24%
+Bonos del Banco Central de Bolivia BGA 1.25%
+Bonos de Largo Plazo 580.315,61 BIS 1.20% 1.20%
+Bonos Municipales BME 1.40% 1.40%
+Bonos del Tesoro 1.912.464,03 BNB 1.30% 1.80%
+Cupones de Bonos 1.061.349,38 DPF BSO 1.95%
+Letras del Tesoro BTB 1.30% 1.30%
+Depósitos a Plazo Fijo 17.507.999,66 BUN 1.15%
+Letras del Banco Central de Bolivia FEF 1.27% 1.25%
+Letras BCB Prepagables FFO 2.00% 1.90%
+Pagarés Bursátiles BS FIE 1.79% 1.44% 1.25%
+Valores de Contenido Crediticio 1.027.900,18 NFB 1.30%
+Total 22.246.095,85 BNB 3.00%
+Fuente: BBV BBB BSO 3.40%
+FIE 2.80%
+BIL 2.00%
+BLP
+NIB 3.50%
+BTS TGN 6.50% 6.50%
+CUP TGN 6.00% 6.50%
+CRP 7.60%
+VTD
+PMA 6.50%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 12/03/2021
+}
+Mercado Bursátil
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 3.25% 1.48% 1.51% 1.10% 3.25%
+MU
+ME
+MY
+MV
+Fuente:BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(k) Libor ($us)
+TIPO DE CAMBIO (l) al 12-mar-2021
+semanas 12-mar-2021 8-mar-2021 8-mar-2021 12-mar-2021 12-mar-2021
+4 0,02 - - 4,04 0,106 Argentina 90,859 Japón 109,060
+13 0,03 - - 4,05 0,190 Reino Unido 0,718 México 20,749
+26 0,04 - - 4,13 0,194 Brasil 5,569 Perú 3,710
+52 - - - 4,37 0,278 Chile 721,740 Unión Europea 0,8366
+Prime Rate 3,25
+Fed Funds 0,07
+(k) Mercado Secundario. (l) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

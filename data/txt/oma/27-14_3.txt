@@ -1,0 +1,112 @@
+Al: 27-feb-2014
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us.26-feb-2014 Venta Efectiva $us.27-feb-2014 UFV
+27-feb-2014 6,86 6,96 0 0 1,91940
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN - - - - -
+Total Vigente Bs. 0,00
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0,00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 27/02/2014 al 05/03/2014
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 75.000.000 4,50% 4,60% 5,00% 5,12% 15 9,50%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME, para colaterales en UFV es 7.50%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 27/02/2014 al 05/03/2014
+Moneda Saldo Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 375.000.000 4,50% 4,60% 5,00% 5,12% 15
+ME 25.000.000 4,00% 4,08% 4,50% 4,60% 15
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía del Fondo RAL (1)
+Tramos MN TEA a) ME TEA a)
+1er 6,00% 6,18% 5,50% 5,65%
+2do 6,50% 6,71% 6,00% 6,18%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+B. SUBASTA PÚBLICA DE VALORES PÚBLICOS Y SERVICIOS DE DEPÓSITOS BANCARIOS
+i. Subasta Electrónica de Valores Públicos de la semana 10/2014
+miercoles 05/03/14 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo Modalidad Cantidad
+LT-MN BCB 09:10 MN 91 Competitiva 50.000
+LT-MN BCB 09:20 MN 182 Competitiva 110.000
+LT-MN BCB 09:30 MN 273 Competitiva 290.000
+LT-MN BCB 09:40 MN 364 Competitiva 580.000
+BT-MN 2,00% BCB 09:50 MN 728 Competitiva 370.000
+BT-MN 2,50% TGN 09:10 MN 1.456 Competitiva 1.000
+BT-MN 2,80% TGN 09:20 MN 2.184 Competitiva 1.000
+BT-MN 3,00% TGN 09:30 MN 2.912 Competitiva 1.000
+BT-MN 3,20% TGN 09:40 MN 3.640 Competitiva 1.000
+BT-MN 3,60% TGN 09:50 MN 5.460 Competitiva 10.000
+BT-MN 3,80% TGN 10:00 MN 7.280 Competitiva 30.000
+BT-MN 4,00% TGN 10:10 MN 10.920 Competitiva 50.000
+BT-MN 4,50% TGN 10:20 MN 18.200 Competitiva 100.000
+No existe oferta para SED-ME
+iii.Subasta para Servicio Restringido de Depósitos Bancarios (SRD-ME)
+No existe oferta para SRD-ME
+iv. Créditos con cargo al Servicio Extendido de Depósitos (SED-ME)
+No existe oferta para SED-ME
+5,50% 7 días
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS CON PLAZO HASTA 30 DÍAS
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+20-feb 1,30% 1,30% 1,30% 1 20.000 1,35% 1,35% 1,35% 6 6.000
+21-feb - - - - - - - - - -
+24-feb - - - - - 1,35% 1,40% 1,38% 12 7.000
+25-feb - - - - - 1,40% 1,40% 1,40% 15 1.000
+26-feb - - - - - - - - - -
+B. OPERACIONES INTERBANCARIAS CON PLAZO MAYOR A 30 DIAS Y OTRAS OPERACIONES (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+20-feb - - - - - - - - - -
+21-feb - - - - - - - - - -
+24-feb - - - - - 1,00% 1,00% 1,00% 1 600
+25-feb - - - - - 1,35% 1,35% 1,35% 10 2.500
+26-feb - - - - - 1,38% 1,38% 1,38% 12 2.500
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Banco Los Andes, Banco Solidario, Mutuales y FFPs
+III.INDICADORES MACROECONOMICOS (En Millones)
+Fecha al: Emisión Bs (*) Reservas $us (*) Dep. Banc. $us Dep. No Banc. $us
+20-feb 35.421,52 14.695,23 12.666,00 2.501,77
+21-feb 35.351,31 14.665,69 12.651,16 2.492,24
+24-feb 35.327,95 14.643,39 12.629,78 2.486,48
+25-feb 35.269,14 14.653,52 12.654,71 2.492,71
+26-feb 35.225,31 14.637,41 (p) n.d. n.d.
+(n.d.) No disponible
+(p) Dato preliminar
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+EFECTIVO TITULOS EFECTIVO TITULOS
+Fecha al: MN ME MUFV MN ME MUFV MN ME MUFV MN ME MUFV
+20-feb 1.946,91 290,29 -0,27 -2,76 -5,63 0,00 2.496,50 294,76 -0,62 -1,44 -1,73 -0,13
+21-feb 1.419,50 287,43 -0,52 3,11 -1,33 0,00 2.398,59 294,09 -0,61 -1,02 -1,70 -0,12
+24-feb 1.338,00 276,17 -0,52 9,12 4,68 0,00 2.182,97 291,86 -0,60 0,29 -1,19 -0,10
+25-feb 1.361,86 276,86 -0,41 2,54 12,97 0,01 1.361,86 276,86 -0,41 2,54 12,97 0,01
+26-feb 1.176,46 274,82 -0,42 1,39 3,19 0,01 1.269,16 275,84 -0,41 1,96 8,08 0,01
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 26- E fe E b U -2 U 014 25 A -f r e g b $ -2 0 (*) 14 2 C 5 h -f i e le b - $ 2 0 (* 1 * 4 ) 2 M 6- é f x e b M -2 N 0 (m 14 ) 26-f L e i b b - o 2 r 014 TIPO DE CAMBIO (e) al 26-febrero-2014
+4 0,04 - - - 0,155 Argentina 7,878 Japón 102,463
+13 0,04 28,86 - - 0,233 Reino Unido 0,600 México 13,337
+26 0,07 29,49 - - 0,330 Brasil 2,352 Perú 2,809
+36 - 29,87 - - -
+52 - 30,33 - - 0,551 Chile 560,542 Unión Europea 0,7308
+104 - - - - -
+Prime Rate 3,25
+Fed Funds 0,07
+(m) Mercado Secundario (e) Respecto al dólar
+(*) En Argentina, las TR corresponden: a 14,26,38 y 54 semanas
+Atentamente.
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

@@ -1,0 +1,26 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+RESULTADOS DE SUBASTA LETRAS RESCATABLES DEL BCB 42 / 2023 18/10/2023
+(en miles) Pág 1 de 1
+Monto Monto Motivo de
+Emisor T.R. T.D. TEA
+Demandado Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 250.000 Plazo: 273días
+Serie: LRNR00392342
+700 D 3,3990 % 3,3100 % 3,4100 % 700
+15.000 D 3,3999 % 3,3100 % 3,4100 % 15.000
+10.000 D 3,3999 % 3,3100 % 3,4100 % 10.000
+15.000 D 3,4000 % 3,3100 % 3,4100 % 15.000
+* 40.700 3,3999 % 3,3100 % 3,4100 % 40.700
+Monto Ofertado: 250.000 Plazo: 364días
+Serie: LRNR00522342
+20.000 3,7000 % 3,5700 % 3,7000 % 0 DPM
+* 20.000 0
+* Tasas promedio ponderado de adjudicación.
+Motivo de rechazo:
+DPM = Decisión de política monetaria D = BCB
+DPF = Decisión de política fiscal C = TGN
+Sistema de Subasta Electrónica

@@ -1,0 +1,22 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA BONOS BCB 44 / 2024
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+UNIDAD DE FOMENTO DE VIVIENDA
+Cantidad Ofertada: 60.000 Plazo: 364días / 1 años
+Serie: BBU000522444 TRN: 0,92 %
+1.000 BCB 0,9200 1.000
+19.645 BCB 0,9200 19.645
+1) 20.645 0,9200 20.645
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: lvillalpando@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta Fecha:30/10/2024 16:17:48

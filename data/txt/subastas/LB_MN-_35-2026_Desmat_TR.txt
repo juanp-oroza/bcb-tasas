@@ -1,0 +1,66 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS BCB 35 / 2026
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+Cantidad Ofertada: 50.000 Plazo: 21días
+Serie: LBN000032635
+1.000 BCB 7,0500 7,0200 7,2900 556
+20.000 BCB 7,0500 7,0200 7,2900 11.111
+20.000 BCB 7,0500 7,0200 7,2900 11.111
+49.000 BCB 7,0500 7,0200 7,2900 27.222
+1) 90.000 7,0500 7,0200 7,2900 50.000
+Cantidad Ofertada: 700.000 Plazo: 28días
+Serie: LBN000042635
+201.105 BCB 7,1000 7,0600 7,3400 201.105
+1.000 BCB 7,1000 7,0600 7,3400 1.000
+10.000 BCB 7,1000 7,0600 7,3400 10.000
+199.000 BCB 7,1000 7,0600 7,3400 199.000
+9.000 BCB 7,1000 7,0600 7,3400 9.000
+40.000 BCB 7,1000 7,0600 7,3400 40.000
+40.000 BCB 7,1000 7,0600 7,3400 40.000
+1) 500.105 7,1000 7,0600 7,3400 500.105
+Cantidad Ofertada: 650.000 Plazo: 63días / 2 meses
+Serie: LBN000092635
+1.000 BCB 8,2610 8,1400 8,5500 1.000
+99.000 BCB 8,2800 8,1600 8,5700 99.000
+30.000 BCB 8,3000 8,1800 8,5900 30.000
+25.363 BCB 8,3000 8,1800 8,5900 25.363
+30.000 BCB 8,3000 8,1800 8,5900 30.000
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: yrodriguez@bcb.gob.bo
+Página 1 de 2
+SEOMA-reporteResultadoSubasta Fecha:26/08/2026 13:54:52
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+1) 185.363 8,2891 8,1700 8,5800 185.363
+Cantidad Ofertada: 600.000 Plazo: 91días / 3 meses
+Serie: LBN000132635
+10.224 BCB 8,8800 8,6900 9,1800 10.224
+1.000 BCB 8,8800 8,6900 9,1800 1.000
+5.000 BCB 8,8800 8,6900 9,1800 5.000
+10.224 BCB 8,8800 8,6900 9,1800 10.224
+5.000 BCB 8,8800 8,6900 9,1800 5.000
+9.000 BCB 8,8900 8,6900 9,1900 9.000
+30.000 BCB 8,9000 8,7000 9,2000 30.000
+30.000 BCB 8,9000 8,7000 9,2000 30.000
+1) 100.448 8,8928 8,7000 9,1900 100.448
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: yrodriguez@bcb.gob.bo
+Página 2 de 2
+SEOMA-reporteResultadoSubasta Fecha:26/08/2026 13:54:52

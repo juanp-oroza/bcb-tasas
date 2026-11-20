@@ -1,0 +1,27 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+RESULTADOS DE SUBASTA BONOS DEL TGN-C 39 / 2020 23/09/2020
+(en miles) Pág 1 de 1
+Monto Monto Motivo de
+Emisor T.R.
+Demandado Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 120.000 Plazo: 7280días / 20años
+Serie: BTNC10402039 TRN: 4,80 %
+10.000 C 4,8000 % 10.000
+* 10.000 4,8000 % 10.000
+Monto Ofertado: 120.000 Plazo: 10920días / 30años
+Serie: BTNC15602039 TRN: 5,00 %
+60.000 C 5,0000 % 60.000
+* 60.000 5,0000 % 60.000
+Monto Ofertado: 120.000 Plazo: 18200días / 50años
+Serie: BTNC26002039 TRN: 5,10 %
+20.000 C 5,1000 % 20.000
+* 20.000 5,1000 % 20.000
+* Tasas promedio ponderado de adjudicación.
+Motivo de rechazo:
+DPM = Decisión de política monetaria D = BCB
+DPF = Decisión de política fiscal C = TGN
+Sistema de Subasta Electrónica

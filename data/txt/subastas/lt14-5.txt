@@ -1,0 +1,52 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+14/5/2008
+RESULTADO DE SUBASTA LETRAS DEL TESORO 20 / 2008 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV (En UFVs)
+Monto Ofertado 80,000 Plazo 364 días
+Serie LTU00520820
+2,000 D 99.497 0.5000% 0.4975% 0.5000% 2,000
+3,700 D 99.497 0.5000% 0.4975% 0.5000% 3,700
+6,700 D 99.497 0.5000% 0.4975% 0.5000% 6,700
+7,420 D 99.497 0.5000% 0.4975% 0.5000% 7,420
+30,000 D 99.460 0.5370% 0.5341% 0.5369% 30,000
+2,000 D 99.410 0.5870% 0.5835% 0.5870% 2,000
+7,500 D 99.400 0.5970% 0.5934% 0.5970% 7,500
+20,000 D 99.400 0.5970% 0.5934% 0.5970% 20,000
+10,000 D 99.398 0.5990% 0.5954% 0.5990% 680
+7,000 99.397 0.6000% 0.5964% 0.6000% 0 E
+12,000 99.393 0.6040% 0.6003% 0.6040% 0 E
+3,000 99.380 0.6170% 0.6132% 0.6170% 0 E
+3,000 99.310 0.6872% 0.6824% 0.6871% 0 E
+5,000 99.010 0.9889% 0.9791% 0.9889% 0 E
+13,000 98.999 1.0000% 0.9900% 1.0000% 0 E
+2,000 98.999 1.0000% 0.9900% 1.0000% 0 E
+500 98.999 1.0000% 0.9900% 1.0000% 0 E
+* 134,820 99.447 0.5500% 0.5469% 0.5499% 80,000
+Moneda Nacional
+Monto Ofertado 200,000 Plazo 91 días
+Serie LTN00130820
+30,000 D 98.066 7.8019% 7.6510% 8.0322% 30,000
+* 30,000 98.066 7.8019% 7.6510% 8.0322% 30,000
+Monto Ofertado 200,000 Plazo 182 días
+Serie LTN00260820
+1,000 94.506 11.4990% 10.8673% 11.8258% 0 PI
+* 1,000 0
+Monto Ofertado 280,000 Plazo 364 días
+Serie LTN00520820
+3,300 D 90.402 10.5004% 9.4925% 10.4944% 3,300
+50,000 D 90.397 10.5064% 9.4975% 10.5005% 50,000
+5,000 D 90.320 10.5997% 9.5736% 10.5936% 5,000
+10,000 D 90.290 10.6361% 9.6033% 10.6300% 10,000
+2,000 90.197 10.7490% 9.6953% 10.7428% 0 PI
+* 70,300 90.376 10.5318% 9.5182% 10.5259% 68,300
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

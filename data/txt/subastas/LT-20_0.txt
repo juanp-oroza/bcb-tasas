@@ -1,0 +1,48 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+18/5/2011
+RESULTADO DE SUBASTA LETRAS DEL TESORO 20 / 2011 Pág. 1 de 1
+AGRUPADOS
+(en miles)
+Monto Monto Motivo de Posturas
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo Agrupadas
+Moneda Nacional Indexada a la UFV (En UFVs)
+Monto Ofertado: 1,000 Plazo 364días
+Serie LTU000521120
+153 153,000 D 99.999 0.0010% 0.0010% 0.0010% 153 153
+209 209,000 D 99.999 0.0010% 0.0010% 0.0010% 209 209
+87 87,000 D 99.999 0.0010% 0.0010% 0.0010% 87 87
+309 309,000 D 99.999 0.0010% 0.0010% 0.0010% 309 309
+297 297,000 D 99.999 0.0010% 0.0010% 0.0010% 297 297
+177 177,000 D 99.999 0.0010% 0.0010% 0.0010% 177 177
+177 177,000 D 99.999 0.0010% 0.0010% 0.0010% 177 177
+155 155,000 D 99.999 0.0010% 0.0010% 0.0010% 155 155
+254 254,000 D 99.999 0.0010% 0.0010% 0.0010% 254 254
+116 116,000 D 99.999 0.0010% 0.0010% 0.0010% 116 116
+* 1,934,000 99.999 0.0010% 0.0010% 0.0010% 1,934 1,934
+Moneda Nacional
+Monto Ofertado: 90,000 Plazo 182días
+Serie LTN000261120
+10,000 99.498 0.9980% 0.9930% 1.0004% 0 PI 1
+* 10,000 00.000 0.0000% 0.0000% 0.0000% 1
+Moneda Nacional
+Monto Ofertado: 230,000 Plazo 364días
+Serie LTN000521120
+30,000 30,000 D 98.201 1.8118% 1.7792% 1.8116% 30,000 1
+15,000 98.185 1.8282% 1.7951% 1.8281% 0 PI 1
+15,000 98.166 1.8477% 1.8138% 1.8475% 0 PI 1
+10,000 98.125 1.8898% 1.8544% 1.8896% 0 PI 1
+10,000 98.106 1.9093% 1.8732% 1.9091% 0 PI 1
+10,000 97.957 2.0627% 2.0205% 2.0625% 0 PI 1
+* 90,000 98.201 1.8118% 1.7792% 1.8116% 30,000 6
+Moneda Extranjera
+Monto Ofertado: 100 Plazo 91días
+Serie LTE000131120
+100 100 D 99.955 0.1781% 0.1780% 0.1782% 100 1
+* 100 99.955 0.1781% 0.1780% 0.1782% 100 1
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV

@@ -1,0 +1,137 @@
+6
+Al: 20-Ago-2010
+M&M DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda 19-Ago-2010 Venta Efectiva20-Ago-2010 UFV
+20-Ago-2010 6.97 7.07 0.00 0.00 1.54506
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN - - - - -
+Total Vigente Bs. 0.00
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0.00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 19/08/2010 al 25/08/2010
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 25,000,000.00 3.00% 3.04% 3.50% 3.56% 15 8.00%
+ME 5,000,000.00 8.75% 9.13% 9.25% 9.67% 15 17.25%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME, para colaterales en UFV es 6%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 19/08/2010 al 25/08/2010
+Moneda Saldo Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 125,000,000.00 3.00% 3.04% 3.50% 3.56% 15
+ME 25,000,000.00 8.75% 9.13% 9.25% 9.67% 15
+a) TEA referencial calculada para un plazo de 15 días.
+bb)) 5500 ppuunnttooss bbáássiiccooss ssoobbrree llaa ttaassaa ddee ssuubbaassttaa..
+iv. Créditos con garantía en el Fondo RAL
+Tramos MN TEA a) ME TEA a)
+1er 4.50% 4.60% 10.25% 10.78%
+2do 5.00% 5.12% 10.75% 11.34%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+B. SUBASTA PÚBLICA DE VALORES PÚBLICOS Y SERVICIOS DE DEPÓSITOS BANCARIOS
+i. Subasta Electrónica de Valores Públicos de la semana 34/2010
+Miercoles 25/08/10 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo Modalidad Cantidad
+LT-MU BCB 09:10 MN-UFV (*) 364 Competitiva 1,000
+LT-ME BCB 09:20 ME 91 Competitiva 100
+LT-MN BCB 09:30 MN 91 Competitiva 45,000
+LT-MN BCB 09:40 MN 182 Competitiva 45,000
+LT-MN BCB 09:50 MN 364 Competitiva 80,000
+BT-MN 2,00% TGN 10:00 MN 728 Competitiva 1,000
+BT-MN 2,50% TGN 10:10 MN 1,456 Competitiva 1,000
+BT-MN 2,80% TGN 10:20 MN 2,184 Competitiva 1,000
+BT-MN 3,00% TGN 10:30 MN 2,912 Competitiva 2,000
+BT-MN 3,20% TGN 10:40 MN 3,640 Competitiva 5,000
+BT-MN 3,60% TGN 10:50 MN 5,460 Competitiva 10,000
+BT-MN 3,80% TGN 11:00 MN 7,280 Competitiva 30,000
+BT-MN 4,00% TGN 11:10 MN 10,920 Competitiva 150,000
+(*) Valores en Moneda Nacional indexada a la Unidad de Fomento de Vivienda (UFV).
+ii.Subasta para Servicio Extendido de Depósitos Bancarios (SED-ME)
+No existe oferta para SED-ME
+iii.Subasta para Servicio Restringido de Depósitos Bancarios (SRD-ME)
+No existe oferta para SRD-ME
+iv. Créditos con cargo al Servicio Extendido de Depósitos (SED-ME)
+Tasa Plazo
+10.25% 7 días
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS CON PLAZO HASTA 30 DÍAS
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+13-Ago - - - - - - - - - -
+16-Ago - - - - - - - - - -
+17-Ago - - - - - - - - - -
+18-Ago - - - - - 1.00% 1.00% 1.00% 5 5,000
+19-Ago - - - - - - - - - -
+B. OPERACIONES INTERBANCARIAS CON PLAZO MAYOR A 30 DIAS Y OTRAS OPERACIONES (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+13-Ago - - - - - - - - - -
+16-Ago - - - - - - - - - -
+17-Ago - - - - - 1.00% 1.00% 1.00% 7 7,000
+18-Ago - - - - - - - - - -
+19-Ago - - - - - - - - - -
+(*) Incluye operaciones de Banco Los Andes, Banco Solidario, Mutuales y FFPs
+C. OPERACIONES INTERBANCARIAS EN MONEDA NACIONAL - UFV
+A la fecha Min. Max. Prom. Plazo Prom. Monto
+13-Ago - - - - -
+16-Ago - - - - -
+17-Ago - - - - -
+18-Ago - - - - -
+19-Ago - - - - -
+D. OTRAS OPERACIONES INTERBANCARIAS EN MONEDA NACIONAL - UFV (*)
+A la fecha Min. Max. Prom. Plazo Prom. Monto
+13-Ago - - - - -
+16-Ago - - - - -
+17-Ago - - - - -
+18-Ago - - - - -
+19-Ago - - - - -
+(*) Incluye operaciones de Banco Los Andes, Banco Solidario, Banco Fie, Mutuales y FFPs
+III.INDICADORES MACROECONOMICOS (En Millones)
+Fecha al: Emisión Reservas Dep. Banc. Dep. No Banc.
+4 Bs. $us $us $us 97
+13-Ago 19,509.50 8,771.50 7,095.00 1,480.30
+16-Ago 19,488.00 8,748.60 7,073.50 1,479.50
+17-Ago 19,449.50 8,764.10 7,031.80 1,480.20
+18-Ago 19,413.60 8,768.20 7,022.30 1,483.00
+19-Ago 19,342.00 8,789.3 p) n.d. n.d.
+(n.d.) No disponible
+(p) Dato preliminar
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+Fecha EFECTIVO TITULOS EFECTIVO TITULOS
+al: MN ME MUFV MN ME MUFV MN ME MUFV MN ME MUFV
+13-Ago 5,312.75 243.85 22.75 3.81 1.42 0.23 5,299.78 247.82 23.61 -6.09 -0.94 -0.28
+16-Ago 5,179.91 241.97 22.76 -0.31 0.98 0.25 5,293.07 246.84 23.42 -4.27 -0.46 -0.17
+17-Ago 5,037.24 241.69 23.36 5.99 -2.92 0.46 5,037.24 241.69 23.36 5.99 -2.92 0.46
+18-Ago 4,694.74 237.68 23.57 3.60 1.72 0.78 4,865.99 239.69 23.46 4.79 -0.60 0.62
+19-Ago 4,834.51 238.42 24.27 -1.50 0.65 0.70 4,855.50 239.27 23.73 2.70 -0.18 0.65
+(p) datos preliminares.
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(m) Libor
+semanas 19-Ago-10 17-Ago-10 17-Ago-10 19-Ago-10 19-Ago-10 TIPO DE CAMBIO (e) al 19/08/2010
+4 0.15 11,20 2.10 - 0.265 Argentina 3.938 Japón 85.325
+13 0.14 12,25 2.60 - 0.339 Reino Unido 0.641 México 12.708
+26 0.18 13,32 - 4.15 0.556 Brasil 1.756 Perú 2.800
+36 - - - - -
+52 - 13,90 4.26 0.919 Chile 507.300 Unión Europea 0.7799
+104 - - - - -
+Prime Rate 3.25
+Fed Funds 0.20
+(m) Mercado Secundario (e) Respecto al dólar
+V AVISO IMPORTANTE
+Comunicado 06/2010
+Se comunica a todas las entidades financieras que el Consejo de Administración de Valores del Tesoro (CAVT), ha determinado modificar las tasas de rendimiento nominal (tasa cupón) de los Bonos del Tesoro en MN en los
+Plazos de 2, 4, 6, 8, 10, 15, 20 y 30 años a 2.00%, 2.50%, 2.80%, 3.00%, 3.20%, 3.60%, 3.80% y 4.00% respectivamente. Las modificaciones entrarán en vigencia a partir de la próxima subasta de valores
+públicos No. 34/2010 de fecha 25 de agosto de 2010.
+ATENTAMENTE
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

@@ -1,0 +1,23 @@
+GerenciadeOperacionesMonetarias
+SubgerenciadeOperacionesdeMercadoAbierto
+DepartamentodeAnálisisyControldeOperacionesdeMercado
+RESULTADOSDESUBASTALETRASBCB9/2026
+BCB
+(enmiles)
+Cantidad Cantidad Motivode
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+ModalidadCompetitiva
+BOLIVIANOS
+CantidadOfertada: 100.000 Plazo: 91días /3meses
+Serie: LBN000132609
+50.000 BCB 6,7990 6,6800 6,9700 50.000
+50.000 BCB 6,7990 6,6800 6,9700 50.000
+1) 100.000 6,7990 6,6800 6,9700 100.000
+1)Tasaspromedioponderadadeadjudicación Motivoderechazo:
+ED=Excesodedemanda
+DPM=Decisióndepolíticamonetaria
+DPF=Decisióndepolíticafiscal
+Generadopor:fmurillo@bcb.gob.bo
+Página1de1
+SEOMA-reporteResultadoSubasta Fecha:25/02/202616:15:57

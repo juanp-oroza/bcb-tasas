@@ -1,0 +1,130 @@
+Al: 4-jun-2014
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us.3-jun-2014 Venta Efectiva $us.4-jun-2014 UFV
+4-jun-2014 6,86 6,96 0,00 0,00 1,94999
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Oferta de Valores para el día miércoles 04/06/2014
+No existe oferta
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN 21/05/2014 5,50 62.315.184,92 15 05/06/2014
+MN 22/05/2014 5,50 64.037.231,35 15 06/06/2014
+MN 23/05/2014 5,51 45.944.652,00 14 06/06/2014
+MN 23/05/2014 5,55 65.875.906,50 14 06/06/2014
+MN 26/05/2014 5,53 49.999.676,40 15 10/06/2014
+MN 26/05/2014 5,51 20.266.945,81 15 10/06/2014
+MN 27/05/2014 6,00 98.597.317,50 15 11/06/2014
+MN 28/05/2014 5,55 91.207.208,76 15 12/06/2014
+MN 29/05/2014 5,51 68.999.730,87 15 13/06/2014
+MN 29/05/2014 5,50 101.679.392,97 15 13/06/2014
+MN 30/05/2014 5,50 75.186.931,10 10 09/06/2014
+MN 30/05/2014 5,50 68.222.191,72 11 10/06/2014
+MN 02/06/2014 5,50 53.528.914,19 14 16/06/2014
+MN 02/06/2014 5,50 55.134.236,45 15 17/06/2014
+MN 03/06/2014 5,50 90.176.915,87 15 18/06/2014
+Total Vigente Bs 1.011.172.436,41
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0,00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 29/05/2014 al 04/06/2014
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible desde 29-05-2014 Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 250.000.000 5,50% 5,65% 6,00% 6,18% 15 10,50%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME, para colaterales en UFV es 8.50%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 29/05/2014 al 04/06/2014
+Moneda Saldo Disponible Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 238.827.563,59 5,50% 5,65% 6,00% 6,18% 15
+ME 25.000.000 4,00% 4,08% 4,50% 4,60% 15
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía del Fondo RAL (1)
+Tramos MN TEA a) ME TEA a)
+1er 7,00% 7,25% 5,50% 5,65%
+2do 7,50% 7,78% 6,00% 6,18%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+C. SUBASTA PÚBLICA DE VALORES PÚBLICOS Y SERVICIOS DE DEPÓSITOS BANCARIOS
+i. Subasta Electrónica de Valores Públicos de la semana 23/2014
+miércoles 04/06/14 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo Modalidad Cantidad
+LT-MN BCB 09:10 MN 91 Competitiva 100.000
+LT-MN BCB 09:20 MN 182 Competitiva 150.000
+LT-MN BCB 09:30 MN 273 Competitiva 290.000
+LT-MN BCB 09:40 MN 364 Competitiva 500.000
+BT-MN 2,00% BCB 09:50 MN 728 Competitiva 360.000
+BT-MN 2,50% TGN 09:10 MN 1.456 Competitiva 1.000
+BT-MN 2,80% TGN 09:20 MN 2.184 Competitiva 1.000
+BT-MN 3,00% TGN 09:30 MN 2.912 Competitiva 1.000
+BT-MN 3,20% TGN 09:40 MN 3.640 Competitiva 1.000
+BT-MN 3,60% TGN 09:50 MN 5.460 Competitiva 10.000
+BT-MN 3,80% TGN 10:00 MN 7.280 Competitiva 30.000
+BT-MN 4,00% TGN 10:10 MN 10.920 Competitiva 50.000
+BT-MN 4,50% TGN 10:20 MN 18.200 Competitiva 100.000
+ii.Subasta para Servicio Extendido de Depósitos Bancarios (SED-ME)
+No existe oferta para SED-ME
+iii.Subasta para Servicio Restringido de Depósitos Bancarios (SRD-ME)
+No existe oferta para SRD-ME
+iv. Créditos con cargo al Servicio Extendido de Depósitos (SED-ME)
+No existe oferta para SED-ME
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS CON PLAZO HASTA 30 DÍAS
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+28-may 5,50% 5,50% 5,50% 2 54.000 1,75% 1,75% 1,75% 2 3.000
+29-may 5,50% 5,50% 5,50% 5 8.000 1,75% 1,75% 1,75% 5 4.000
+30-may 5,50% 5,50% 5,50% 5 54.000 - - - - -
+02-jun 5,00% 5,00% 5,00% 2 19.000 1,75% 1,75% 1,75% 8 7.000
+03-jun - - - - - 1,75% 1,75% 1,75% 7 1.000
+B. OPERACIONES INTERBANCARIAS CON PLAZO MAYOR A 30 DIAS Y OTRAS OPERACIONES (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+28-may 4,00% 4,40% 4,14% 3 35.000 1,75% 1,75% 1,75% 7 7.000
+29-may 6,50% 6,50% 6,50% 1 30.000 - - - - -
+30-may 5,00% 6,50% 5,51% 6 60.000 - - - - -
+02-jun 6,00% 6,00% 6,00% 21 30.000 1,75% 1,75% 1,75% 7 2.000
+03-jun - - - - - 1,60% 1,75% 1,74% 9 12.000
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Banco Los Andes, Banco Solidario, Mutuales y FFPs
+III.INDICADORES MACROECONOMICOS (En Millones)
+Fecha al: Emisión Bs (*) Reservas $us (*) Dep. Banc. $us Dep. No Banc. $us
+28-may 34.662,77 14.623,53 12.932,97 2.500,29
+29-may 34.726,74 14.552,35 12.944,86 2.504,85
+30-may 34.634,11 14.540,69 13.041,19 2.525,21
+02-jun 34.790,47 14.544,79 n.d. n.d.
+03-jun 34.899,46 14.544,57p) n.d. n.d.
+(n.d.) No disponible
+(p) Dato preliminar
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+EFECTIVO TITULOS EFECTIVO TITULOS
+Fecha al: MN ME MUFV MN ME MUFV MN ME MUFV MN ME MUFV
+28-may 1.400,46 268,54 -0,76 8,08 7,81 -0,01 1.379,70 116,01 -1,03 -0,16 1,25 0,00
+29-may 1.428,25 93,81 -0,73 11,92 -2,93 -0,01 1.384,56 113,79 -1,00 1,05 0,84 0,00
+30-may 2.048,54 95,62 -0,75 -9,32 -4,29 0,01 1.444,92 112,13 -0,97 0,11 0,37 0,00
+02-jun 2.673,43 87,33 -0,77 -2,70 -2,37 0,01 1.618,90 108,00 -0,93 -1,44 -0,49 0,00
+03-jun 2.622,41 94,23 -0,77 20,03 3,69 0,04 2.622,41 94,23 -0,77 20,03 3,69 0,04
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 03- E ju E n U -2 U 014 03 A - r ju g n $ - 2 ( 0 *) 14 0 C 3 h - i j l u e n $ - 2 ( 0 * 1 * 4 ) 0 M 3- é j x u n M -2 N 0 (m 1 ) 4 03-j L u i n bo -2 r 014 TIPO DE CAMBIO (e) al 03-junio-2014
+4 0,03 - 4,10 - 0,151 Argentina 8,094 Japón 102,533
+13 0,03 26,80 3,99 - 0,227 Reino Unido 0,597 México 12,938
+26 0,05 27,52 - - 0,322 Brasil 2,277 Perú 2,782
+36 - - - - -
+52 - 28,22 - - 0,535 Chile 550,115 Unión Europea 0,7339
+104 - - - - -
+Prime Rate 3,25
+Fed Funds 0,09
+(m) Mercado Secundario (e) Respecto al dólar
+(*) En Argentina, las TR corresponden: a 13, 28 y 50 semanas
+(**) Chile, la TR corresponde a 4 y 13 semanas.
+Atentamente.
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

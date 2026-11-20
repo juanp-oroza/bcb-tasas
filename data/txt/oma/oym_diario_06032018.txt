@@ -1,0 +1,120 @@
+1nformación del 05-03-2018 al 06-03-2018
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+06/03/2018 6,86 6,96 2,24814
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 02/03/2018 al 06/03/2018
+Valor Moneda Plazo en Días Periodo de Protección (a) C V a a n lo ti r d e a s d ( b d ) e TR % (c)
+LB-MN MN 28 - 100.000 0,2000
+a) En dias, corresponde a los títulos con opción de rescate anticipado. El periodo de protección se contabiliza a partir de la fecha de emisión de los valores rescatables. Cuando la colocación de estos valores se realice en días posteriores a la fecha de emisión, a través de Mesa de Dinero,
+el periodo de protección se ajustará según el plazo restante que corresponda.
+b) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+c) Tasa de rendimiento efectiva.
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen reportos vigentes
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 01/03/2018 al 07/03/2018
+Moneda Saldo Diario Tasa TEA (e) Tasa TEA e) Plazo (En días) Tasa de
+Disponible desde 23-10-14 Subasta (d) Subasta Mesa (f) Mesa Máximo Valoración g)
+MN 600.000.000 2,50% 2,53% 3,00% 3,04% 15 7,50%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+d) Tasa vigente del 01/03/2018 al 07/03/2018.
+e) TEA referencial calculada para un plazo de 15 días.
+f) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+¿0 g) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME. Para colaterales en UFV la tasa es 5,50%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 01/03/2018 al 07/03/2018
+Moneda Saldo Disponible Tasa TEA (e) Tasa TEA (e) Plazo (En días)
+Semanal Subasta (d) Subasta Mesa (f) Mesa Máximo
+MN 3.000.000.000,00 2,50% 2,53% 3,00% 3,04% 15
+ME 25.000.000,00 4,00% 4,08% 4,50% 4,60% 15
+iv. Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (i) ME TEA (i)
+1er 4,00% 4,08% 5,50% 5,65%
+2do 4,50% 4,60% 6,00% 6,18%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+c C. DEPÓSITO ESPECIAL DE REGULACIÓN MONETARIA
+i. Operaciones de DERM vigentes
+No existe oferta
+D. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 10/2018
+miércoles 07/03/2018 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre pr P o e t r e i c o c d i o ó n d e (j ) Moneda Plazo (En días) Modalidad Cantidad
+LB-MN BCB 09:10 - MN 28 Competitiva 200.000
+LB-MN BCB 09:20 - MN 91 Competitiva 100.000
+LR-MN BCB 09:30 91 MN 182 Competitiva 100.000
+BT-MN 3,20% TGN 09:10 - MN 3.640 Competitiva 10.000
+BT-MN 3,60% TGN 09:20 - MN 5.460 Competitiva 10.000
+BT-MN 3,80% TGN 09:30 - MN 7.280 Competitiva 60.000
+BT-MN 4,00% TGN 09:40 - MN 10.920 Competitiva 60.000
+BT-MN 4,10% TGN 09:50 - MN 18.200 Competitiva 50.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+27-feb 2,10% 2,10% 2,10% 7 20.000 - - - - -
+28-feb 2,10% 2,50% 2,28% 18 160.000 2,23% 2,23% 2,23% 12 5.800
+01-mar - - - - - 2,23% 2,23% 2,23% 11 5.000
+02-mar - - - - - - - - - -
+05-mar - - - - - 2,23% 2,23% 2,23% 23 6.000
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN EL RUEDO DE LA BOLSA BOLIVIANA DE VALORES - 05/03/2018
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 1.012.619,17 BGA 2.11%
+Bonos del Banco Central de Bolivia BIS 1.99%
+Bonos de Largo Plazo 637.775,46 BNB 2.00%
+Bonos del Tesoro 9.322.081,63 BSO 2.10%
+Cupones de Bonos BTB 2.10% 2.01%
+Depósitos a Plazo Fijo 22.198.809,36 DPF BUN 3.60%
+Letras del Banco Central de Bolivia CJN
+Letras BCB Prepagables 9.948.575,36 FEF 2.10% 2.20% 2.20%
+Pagarés Bursátiles 28.561,18 FIE 2.09%
+Valores de Contenido Crediticio FPR 2.00%
+Total 43.148.422,18 BS NFB 2.15% 2.20%
+Fuente: BBV BEC 2.50% 2.30%
+BNB 2.10%
+BBB
+BSO 2.60%
+FIE 2.30%
+PAR 2.50%
+BLP TCB 2.30%
+TYS 2.30%
+BTS TGN 3.00%
+LRS BCB 0.74% 0.74%
+PGB TYS 2.30%
+BBB FCO 0.50%
+USD
+BLP POL 0.50%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 05/03/2018
+Mercado Bursátil Mercado Extrabursátil Consolidado
+Prom. Ponderado Tasas Prom. Tasas Prom. Tasas
+Moneda CVT Reporto General Min Max Extrabursátil Min Max General Min Max
+Plazos Hasta 45 Días
+ME 0.50% 0.50% 0.50% 0.50%
+MN 2.00% 2.00% 0.74% 3.60%
+MV
+Fuente:BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 5-m E a E r U -2 U 018 27- A fe r b g - 2 $ 0 18 27 C -f h e i b l - e 2 $ 0 18 M 5-m éx a r M -2 N 0 ( 1 m 8 ) 5 L - i m bo a r r - ( 2 $ 0 u 1 s 8 ) TIPO DE CAMBIO (e) al5-mar-18
+4 1,49 - - 7,50 1,702 Argentina 20,210 Japón 106,210
+13 1,63 - - 7,64 2,035 Reino Unido 0,723 México 18,851
+26 1,80 - - 7,80 2,229 Brasil 3,248 Perú 3,252
+36 - - - - -
+52 - - - 7,83 2,498 Chile 598,570 Unión Europea 0,8112
+Prime Rate 4,50
+Fed Funds 1 ,42
+(m) Mercado Secundario (e) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

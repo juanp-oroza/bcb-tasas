@@ -1,0 +1,59 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+3/11/2016
+RESULTADO DE SUBASTA BONOS DEL TESORO 44 / 2016 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 10,000 Plazo 3640 días / 10 años 0.0000%1.1994%
+0.0000%
+Serie BTNC05201644 TRN 3.20 %
+10,000 119.000 1.1994% -1.8791% -1.7057% 0 PI
+* 10,000 0
+Monto Ofertado: 10,000 Plazo 5460 días / 15 años 0.0000%1.7499%
+0.0000%
+Serie BTNC07801644 TRN 3.60 %
+10,000 124.550 1.7499% -1.6187% -1.4371% 0 PI
+10,000 124.200 1.7731% -1.5956% -1.4188% 0 PI
+10,000 124.097 1.7800% -1.5888% -1.4134% 0 PI
+10,000 124.097 1.7800% -1.5888% -1.4134% 0 PI
+10,000 124.097 1.7800% -1.5888% -1.4134% 0 PI
+10,000 124.097 1.7800% -1.5888% -1.4134% 0 PI
+* 60,000 0
+Monto Ofertado: 20,000 Plazo 7280 días / 20 años 1.8987%1.8987%
+1.8987%
+Serie BTNC10401644 TRN 3.80 %
+20,000 C 131.800 1.8987% -1.5725% -1.3561% 20,000
+20,000 131.779 1.8997% -1.5715% -1.3553% 0 E
+20,000 130.788 1.9500% -1.5225% -1.3185% 0 E
+20,000 128.267 2.0802% -1.3978% -1.2235% 0 E
+20,000 128.267 2.0802% -1.3978% -1.2235% 0 E
+20,000 128.267 2.0802% -1.3978% -1.2235% 0 E
+20,000 128.267 2.0802% -1.3978% -1.2235% 0 E
+* 140,000 131.800 1.8987% -1.5725% -1.3561% 20,000
+Monto Ofertado: 50,000 Plazo 10920días / 30 años 1.9969%1.9969%
+1.9969%
+Serie BTNC15601644 TRN 4.00 %
+50,000 C 145.397 1.9969% -1.4966% -1.2264% 50,000
+50,000 145.310 1.9999% -1.4937% -1.2244% 0 E
+* 100,000 145.397 1.9969% -1.4966% -1.2264% 50,000
+Monto Ofertado: 5,000 Plazo 18200días / 50 años 0.0000%2.4576%
+0.0000%
+Serie BTNC26001644 TRN 4.10 %
+5,000 147.400 2.4576% -0.9376% -0.7645% 0 PI
+5,000 147.316 2.4598% -0.9359% -0.7634% 0 PI
+* 10,000 0
+Monto Ofertado: 5,000 Plazo 36400días / 100 años 0.0000%3.6799%
+0.0000%
+Serie BTNC52001644 TRN 4.30 %
+5,000 116.435 3.6799% -0.1625% -0.1504% 0 PI
+5,000 113.500 3.7783% -0.1335% -0.1252% 0 PI
+* 10,000 0
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV

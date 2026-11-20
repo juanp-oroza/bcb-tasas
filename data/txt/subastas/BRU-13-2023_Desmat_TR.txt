@@ -1,0 +1,23 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+RESULTADOS DE SUBASTA BONOS RESCATABLES DEL BCB 13 / 2023 29/03/2023
+(en miles) Pág 1 de 1
+Monto Monto Motivo de
+Emisor T.R.
+Demandado Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV
+Monto Ofertado: 10.000 Plazo: 546días / 2años
+Serie: BRUR00782313 TRN: 0,60 %
+1.600 D 0,6000 % 1.600
+* 1.600 0,6000 % 1.600
+Monto Ofertado: 30.000 Plazo: 728días / 2años
+Serie: BRUR01042313 TRN: 1,00 %
+3.000 D 1,0000 % 3.000
+* 3.000 1,0000 % 3.000
+* Tasas promedio ponderado de adjudicación.
+Motivo de rechazo:
+DPM = Decisión de política monetaria D = BCB
+DPF = Decisión de política fiscal C = TGN
+Sistema de Subasta Electrónica

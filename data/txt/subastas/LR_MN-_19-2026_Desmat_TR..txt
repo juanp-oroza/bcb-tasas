@@ -1,0 +1,26 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS RESCATABLES BCB 19 / 2026
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+Cantidad Ofertada: 200.000 Plazo: 273días / 9 meses
+Serie: LRNR00392619
+10.788 BCB 10,4000 9,6400 10,5300 10.788
+5.000 BCB 10,4500 9,6800 10,5800 5.000
+48.000 BCB 10,4500 9,6800 10,5800 48.000
+1.000 BCB 10,5000 9,7300 10,6300 0 DPM
+50.000 BCB 10,5600 9,7800 10,6900 0 DPM
+1) 114.788 10,4415 9,6800 10,5700 63.788
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: jarnez@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta Fecha:06/05/2026 16:36:43

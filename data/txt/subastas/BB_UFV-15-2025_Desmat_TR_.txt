@@ -1,0 +1,29 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA BONOS BCB 15 / 2025
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+UNIDAD DE FOMENTO DE VIVIENDA
+Cantidad Ofertada: 30.000 Plazo: 546días / 1.5 años
+Serie: BBU000782515 TRN: 0,97 %
+800 BCB -3,9498 800
+2.260 BCB -3,6000 2.260
+500 BCB -2,0000 0 DPM
+1.100 BCB -2,0000 0 DPM
+1) 4.660 -3,6915 3.060
+Cantidad Ofertada: 40.000 Plazo: 728días / 2 años
+Serie: BBU001042515 TRN: 1,40 %
+5.143 BCB -3,2000 5.143
+1.100 BCB -3,0000 0 DPM
+1) 6.243 -3,2000 5.143
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta Fecha:09/04/2025 15:58:02

@@ -1,0 +1,99 @@
+Información del 07-09-2021 al 08-09-2021
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+08/09/21 6,86 6,96 2,36932
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 03/09/2021 al 07/08/2021
+No hubo oferta regular
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen operaciones de reporto vigentes
+ii. Reportos Excepcionales vigentes
+No existen reportos excepcionales vigentes
+iii. Oferta diaria de Reportos
+i. Vigente del 2/09/2021 al 08/09/2021
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (e) Tasa TEA (e) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (d) Subasta Mesa (f) Mesa Máximo Valoración (g)
+MN 250.000.000 6,00% 6,15% 6,50% 6,68% 60 11,00%
+ME 5.000.000 6,50% 6,71% 7,00% 7,24% 15 15,00%
+d) Tasa vigente del 2/09/2021 al 8/09/2021.
+e) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+f) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+g) Tasa para determinar el Valor de Ida en una operación de reporto. Para MN con valores de emisores privados: DPF AAA (12,50%) ,DPF AA1 (13,00%), DPF AA2 (13,70%), DPF AA3 (14,60%) y DPF A1(15,70). Para MN-UFV la tasa es 9,00%
+iv. Tasas para Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (i) ME TEA (i)
+1er 8,00% 8,32% 8,50% 8,86%
+2do 8,50% 8,86% 9,00% 9,41%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 36/2021
+miércoles 08/09/2021 Apertura: Hrs.9:00 am.
+Emisor Cierre pr P o e t r e i c o c d i o ó n d e (j ) Moneda Plazo (En días) Modalidad Cantidad de Titulos(k)
+LR-MN BCB 09:20 91 MN 273 Competitiva 5.000
+BT-MN 4,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 5,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 5,10% TGN 09:50 - MN 18.200 Competitiva 200.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+(k) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+1-sep 5.00% 5.00% 5.00% 5 30.000 1,00% 1,00% 1,00% 9 10.000
+2-sep 5.00% 5.00% 5.00% 5 50.000 - - - - -
+3-sep 5.00% 5.00% 5.00% 5 40.000 - - - - -
+6-sep 5.00% 5.00% 5.00% 4 30.000 - - - - -
+7-sep 5.00% 5.00% 5.00% 6 50.000 - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 7/9/2021
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 45.741,12 BEC 1,00% 0,90% 0,92%
+Bonos del Banco Central de Bolivia BME 2,52% 1,00% 1,31%
+Bonos de Largo Plazo 315.681,23 BNB 1,02% 1,09% 1,00%
+Bonos Municipales BSO 1,07% 1,50%
+Bonos del Tesoro 2.885.138,01 DPF BTB 0,99% 1,10%
+Cupones de Bonos FFO 1,32%
+BS
+Letras del Tesoro FIE 1,20% 1,09%
+Depósitos a Plazo Fijo 25.047.556,41 FSL 2,93% 2,90%
+Letras del Banco Central de Bolivia NFB 1,03%
+Letras BCB Prepagables BBB BNB 2,00%
+Pagarés Bursátiles BLP EPE 2,50%
+Valores de Contenido Crediticio BTS TGN 2,50%
+Total 28.294.116,77 Fuente: BBV
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 7/9/2021
+}
+Mercado Bursátil
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 1.69% 1.15% 1.18% 0.90% 4.50%
+MU
+ME
+MY
+MV
+Fuente:BBV
+(*) Incluye cifras de MN-UFV.
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(k) Libor ($us)
+TIPO DE CAMBIO (l) al 7-sep.-2021
+semanas 7-sep.-2021 1-sep.-2021 1-sep.-2021 7-sep.-2021 7-sep.-2021
+4 0,03 - 1,49 4,49 0,08 Argentina 97,99 Japón 110,28
+13 0,04 - 1,85 4,80 0,12 Reino Unido 0,73 México 19,93
+26 0,05 - - 5,13 0,15 Brasil 5,17 Perú 4,09
+52 - - - 5,50 0,22 Chile 780,70 Unión Europea 0,84
+Prime Rate 3,25
+Fed Funds 0,08
+(k) Mercado Secundario. (l) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

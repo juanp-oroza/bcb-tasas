@@ -1,0 +1,54 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+12/3/2008
+RESULTADO DE SUBASTA LETRAS DEL TESORO 11 / 2008 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV (En UFVs)
+Monto Ofertado 80,000 Plazo 364 días
+Serie LTU00520811
+1,600 D 97.985 2.0338% 1.9929% 2.0336% 1,600
+5,000 D 97.970 2.0493% 2.0077% 2.0491% 5,000
+15,000 D 97.969 2.0503% 2.0087% 2.0501% 15,000
+20,000 D 97.915 2.1060% 2.0621% 2.1058% 20,000
+22,500 D 97.910 2.1112% 2.0670% 2.1109% 22,500
+4,000 D 97.902 2.1194% 2.0749% 2.1192% 3,180
+8,000 D 97.902 2.1194% 2.0749% 2.1192% 6,360
+8,000 D 97.902 2.1194% 2.0749% 2.1192% 6,360
+1,000 97.901 2.1204% 2.0759% 2.1202% 0 E
+5,000 97.901 2.1204% 2.0759% 2.1202% 0 E
+20,000 97.901 2.1204% 2.0759% 2.1202% 0 E
+1,000 97.901 2.1204% 2.0759% 2.1202% 0 E
+* 111,100 97.926 2.0947% 2.0512% 2.0944% 80,000
+Moneda Nacional
+Monto Ofertado 100,000 Plazo 91 días
+Serie LTN00130811
+80,000 D 98.226 7.1448% 7.0180% 7.3377% 80,000
+20,000 98.201 7.2473% 7.1169% 7.4459% 0 PI
+30,000 98.200 7.2514% 7.1209% 7.4502% 0 PI
+* 130,000 98.226 7.1448% 7.0180% 7.3377% 80,000
+Monto Ofertado 130,000 Plazo 182 días
+Serie LTN00260811
+7,000 D 96.255 7.6959% 7.4077% 7.8423% 7,000
+50,000 D 96.254 7.6980% 7.4097% 7.8445% 50,000
+* 57,000 96.254 7.6980% 7.4097% 7.8445% 57,000
+Monto Ofertado 140,000 Plazo 364 días
+Serie LTN00520811
+50,000 D 92.040 8.5534% 7.8725% 8.5494% 50,000
+16,000 D 92.020 8.5767% 7.8923% 8.5728% 16,000
+30,000 D 92.020 8.5767% 7.8923% 8.5728% 30,000
+* 96,000 92.030 8.5651% 7.8824% 8.5611% 96,000
+Moneda Extranjera
+Monto Ofertado 1,000 Plazo 91 días
+Serie LTE00130811
+1,000 D 98.880 4.4810% 4.4308% 4.5565% 1,000
+400 98.820 4.7239% 4.6681% 4.8079% 0 E
+* 1,400 98.880 4.4810% 4.4308% 4.5565% 1,000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

@@ -1,0 +1,125 @@
+Información del 02-09-2014 al 03-09-2014
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us.2-sep-2014 Venta Efectiva $us.3-sep-2014 UFV
+3-sep-2014 6,86 6,96 100.000,00 100.000,00 1,98278
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Oferta de Valores para el día miércoles 03/09/2014
+No existe oferta
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN 21/08/2014 6,00 69.999.932,60 14 04/09/2014
+MN 21/08/2014 6,00 69.999.948,20 15 05/09/2014
+MN 25/08/2014 6,00 50.179.940,31 15 09/09/2014
+MN 26/08/2014 6,00 65.168.014,15 15 10/09/2014
+MN 27/08/2014 6,00 128.804.174,28 12 08/09/2014
+MN 28/08/2014 6,00 59.282.469,58 15 12/09/2014
+MN 29/08/2014 6,00 64.573.465,46 14 12/09/2014
+MN 02/09/2014 6,00 27.944.976,50 15 17/09/2014
+Total Vigente Bs 535.952.921,08
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0,00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 28/08/2014 al 03/09/2014
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible desde 25-07-2014 d) Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 400.000.000 6,00% 6,18% 6,50% 6,71% 15 11,00%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME, para colaterales en UFV es 9,00%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 28/08/2014 al 03/09/2014
+Moneda Saldo Disponible Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 1.464.047.078,92 6,00% 6,18% 6,50% 6,71% 15
+ME 25.000.000 4,00% 4,08% 4,50% 4,60% 15
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía del Fondo RAL (1)
+Tramos MN TEA a) ME TEA a)
+1er 7,50% 7,78% 5,50% 5,65%
+2do 8,00% 8,32% 6,00% 6,18%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+C. SUBASTA PÚBLICA DE VALORES PÚBLICOS Y SERVICIOS DE DEPÓSITOS BANCARIOS
+i. Subasta Electrónica de Valores Públicos de la semana 36/2014
+miércoles 03/09/14 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo Modalidad Cantidad
+LB-MN BCB 09:10 MN 91 Competitiva 30.000
+LB-MN BCB 09:20 MN 182 Competitiva 80.000
+LB-MN BCB 09:30 MN 273 Competitiva 220.000
+LB-MN BCB 09:40 MN 364 Competitiva 430.000
+BB-MN 2,00% BCB 09:50 MN 728 Competitiva 290.000
+BT-MN 2,50% TGN 09:10 MN 1.456 Competitiva 1.000
+BT-MN 2,80% TGN 09:20 MN 2.184 Competitiva 1.000
+BT-MN 3,00% TGN 09:30 MN 2.912 Competitiva 1.000
+BT-MN 3,20% TGN 09:40 MN 3.640 Competitiva 1.000
+BT-MN 3,60% TGN 09:50 MN 5.460 Competitiva 10.000
+BT-MN 3,80% TGN 10:00 MN 7.280 Competitiva 30.000
+BT-MN 4,00% TGN 10:10 MN 10.920 Competitiva 40.000
+BT-MN 4,50% TGN 10:20 MN 18.200 Competitiva 70.000
+ii.Subasta para Servicio Extendido de Depósitos Bancarios (SED-ME)
+No existe oferta para SED-ME
+iii.Subasta para Servicio Restringido de Depósitos Bancarios (SRD-ME)
+No existe oferta para SRD-ME
+iv. Créditos con cargo al Servicio Extendido de Depósitos (SED-ME)
+No existe oferta para SED-ME
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+27-ago - - - - - 4,50% 4,50% 4,50% 4 4.000
+28-ago - - - - - - - - - -
+29-ago - - - - - 4,50% 4,50% 4,50% 7 2.000
+01-sep - - - - - 4,50% 4,50% 4,50% 4 2.000
+02-sep - - - - - - - - - -
+B. OPERACIONES INTERBANCARIAS DE OTRAS ENTIDADES (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+27-ago 5,70% 6,00% 5,78% 11 50.000 4,40% 4,40% 4,40% 7 1.000
+28-ago - - - - - 4,20% 4,20% 4,20% 11 3.000
+29-ago - - - - - - - - - -
+01-sep 5,90% 5,90% 5,90% 4 30.000 - - - - -
+02-sep - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Banco Los Andes, Banco Solidario, Banco FIE, Banco Fortaleza,Mutuales y FFPs
+III.INDICADORES MACROECONOMICOS (En Millones)
+Fecha al: Emisión Bs (*) Reservas $us (*) Dep. Banc. $us Dep. No Banc. $us
+27-ago 35.720,18 14.928,08 14.636,29 1.078,89
+28-ago 35.665,83 14.928,06 14.661,63 1.078,97
+29-ago 35.635,03 15.395,17 13.807,21 1.088,76
+01-sep 35.799,37 15.380,51 n.d n.d
+02-sep 35.903,31 15.365,44(p) n.d n.d
+(n.d.) No disponible
+(p) Dato preliminar
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+EFECTIVO TITULOS EFECTIVO TITULOS
+Fecha al:
+MN ME MUFV MN ME MUFV MN ME MUFV MN ME MUFV
+27-ago 1.850,75 65,32 -3,24 -1,06 -4,64 0,00 1.840,83 62,53 -3,24 -4,27 -9,87 0,00
+28-ago 1.909,17 260,69 -3,21 -16,42 -3,77 0,00 1.863,61 128,58 -3,23 -8,32 -7,83 0,00
+29-ago 1.959,48 85,51 -3,14 -18,95 5,97 0,00 1.887,58 117,81 -3,21 -10,98 -4,38 0,00
+01-sep 2.481,52 80,37 -3,14 18,74 6,03 0,00 1.992,97 103,23 -3,18 -9,01 0,06 0,00
+02-sep 3.090,13 106,10 -3,16 65,13 -2,41 -0,01 2.130,11 103,59 -3,17 0,26 -0,25 0,00
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 02- E se E p U -2 U 014 26 A - r a g g o $ - 2 ( 0 *) 14 2 C 6 h - i a l g e o $ - 2 ( 0 * 1 *) 4 0 M 2- é s x e p M -2 N 0 (m 1 ) 4 02-s L e ib p o -2 r 014 TIPO DE CAMBIO (e) al 02-septiembre-2014
+4 - - 3,29 - 0,157 Argentina 8,407 Japón 105,100
+13 0,02 26,86 - - 0,234 Reino Unido 0,607 México 13,119
+26 0,04 - - - 0,329 Brasil 2,242 Perú 2,849
+36 - - - - -
+52 - - - - 0,565 Chile 589,200 Unión Europea 0,7615
+104 - - - - -
+Prime Rate 3,25
+Fed Funds 0,07
+(m) Mercado Secundario (e) Respecto al dólar
+(*) En Argentina, la TR corresponden: a 14 semanas.
+(**) Chile, la TR corresponde a 4 semanas.
+Atentamente.
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

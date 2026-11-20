@@ -1,0 +1,21 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+RESULTADOS DE SUBASTA LETRAS DEL BCB 36 / 2019 04/09/2019
+(en miles) Pág 1 de 1
+Monto Monto Motivo de
+Emisor T.R. T.D. TEA
+Demandado Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 100.000 Plazo: 91días
+Serie: LBN000131936
+14.000 0,3984 % 0,3980 % 0,3990 % 0 DPM
+4.000 0,3984 % 0,3980 % 0,3990 % 0 DPM
+1.000 0,3984 % 0,3980 % 0,3990 % 0 DPM
+* 19.000 0
+* Tasas promedio ponderado de adjudicación.
+Motivo de rechazo:
+DPM = Decisión de política monetaria D = BCB
+DPF = Decisión de política fiscal C = TGN
+Sistema de Subasta Electrónica

@@ -1,0 +1,124 @@
+Al: 6-dic-2013
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us.5-dic-2013 Venta Efectiva $us.6-dic-2013 UFV
+6-dic-2013 6,86 6,96 1.600.000 1.600.000 1,89131
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i) LT y BT Vigente del 06/12/2013 al 10/12/2013
+Título Moneda Plazo (Días) Cantidad de Valores TD TR * TEA P U % **
+LT MN 364 150.000 3,7513% 3,8992% 3,8984% 96,207
+BT 2.00% MN 728 50.000 - 4,0996% - 95,965
+CD (1) MN 350 23.800 4,30% 4,49% 4,49% 95,816
+Oferta Disponible …………………………… 223.800
+* Para los BTs se utiliza TR en lugar de TEA..
+(1) En cumplimiento a las determinaciones del Acta de Directorio N° 053/2013, la oferta está dirigida exclusivamente a las Entidades que Administran los Fondos del Sistema Integral de Pensiones.
+** El precio unitario está calculado para el día viernes 6-12-2013
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN 29/11/2013 4,50 72.579.230 14 13/12/2013
+Total Vigente Bs. 72.579.230
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0,00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 05/12/2013 al 11/12/2013
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 75.000.000 4,50% 4,60% 5,00% 5,12% 15 9,50%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME, para colaterales en UFV es 7.00%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 05/12/2013 al 11/12/2013
+Moneda Saldo Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 302.420.770 4,50% 4,60% 5,00% 5,12% 15
+ME 25.000.000 4,00% 4,08% 4,50% 4,60% 15
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía del Fondo RAL (1)
+Tramos MN TEA a) ME TEA a)
+1er 6,00% 6,18% 5,50% 5,65%
+2do 6,50% 6,71% 6,00% 6,18%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+C. SUBASTA PÚBLICA DE VALORES PÚBLICOS Y SERVICIOS DE DEPÓSITOS BANCARIOS
+i. Subasta Electrónica de Valores Públicos de la semana 50/2013
+Miércoles 11/12/13 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo Modalidad Cantidad
+LT-MN BCB 09:10 MN 91 Competitiva 50.000
+LT-MN BCB 09:20 MN 182 Competitiva 110.000
+LT-MN BCB 09:30 MN 273 Competitiva 290.000
+LT-MN BCB 09:40 MN 364 Competitiva 380.000
+BT-MN 2,00% BCB 09:50 MN 728 Competitiva 170.000
+BT-MN 2,50% TGN 09:10 MN 1.456 Competitiva 1.000
+BT-MN 2,80% TGN 09:20 MN 2.184 Competitiva 1.000
+BT-MN 3,00% TGN 09:30 MN 2.912 Competitiva 1.000
+BT-MN 3,20% TGN 09:40 MN 3.640 Competitiva 1.000
+BT-MN 3,60% TGN 09:50 MN 5.460 Competitiva 30.000
+BT-MN 3,80% TGN 10:00 MN 7.280 Competitiva 30.000
+BT-MN 3,90% TGN 10:10 MN 9.100 Competitiva 30.000
+BT-MN 4,00% TGN 10:20 MN 10.920 Competitiva 50.000
+BT-MN 4,50% TGN 10:30 MN 18.200 Competitiva 50.000
+No existe oferta para SED-ME
+iii.Subasta para Servicio Restringido de Depósitos Bancarios (SRD-ME)
+No existe oferta para SRD-ME
+iv. Créditos con cargo al Servicio Extendido de Depósitos (SED-ME)
+No existe oferta para SED-ME
+5,50% 7 días
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS CON PLAZO HASTA 30 DÍAS
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+29-nov 4,49% 4,50% 4,49% 5 120.000 - - - - -
+02-dic 4,49% 4,49% 4,49% 4 40.000 - - - - -
+03-dic - - - - - - - - - -
+04-dic - - - - - 2,25% 2,25% 2,25% 6 6.000
+05-dic 4,50% 4,50% 4,50% 11 50.000 - - - - -
+B. OPERACIONES INTERBANCARIAS CON PLAZO MAYOR A 30 DIAS Y OTRAS OPERACIONES (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+29-nov 3,50% 4,45% 3,85% 9 55.000 - - - - -
+02-dic - - - - - 2,50% 2,50% 2,50% 2 2.000
+03-dic - - - - - - - - - -
+04-dic - - - - - 1,50% 2,25% 1,90% 9 6.000
+05-dic - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Banco Los Andes, Banco Solidario, Mutuales y FFPs
+III.INDICADORES MACROECONOMICOS (En Millones)
+Fecha al: Emisión Bs (*) Reservas $us (*) Dep. Banc. $us Dep. No Banc. $us
+29-nov 33,376,50 14.228,17 12.097,50 2.466,50
+02-dic 33.960,90 14,227.28 12.244,70 2.459,50
+03-dic 34,097.90 14.191,32 12.193,30 2.457,30
+04-dic 34.308,30 14.206,36 12.204,20 2.458,60
+05-dic 34.551,10 14,182,90 p) n.d. n.d.
+(n.d.) No disponible
+(p) Dato preliminar
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+EFECTIVO TITULOS EFECTIVO TITULOS
+Fecha al:
+MN ME MUFV MN ME MUFV MN ME MUFV MN ME MUFV
+29-nov 2.080,37 273,70 0,77 -40,17 0,56 0,00 2.090,76 309,49 1,03 -9,64 -0,06 0,00
+02-dic 2.726,76 267,96 0,78 40,68 -0,34 0,00 2.134,71 301,41 0,97 -10,41 0,01 0,00
+03-dic 2.935,98 270,08 0,73 25,16 -5,79 -0,02 2.935,98 270,08 0,73 25,16 -5,79 -0,02
+04-dic 2.663,49 267,15 0,48 23,41 -6,78 -0,01 2.799,73 268,62 0,60 24,29 -6,29 -0,01
+05-dic 2.338,18 281,88 0,50 20,78 3,98 0,02 2.645,88 273,04 0,57 23,12 -2,86 0,00
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 05- E d E ic U -2 U 013 03 A - r d g ic $ -2 ( 0 *) 13 03 C -d h i i c l - e 2 $ 0 1 3 0 M 5- é d x i c M -2 N 0 (m 13 ) 05- L d i i b c- o 2 r 013 TIPO DE CAMBIO (e) al 5-diciembre-2013
+4 0,02 - - - 0,168 Argentina 6,226 Japón 101,726
+13 0,05 15,66 - - 0,242 Reino Unido 0,612 México 13,086
+26 0,09 16,55 - - 0,346 Brasil 2,357 Perú 2,802
+36 - - - -
+52 - 17,71 - - 0,577 Chile 529,842 Unión Europea 0,7316
+104 - - - - -
+Prime Rate 3,25
+Fed Funds 0,09
+(m) Mercado Secundario (e) Respecto al dólar
+(*) En Argentina, las TR corresponden: a 16, 27 y 50 semanas.
+Atentamente.
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

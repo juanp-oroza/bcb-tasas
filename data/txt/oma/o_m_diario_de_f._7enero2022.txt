@@ -1,0 +1,103 @@
+Información del 06-01-2022 al 07-01-2022
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+07/01/22 6,86 6,96 2,37418
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 07/01/2022 al 11/01/2022
+No existe oferta
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen operaciones de reporto vigentes
+ii. Oferta diaria de Reportos
+i. Vigente del 06/01/2022 al 12/01/2022
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (c) Subasta Mesa (e) Mesa Máximo Valoración (f)
+MN 250.000.000 6,00% 6,15% 6,50% 6,68% 60 11,00%
+ME 5.000.000 6,50% 6,71% 7,00% 7,24% 15 15,00%
+c) Tasa vigente del 06/01/2022 al 12/01/2022
+d) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa para determinar el Valor de Ida en una operación de reporto. Para MN con valores de emisores privados: DPF AAA (12,50%) ,DPF AA1 (13,00%), DPF AA2 (13,70%), DPF AA3 (14,60%) y DPF A1(15,70). Para MN-UFV la tasa es 9,00%
+iii. Tasas para Créditos con garantía del Fondo RAL (g)
+Tramos MN TEA (h) ME TEA (h)
+1er 8,00% 8,32% 8,50% 8,86%
+2do 8,50% 8,86% 9,00% 9,41%
+g) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+h) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 02/2022
+miércoles 12/01/2022 Apertura: Hrs.9:00 am.
+Emisor Cierre pr P o e t r e i c o c d i o ó n d e (i ) Moneda Plazo (En días) Modalidad Cantidad de Titulos(j)
+LR-MN BCB 09:20 91 MN 273 Competitiva 20.000
+BT-MN 4,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 5,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 5,10% TGN 09:50 - MN 18.200 Competitiva 200.000
+(i) En días, corresponde a los títulos con opción de rescate anticipado.
+(j) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+31-dic - - - - - - - - - -
+3-ene 8,50% 8,50% 8,50% 24 8.000 - - - - -
+4-ene - - - - - - - - - -
+5-ene - - - - - - - - - -
+6-ene - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 6/1/2022
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 79.866,98 BEC 1,19%
+Bonos del Banco Central de Bolivia BME 1,00% 3,00% 3,00%
+Bonos de Largo Plazo 609.920,55 BNB 2,50%
+Bonos Municipales BSO 1,94%
+Bonos del Tesoro 439.953,64 BTB 1,00% 1,20% 1,20%
+Cupones de Bonos 3.510.634,87 DPF FEF 2,50%
+Letras del Tesoro FFO 1,20% 1,20%
+Depósitos a Plazo Fijo 16.235.695,01 FIE 4,00% 2,91% 3,81%
+Letras del Banco Central de Bolivia FPR 8,00%
+BS
+Letras BCB Prepagables FSL 3,96%
+Pagarés Bursátiles NFB 1,26%
+Valores de Contenido Crediticio 29.446,06 BBB BNB 2,89%
+Total 20.905.517,11 CRE 4,35%
+Fuente: BBV BLP EPE 3,00%
+SBC 3,80%
+BTS TGN 3,47%
+CUP TGN 3,56%
+VTD FUB 4,00%
+USD DPF BSO 0,50%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 6/1/2022
+}
+Mercado Bursátil
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 2,60% 2,60% 1,00% 8,00%
+MU
+ME 0,50% 0,50% 0,50% 0,50%
+MY
+MV
+Fuente:BBV
+(*) Incluye cifras de MN-UFV.
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(j) Libor ($us)
+TIPO DE CAMBIO (l) al 6-ene.-2022
+semanas 6-ene.-2022 4-ene.-2022 4-ene.-2022 6-ene.-2022 6-ene.-2022
+4 0,05 - 4,25 5,53 0,10 Argentina 103,23 Japón 115,84
+13 0,09 - 5,06 5,95 0,23 Reino Unido 0,74 México 20,50
+26 0,22 - - 6,42 0,37 Brasil 5,68 Perú 3,97
+52 - - - 7,05 0,65 Chile 837,13 Unión Europea 0,89
+Prime Rate 3,25
+Fed Funds 0,08
+(j) Mercado Secundario. (l) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

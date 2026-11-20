@@ -1,0 +1,29 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS BCB 2 / 2024
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+Cantidad Ofertada: 75.000 Plazo: 63días / 2 meses
+Serie: LBN000092402
+50.000 BCB 1,5000 1,5000 1,5100 0 DPM
+1) 50.000 0
+Cantidad Ofertada: 75.000 Plazo: 182días / 6 meses
+Serie: LBN000262402
+50.000 BCB 2,9000 2,8600 2,9200 0 DPM
+10.000 BCB 3,2900 3,2400 3,3200 0 DPM
+75.000 BCB 3,3000 3,2500 3,3300 0 DPM
+1) 135.000 0
+Motivo de rechazo:
+1) Tasas promedio ponderado de adjudicación.
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: jvega@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta
+Fecha:10/01/2024 15:07:55

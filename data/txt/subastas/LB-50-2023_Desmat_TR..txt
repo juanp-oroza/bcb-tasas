@@ -1,0 +1,31 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS BCB 50 / 2023
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+Cantidad Ofertada: 50.000 Plazo: 63días / 2 meses
+Serie: LBN000092350
+50.000 BCB 0,7500% 0,7500% 0,7500% 50.000
+1) 50.000 0,7500% 0,7500% 0,7500% 50.000
+Cantidad Ofertada: 50.000 Plazo: 91días / 3 meses
+Serie: LBN000132350
+50.000 BCB 1,0000% 1,0000% 1,0000% 50.000
+1) 50.000 1,0000% 1,0000% 1,0000% 50.000
+Cantidad Ofertada: 50.000 Plazo: 182días / 6 meses
+Serie: LBN000262350
+50.000 BCB 2,7000% 2,6600% 2,7200% 50.000
+1) 50.000 2,7000% 2,6600% 2,7200% 50.000
+Motivo de rechazo:
+1) Tasas promedio ponderado de adjudicación.
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: jvega@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta
+Fecha:13/12/2023 16:14:39

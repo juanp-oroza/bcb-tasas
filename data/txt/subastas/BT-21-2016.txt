@@ -1,0 +1,26 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+25/5/2016
+RESULTADO DE SUBASTA BONOS DEL TESORO 21 / 2016 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 10,000 Plazo 18200días / 50 años 2.7489%2.7489%
+2.7489%
+Serie BTNC26001621 TRN 4.10 %
+10,000 C 136.798 2.7489% -0.7279% -0.6179% 10,000
+10,000 136.796 2.7490% -0.7278% -0.6178% 0 E
+* 20,000 136.798 2.7489% -0.7279% -0.6179% 10,000
+Monto Ofertado: 20,000 Plazo 36400días / 100 años 3.9950%3.9950%
+3.9950%
+Serie BTNC52001621 TRN 4.30 %
+20,000 C 107.500 3.9950% -0.0742% -0.0715% 20,000
+* 20,000 107.500 3.9950% -0.0742% -0.0715% 20,000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV

@@ -1,0 +1,99 @@
+Información del 15-02-2019 al 18-02-2019
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+18/02/2019 6,86 6,96 2,29535
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+No existe oferta
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen reportos vigentes
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 14/02/2019 al 20/02/2019
+Moneda Monto Diario Tasa TEA (f) Tasa TEA (f) Plazo (En días) Tasa de
+Disponible desde 23-10-14 Subasta (e) Subasta Mesa (g) Mesa Máximo Valoración (h)
+MN 600.000.000 2,50% 2,53% 3,00% 3,04% 15 7,50%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+e) Tasa vigente del 14/02/2019 al 20/02/2019.
+f) TEA referencial calculada para un plazo de 15 días.
+g) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+¿0 h) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME. Para colaterales en UFV la tasa es 5,50%
+iii. Créditos con garantía del Fondo RAL (i)
+Tramos MN TEA (j) ME TEA (j)
+1er 3,50% 3,56% 5,50% 5,65%
+2do 4,00% 4,08% 6,00% 6,18%
+i) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+j) TEA calculada para un plazo de 7 días.
+c C. DEPÓSITO ESPECIAL DE REGULACIÓN MONETARIA
+i. Operaciones de DERM vigentes
+No existe oferta
+D. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 08/2019
+miércoles 20/02/2019 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre pr P o e t r e i c o c d i o ó n d e (j ) Moneda Plazo (En días) Modalidad Cantidad
+LB-MN BCB 09:10 - MN 91 Competitiva 400.000
+BT-MN 3,20% TGN 09:10 - MN 3.640 Competitiva 20.000
+BT-MN 3,60% TGN 09:20 - MN 5.460 Competitiva 60.000
+BT-MN 3,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 4,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 4,10% TGN 09:50 - MN 18.200 Competitiva 120.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+11-feb - - - - - 2,80% 2,80% 2,80% 7 1.500
+12-feb - - - - - 2,80% 2,80% 2,80% 8 5.000
+13-feb - - - - - - - - - -
+14-feb - - - - - - - - - -
+15-feb - - - - - 2,80% 2,80% 2,80% 7 6.500
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN EL RUEDO DE LA BOLSA BOLIVIANA DE VALORES 15/02/2019
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 551.349,49 BS BGA 2.60%
+Bonos del Banco Central de Bolivia BIS 2.15%
+Bonos de Largo Plazo 99,40 BME 2.30% 2.60%
+Bonos Municipales BSO 2.20% 2.35%
+Bonos del Tesoro DPF BTB 2.20% 2.20%
+Cupones de Bonos BUN 2.69% 2.60%
+Depósitos a Plazo Fijo 16.222.342,42 FEF 2.30%
+Letras del Banco Central de Bolivia FFO 2.30%
+Letras BCB Prepagables FIE 3.00% 2.31%
+Pagarés Bursátiles NFB 2.59%
+Valores de Contenido Crediticio 121.663,36 BNB 3.00%
+BBB
+Total 16.895.454,67 FIE 3.00% 3.00%
+Fuente: BBV CRP 3.50%
+VTD
+MII 3.00%
+DPF BUN 1.00%
+USD
+BLP TRA 0.90%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 15/02/2019
+Mercado Bursátil Mercado Extrabursátil Consolidado
+Prom. Ponderado Tasas Prom. Tasas Prom. Tasas
+Moneda CVT Reporto General Min Max Extrabursátil Min Max General Min Max
+Plazos Hasta 45 Días
+ME 1.00% 1.00% 0.90% 1.00%
+MN 3.22% 2.52% 2.53% 2.15% 3.50%
+MV
+Fuente:BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 15- E fe E b U -2 U 019 12- A fe r b g - 2 $ 0 19 12 C -f h eb il - e 2 $ 0 19 M 15 é -f x e b M -2 N 0 ( 1 m 9 ) 1 L 5 i - b f o e r b - ( 2 $ 0 u 1 s 9 ) TIPO DE CAMBIO (e) al15-feb-19
+4 2,42 - - 7,98 2,480 Argentina 38,595 Japón 110,460
+13 2,37 - - 8,12 2,683 Reino Unido 0,776 México 19,271
+26 2,43 - - 8,20 2,754 Brasil 3,703 Perú 3,327
+52 - - - 8,22 2,906 Chile 663,850 Unión Europea 0,8853
+Prime Rate 5,50
+Fed Funds 2,40
+(m) Mercado Secundario. (e) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

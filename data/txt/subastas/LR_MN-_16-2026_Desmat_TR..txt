@@ -1,0 +1,58 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS RESCATABLES BCB 16 / 2026
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+Cantidad Ofertada: 500.000 Plazo: 182días / 6 meses
+Serie: LRNR00262616
+1.000 BCB 9,1000 8,7000 9,3000 1.000
+1.000 BCB 9,1300 8,7300 9,3400 1.000
+1.000 BCB 9,1500 8,7500 9,3600 1.000
+2.000 BCB 10,4000 9,8800 10,6700 0 DPM
+1.000 BCB 10,4000 9,8800 10,6700 0 DPM
+1) 6.000 9,1267 8,7200 9,3300 3.000
+Cantidad Ofertada: 1.500.000 Plazo: 273días / 9 meses
+Serie: LRNR00392616
+5.000 BCB 10,3891 9,6300 10,5200 5.000
+19.419 BCB 10,3899 9,6300 10,5200 19.419
+118.667 BCB 10,3900 9,6300 10,5200 118.667
+10.000 BCB 10,3900 9,6300 10,5200 10.000
+10.785 BCB 10,3900 9,6300 10,5200 10.785
+2.000 BCB 10,4000 9,6400 10,5300 2.000
+21.706 BCB 10,4000 9,6400 10,5300 21.706
+18.340 BCB 10,4000 9,6400 10,5300 18.340
+1.000 BCB 10,4000 9,6400 10,5300 1.000
+32.365 BCB 10,4000 9,6400 10,5300 32.365
+2.697 BCB 10,4050 9,6400 10,5300 0 DPM
+2.000 BCB 10,4100 9,6500 10,5400 0 DPM
+2.000 BCB 10,4100 9,6500 10,5400 0 DPM
+2.000 BCB 10,4100 9,6500 10,5400 0 DPM
+3.000 BCB 10,4300 9,6700 10,5600 0 DPM
+4.000 BCB 10,4500 9,6800 10,5800 0 DPM
+3.000 BCB 10,4500 9,6800 10,5800 0 DPM
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: yrodriguez@bcb.gob.bo
+Página 1 de 2
+SEOMA-reporteResultadoSubasta Fecha:15/04/2026 15:47:35
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+1) 257.979 10,3931 9,6300 10,5200 239.282
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: yrodriguez@bcb.gob.bo
+Página 2 de 2
+SEOMA-reporteResultadoSubasta Fecha:15/04/2026 15:47:35

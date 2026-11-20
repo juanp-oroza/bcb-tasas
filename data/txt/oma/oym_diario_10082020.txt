@@ -1,0 +1,155 @@
+Información del 07-08-2020 al 10-08-2020
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+10/08/2020 6,86 6,96 2,35296
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 10/08/2020 al 11/08/2020
+Valor TR Nominal (%) Moneda Plazo en días (*) P p e r r o i t o e d c o c i d ó e n (a) C v a a n lo ti r d e a s d ( b d ) e TR Efect. % (c)
+BT 4,1000 MN 5.460 - 150.000 4,1000
+BT 4,8000 MN 7.280 - 150.000 4,8000
+BT 5,0000 MN 10.920 - 150.000 5,0000
+BT 5,1000 MN 18.200 - 150.000 5,1000
+Total Bs 600.000
+a) En dias, corresponde a los títulos con opción de rescate anticipado. El periodo de protección se contabiliza a partir de la fecha de emisión de los valores rescatables. Cuando la colocación de estos valores se realice en días posteriores a la fecha
+de emisón, a través de Mesa de Dinero, el periodo de protección se ajustará según el plazo restante que corresponda.
+b) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+c) Tasa de rendimiento efectiva.
+*) Las colocaciones del día lunes 10 y martes 11 de agosto se realizarán a plazo restante.
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo en días F. Vencimiento
+MN 12/06/2020 2,75 14.765.488,48 60 11/08/2020
+MN 16/06/2020 2,75 12.473.906,46 59 14/08/2020
+MN 17/06/2020 2,75 5.350.751,98 58 14/08/2020
+MN 18/06/2020 2,75 6.690.290,68 60 17/08/2020
+MN 19/06/2020 2,75 12.729.701,48 60 18/08/2020
+MN 19/06/2020 2,75 28.648.500,00 60 18/08/2020
+MN 23/06/2020 2,75 4.045.976,61 59 21/08/2020
+MN 23/06/2020 2,75 14.643.302,92 59 21/08/2020
+MN 23/06/2020 2,75 14.642.360,82 58 20/08/2020
+MN 24/06/2020 2,75 9.147.265,84 56 19/08/2020
+MN 24/06/2020 2,75 18.101.816,75 51 14/08/2020
+MN 25/06/2020 2,75 4.867.336,49 60 24/08/2020
+MN 25/06/2020 2,75 4.047.291,54 60 24/08/2020
+MN 26/06/2020 2,75 100.505.240,00 60 25/08/2020
+MN 26/06/2020 2,75 3.702.056,85 45 10/08/2020
+MN 26/06/2020 2,75 2.195.260,61 59 24/08/2020
+MN 26/06/2020 2,75 29.175.900,00 56 21/08/2020
+MN 29/06/2020 2,75 6.246.246,25 45 13/08/2020
+MN 29/06/2020 2,75 7.229.700,00 60 28/08/2020
+MN 03/07/2020 2,75 8.104.439,40 60 01/09/2020
+MN 07/07/2020 2,75 2.693.937,44 45 21/08/2020
+MN 07/07/2020 2,75 15.067.424,56 43 19/08/2020
+MN 08/07/2020 2,75 16.576.813,15 58 04/09/2020
+MN 09/07/2020 2,75 8.337.705,86 60 07/09/2020
+MN 15/07/2020 2,75 4.635.967,29 44 28/08/2020
+MN 15/07/2020 2,75 19.577.338,70 58 11/09/2020
+MN 15/07/2020 2,75 16.205.705,61 44 28/08/2020
+MN 15/07/2020 2,75 2.022.721,07 44 28/08/2020
+MN 15/07/2020 2,75 35.204.472,06 26 10/08/2020
+MN 22/07/2020 2,75 4.708.403,48 55 15/09/2020
+MN 22/07/2020 2,75 17.658.232,54 55 15/09/2020
+MN 22/07/2020 2,75 3.886.075,22 23 14/08/2020
+MN 24/07/2020 2,75 3.038.670,49 45 07/09/2020
+MN 27/07/2020 2,75 4.426.181,97 45 10/09/2020
+MN 28/07/2020 2,75 6.969.792,67 59 25/09/2020
+MN 28/07/2020 2,75 16.237.949,31 45 11/09/2020
+MN 28/07/2020 2,75 15.314.889,68 20 17/08/2020
+MN 28/07/2020 2,75 24.559.525,39 58 24/09/2020
+MN 28/07/2020 2,75 11.242.600,00 57 23/09/2020
+MN 29/07/2020 2,75 4.966.944,82 58 25/09/2020
+MN 31/07/2020 2,75 54.311.482,24 26 26/08/2020
+MN 03/08/2020 2,75 5.754.358,65 60 02/10/2020
+MN 04/08/2020 2,75 15.008.433,99 59 02/10/2020
+MN 04/08/2020 2,75 28.855.365,40 16 20/08/2020
+MN 05/08/2020 2,75 18.573.393,04 58 02/10/2020
+MN 05/08/2020 2,75 9.551.558,40 58 02/10/2020
+MN 05/08/2020 2,75 11.905.252,70 57 01/10/2020
+MN 07/08/2020 2,75 1.945.043,41 57 03/10/2020
+Total Vigente Bs 686.549.072,30
+(*) Vigente del 07/08/2020 al 12/08/2020
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (e) Tasa TEA (e) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (d) Subasta Mesa (f) Mesa Máximo Valoración (g)
+MN 250.000.000 2,75% 2,78% 3,25% 3,29% 60 7,75%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+d) Tasa vigente del 07/08/2020 al 12/08/2020.
+e) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+f) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+g) Tasa para determinar el Valor de Ida en una operación de reporto. Para MN con valores de emisores privados: DPF AAA (9,25%) ,DPF AA1 (9,75%), DPF AA2 (10,45%), DPF AA3 (11,35%) y DPF A1(12,45). Para MN-UFV la tasa es 5,75%
+iii. Tasas para Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (i) ME TEA (i)
+1er 3,25% 3,30% 5,50% 5,65%
+2do 3,75% 3,82% 6,00% 6,18%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 33/2020
+miércoles 12/08/2020 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre pr P o e t r e i c o c d i o ó n d e (j ) Moneda Plazo (En días) Modalidad Cantidad
+LB-MN BCB 09:10 - MN 91 Competitiva 30.000
+BT-MN 3,70% TGN 09:10 - MN 3.640 Competitiva 120.000
+BT-MN 4,10% TGN 09:20 - MN 5.460 Competitiva 120.000
+BT-MN 4,80% TGN 09:30 - MN 7.280 Competitiva 120.000
+BT-MN 5,00% TGN 09:40 - MN 10.920 Competitiva 120.000
+BT-MN 5,10% TGN 09:50 - MN 18.200 Competitiva 120.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+31-jul - - - - - - - - - -
+03-ago - - - - - - - - - -
+04-ago - - - - - - - - - -
+05-ago - - - - - 2,80% 2,80% 2,80% 5 8.000
+07-ago - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 07/08/2020
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 8.746,36 BEC 6,00% 5,85%
+Bonos del Banco Central de Bolivia BGA 6,98%
+Bonos de Largo Plazo BIS 6,00%
+Bonos Municipales BME 8,00% 8,50%
+Bonos del Tesoro BNB 8,00% 6,00% 6,70%
+Cupones de Bonos BSO 7,88% 7,98%
+Depósitos a Plazo Fijo 40.464.142,53 DPF BTB 7,73%
+Letras del Banco Central de Bolivia BS FEF 9,00%
+Letras BCB Prepagables FFO 8,50%
+Pagarés Bursátiles FIE 8,50% 10,50%
+Valores de Contenido Crediticio 454.810,50 FPR 14,76%
+Total 40.927.699,39 FSL 11,00%
+Fuente: BBV 86.466.951,35 NFB 8,00% 8,00%
+BBB FEF 5,00%
+VTD PCI 7,00%
+IV. TASAS PROMEDIO PONDERADAS AL 07/08/2020
+}
+Mercado Bursátil
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 9,11% 9,06% 4,50% 15,00%
+MU
+ME
+MY
+MV
+Fuente:BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(k) Libor ($us)
+TIPO DE CAMBIO (l) al 9-ago-2020
+semanas 9-ago-2020 4-ago-2020 4-ago-2020 9-ago-2020 9-ago-2020
+4 0,07 - - 4,54 0,163 Argentina 72,770 Japón 105,970
+13 0,07 - - 4,57 0,253 Reino Unido 0,767 México 22,452
+26 0,11 - - 4,54 0,309 Brasil 5,427 Perú 3,551
+52 - - - 4,54 0,449 Chile 789,420 Unión Europea 0,8493
+Prime Rate 3,25
+Fed Funds 0,10
+(k) Mercado Secundario. (l) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

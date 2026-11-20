@@ -1,0 +1,28 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA BONOS TGN 19 / 2026
+TGN
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+Cantidad Ofertada: 400.000 Plazo: 364días / 1 años
+Serie: BTNC00522619 TRN: 10,45 %
+50.000 TGN 10,4500 50.000
+2.500 TGN 10,4500 2.500
+2.000 TGN 10,5000 0 DPF
+1) 54.500 10,4500 52.500
+Cantidad Ofertada: 300.000 Plazo: 546días / 1.5 años
+Serie: BTNC00782619 TRN: 10,71 %
+150.000 TGN 10,7100 150.000
+1) 150.000 10,7100 150.000
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: jarnez@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta Fecha:06/05/2026 16:37:21

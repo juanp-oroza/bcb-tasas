@@ -1,0 +1,35 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA BONOS RESCATABLES 34 / 2025
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+UNIDAD DE FOMENTO DE VIVIENDA
+Cantidad Ofertada: 7.000 Plazo: 546días / 1.5 años
+Serie: BRUR00782534 TRN: 0,10 %
+2.000 BCB -10,5500 2.000
+1.238 BCB -10,0500 1.238
+1.238 BCB -10,0500 1.238
+500 BCB -10,0000 0 DPM
+500 BCB -10,0000 0 DPM
+3.000 BCB -8,9100 0 DPM
+5.000 BCB -6,5500 0 DPM
+1) 13.476 -10,2734 4.476
+Cantidad Ofertada: 10.000 Plazo: 728días / 2 años
+Serie: BRUR01042534 TRN: 0,20 %
+10.000 BCB -6,8100 10.000
+1.061 BCB -6,8000 0 DPM
+5.000 BCB -6,6100 0 DPM
+500 BCB -6,5000 0 DPM
+500 BCB -6,5000 0 DPM
+1) 17.061 -6,8100 10.000
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta Fecha:20/08/2025 15:34:22

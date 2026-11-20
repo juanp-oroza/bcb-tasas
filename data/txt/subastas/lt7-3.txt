@@ -1,0 +1,54 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+7/3/2007
+RESULTADO DE SUBASTA LETRAS DEL TESORO 10 / 2007 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV (En UFVs)
+Monto Ofertado 55.000 Plazo 364 días
+Serie LTU00520710
+6.000 D 97,592 2,4403% 2,3815% 2,4400% 6.000
+39.000 D 97,592 2,4403% 2,3815% 2,4400% 39.000
+1.000 D 97,585 2,4476% 2,3885% 2,4472% 1.000
+1.000 D 97,585 2,4476% 2,3885% 2,4472% 1.000
+1.000 D 97,585 2,4476% 2,3885% 2,4472% 1.000
+15.000 D 97,580 2,4528% 2,3934% 2,4524% 7.000
+5.000 97,577 2,4559% 2,3964% 2,4555% 0 E
+10.000 97,577 2,4559% 2,3964% 2,4555% 0 E
+25.000 97,527 2,5078% 2,4458% 2,5075% 0 E
+15.000 97,527 2,5078% 2,4458% 2,5075% 0 E
+10.000 97,371 2,6703% 2,6001% 2,6699% 0 E
+5.000 97,151 2,9003% 2,8177% 2,8999% 0 E
+* 133.000 97,590 2,4424% 2,3835% 2,4420% 55.000
+Moneda Nacional
+Monto Ofertado 30.000 Plazo 91 días
+Serie LTN00130710
+30.000 D 98,779 4,8900% 4,8303% 4,9801% 30.000
+* 30.000 98,779 4,8900% 4,8303% 4,9801% 30.000
+Monto Ofertado 40.000 Plazo 182 días
+Serie LTN00260710
+40.000 D 97,341 5,4032% 5,2596% 5,4754% 40.000
+1.000 97,320 5,4471% 5,3011% 5,5204% 0 E
+500 97,315 5,4575% 5,3110% 5,5311% 0 E
+500 97,199 5,7001% 5,5404% 5,7804% 0 E
+40.000 97,199 5,7001% 5,5404% 5,7804% 0 E
+* 82.000 97,341 5,4032% 5,2596% 5,4754% 40.000
+Monto Ofertado 50.000 Plazo 364 días
+Serie LTN00520710
+50.000 D 97,018 3,0399% 2,9492% 3,0394% 50.000
+* 50.000 97,018 3,0399% 2,9492% 3,0394% 50.000
+Moneda Extranjera
+Monto Ofertado 1.000 Plazo 91 días
+Serie LTE00130710
+1.000 D 99,058 3,7620% 3,7266% 3,8152% 1.000
+1.000 98,999 4,0000% 3,9600% 4,0602% 0 E
+1.000 98,700 5,2106% 5,1429% 5,3129% 0 E
+* 3.000 99,058 3,7620% 3,7266% 3,8152% 1.000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

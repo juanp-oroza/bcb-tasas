@@ -1,0 +1,20 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+RESULTADOS DE SUBASTA LETRAS DEL BCB 16 / 2021 21/04/2021
+(en miles) Pág 1 de 1
+Monto Monto Motivo de
+Emisor T.R. T.D. TEA
+Demandado Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 20.000 Plazo: 91días
+Serie: LBN000132116
+850 D 0,0400 % 0,0400 % 0,0400 % 850
+20.000 0,0500 % 0,0500 % 0,0500 % 0 DPM
+* 20.850 0,0400 % 0,0400 % 0,0400 % 850
+* Tasas promedio ponderado de adjudicación.
+Motivo de rechazo:
+DPM = Decisión de política monetaria D = BCB
+DPF = Decisión de política fiscal C = TGN
+Sistema de Subasta Electrónica

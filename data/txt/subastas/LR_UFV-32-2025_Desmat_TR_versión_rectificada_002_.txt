@@ -1,0 +1,58 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS RESCATABLES BCB 32 / 2025
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+UNIDAD DE FOMENTO DE VIVIENDA
+Cantidad Ofertada: 5.000 Plazo: 182días / 6 meses
+Serie: LRUR00262532
+1.800 BCB -9,5200 -10,0000 -9,3000 1.800
+5.000 BCB -9,1603 -9,6100 -8,9500 3.200
+800 BCB -7,0100 -7,2700 -6,8900 0 DPM
+1) 7.600 -9,2898 -9,7500 -9,0800 5.000
+Cantidad Ofertada: 5.000 Plazo: 273días / 9 meses
+Serie: LRUR00392532
+1.069 BCB -10,3000 -11,1700 -10,1700 1.069
+1.426 BCB -10,2000 -11,0600 -10,0700 1.426
+500 BCB -9,7100 -10,4800 -9,5900 500
+500 BCB -9,6100 -10,3700 -9,5000 500
+5.000 BCB -8,1503 -8,6900 -8,0700 1.505
+1) 8.495 -9,4964 -10,2300 -9,3900 5.000
+Cantidad Ofertada: 7.000 Plazo: 364días / 1 años
+Serie: LRUR00522532
+6.000 BCB -9,0100 -9,9100 -9,0100 6.000
+1.700 BCB -8,1000 -8,8200 -8,1000 1.000
+800 BCB -8,0100 -8,7200 -8,0100 0 DPM
+7.000 BCB -7,1502 -7,7100 -7,1500 0 DPM
+700 BCB -3,0000 -3,0900 -3,0000 0 DPM
+1.783 BCB -3,0000 -3,0900 -3,0000 0 DPM
+4.571 BCB -3,0000 -3,0900 -3,0000 0 DPM
+500 BCB -0,0001 0,0000 0,0000 0 DPM
+700 BCB 0,0000 0,0000 0,0000 0 DPM
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 1 de 2
+SEOMA-reporteResultadoSubasta
+Fecha:05/08/2025 16:55:08
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+UNIDAD DE FOMENTO DE VIVIENDA
+6.300 BCB 0,0000 0,0000 0,0000 0 DPM
+5.000 BCB 0,0000 0,0000 0,0000 0 DPM
+1) 35.054 -8,8800 -9,7600 -8,8800 7.000
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 2 de 2
+SEOMA-reporteResultadoSubasta
+Fecha:05/08/2025 16:55:08

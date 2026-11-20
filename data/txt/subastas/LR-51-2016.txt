@@ -1,0 +1,23 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+21/12/2016
+RESULTADO DE SUBASTA LETRAS RESCATABLES DEL BCB51 / 2016 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 800,000 Plazo 182 días
+Serie LRNR00261651
+10,000 D 99.849 0.2991% 0.2987% 0.2994% 10,000
+* 10,000 99.849 0.2991% 0.2987% 0.2994% 10,000
+Monto Ofertado: 400,000 Plazo 364 días
+Serie LRNR00521651
+200,000 99.497 0.5000% 0.4975% 0.5000% 0 PI
+* 200,000 0
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV

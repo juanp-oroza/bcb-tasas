@@ -1,0 +1,100 @@
+Información del 16-11-2021 al 17-11-2021
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+17/11/21 6,86 6,96 2,37181
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 12/11/2021 al 16/11/2021
+No exite oferta regular
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen operaciones de reporto vigentes
+ii. Oferta diaria de Reportos
+i. Vigente del 11/11/2021 al 17/11/2021
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (c) Subasta Mesa (e) Mesa Máximo Valoración (f)
+MN 250.000.000 6,00% 6,15% 6,50% 6,68% 60 11,00%
+ME 5.000.000 6,50% 6,71% 7,00% 7,24% 15 15,00%
+c) Tasa vigente del 11/11/2021 al 17/11/2021
+d) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa para determinar el Valor de Ida en una operación de reporto. Para MN con valores de emisores privados: DPF AAA (12,50%) ,DPF AA1 (13,00%), DPF AA2 (13,70%), DPF AA3 (14,60%) y DPF A1(15,70). Para MN-UFV la tasa es 9,00%
+iii. Tasas para Créditos con garantía del Fondo RAL (g)
+Tramos MN TEA (h) ME TEA (h)
+1er 8,00% 8,32% 8,50% 8,86%
+2do 8,50% 8,86% 9,00% 9,41%
+g) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+h) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 46/2021
+miércoles 17/11/2021 Apertura: Hrs.9:00 am.
+Emisor Cierre pr P o e t r e i c o c d i o ó n d e (i ) Moneda Plazo (En días) Modalidad Cantidad de Titulos(j)
+LR-MN BCB 09:20 91 MN 273 Competitiva 50.000
+BT-MN 4,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 5,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 5,10% TGN 09:50 - MN 18.200 Competitiva 200.000
+(i) En días, corresponde a los títulos con opción de rescate anticipado.
+(j) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+10-nov - - - - - 1,00% 1,00% 1,00% 14 8.000
+11-nov 8,00% 8,00% 8,00% 19 6.860 - - - - -
+12-nov 4,50% 4,50% 4,50% 10 70.000 - - - - -
+15-nov 4,50% 4,50% 4,50% 4 50.000 - - - - -
+16-nov - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 16/11/2021
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 1.917.315,91 BEC 1,05%
+Bonos del Banco Central de Bolivia BGA 2,50%
+Bonos de Largo Plazo BIS 1,29% 2,00%
+Bonos Municipales BME 1,81%
+Bonos del Tesoro 2.075.032,60 BNB 1,00%
+Cupones de Bonos 851.428,86 DPF BSO 1,79%
+Letras del Tesoro BTB 2,91% 1,30% 1,78%
+Depósitos a Plazo Fijo 17.911.639,11 BUN 2,06%
+Letras del Banco Central de Bolivia BS FFO 1,50%
+Letras BCB Prepagables FIE 1,99% 2,00% 2,00%
+Pagarés Bursátiles 119.164,66 NFB 2,00%
+Valores de Contenido Crediticio 203.386,65 BNB 3,50% 3,50%
+Total 23.077.967,79 BBB FEF 3,00%
+Fuente: BBV FIE 3,81%
+BTS TGN 4,42% 4,50%
+CUP TGN 4,50% 4,23%
+VTD PMA 4,80%
+USD PGB GRB 0,70%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 16/11/2021
+Mercado Bursátil
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 1,92% 1,92% 1,00% 3,50%
+MU
+ME
+MY
+MV
+Fuente:BBV
+(*) Incluye cifras de MN-UFV.
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(j) Libor ($us)
+TIPO DE CAMBIO (l) al 16-nov.-2021
+semanas 16-nov.-2021 16-nov.-2021 16-nov.-2021 16-nov.-2021 16-nov.-2021
+4 0,06 - 2,70 5,01 0,09 Argentina 100,30 Japón 114,64
+13 0,04 - 3,79 5,37 0,16 Reino Unido 0,74 México 20,74
+26 0,06 - - 5,63 0,23 Brasil 5,50 Perú 4,00
+52 - - - 6,28 0,40 Chile 811,82 Unión Europea 0,88
+Prime Rate 3,25
+Fed Funds 0 ,08
+(j) Mercado Secundario. (l) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

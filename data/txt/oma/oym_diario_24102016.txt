@@ -1,0 +1,108 @@
+Información del 21-10-2016 al 24-10-2016
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+24/10/2016 6,86 6,96 2,15837
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 21/10/2016 al 25/10/2016
+Oferta agotada en la sesión de Mesa de Dinero de fecha 21/10/2016
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen operaciones Vigentes.
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 20/10/2016 al 26/10/2016
+Moneda Saldo Diario Tasa TEA (e) Tasa TEA e) Plazo (En días) Tasa de
+Disponible desde 23-10-14 Subasta (d) Subasta Mesa (f) Mesa Máximo Valoración g)
+MN 600.000.000 2,50% 2,53% 3,00% 3,04% 15 7,50%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+d) Tasa vigente del 20/10/2016 al 26/10/2016
+e) TEA referencial calculada para un plazo de 15 días.
+f) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+¿0 g) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME. Para colaterales en UFV la tasa es 5,50%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 20/10/2016 al 26/10/2016
+Moneda Saldo Disponible Tasa TEA (e) Tasa TEA (e) Plazo (En días)
+Semanal Subasta (d) Subasta Mesa (f) Mesa Máximo
+MN 3.000.000.000 2,50% 2,53% 3,00% 3,04% 15
+ME 25.000.000 4,00% 4,08% 4,50% 4,60% 15
+iv. Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (i) ME TEA (i)
+1er 4,00% 4,08% 5,50% 5,65%
+2do 4,50% 4,60% 6,00% 6,18%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+c C. DEPÓSITO ESPECIAL DE REGULACIÓN MONETARIA
+i. Operaciones de DERM vigentes
+No existe oferta
+D. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 43/2016
+miércoles 26/10/16 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre pr P o e t r e i c o c d i o ó n d e (j ) Moneda Plazo (En días) Modalidad Cantidad
+LB-MN BCB 09:10 - MN 91 Competitiva 150.000
+LR-MN BCB 09:20 91 MN 182 Competitiva 150.000
+LR-MN BCB 09:30 91 MN 273 Competitiva 150.000
+LR-MN BCB 09:40 91 MN 364 Competitiva 150.000
+BT-MN 3,20% TGN 09:10 - MN 3.640 Competitiva 10.000
+BT-MN 3,60% TGN 09:20 - MN 5.460 Competitiva 10.000
+BT-MN 3,80% TGN 09:30 - MN 7.280 Competitiva 20.000
+BT-MN 4,00% TGN 09:40 - MN 10.920 Competitiva 50.000
+BT-MN 4,10% TGN 09:50 - MN 18.200 Competitiva 5.000
+BT-MN 4,30% TGN 10:00 - MN 36.400 Competitiva 5.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+17-oct 1,00% 1,00% 1,00% 9 70.000 1,00% 1,00% 1,00% 7 9.000
+18-oct 1,00% 1,00% 1,00% 6 63.000 1,00% 1,00% 1,00% 8 21.000
+19-oct 1,00% 1,00% 1,00% 19 70.000 1,00% 1,00% 1,00% 9 7.000
+20-oct 1,00% 1,00% 1,00% 7 20.000 - - - - -
+21-oct 1,00% 1,00% 1,00% 6 155.000 1,00% 1,00% 1,00% 7 2.500
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN EL RUEDO DE LA BOLSA BOLIVIANA DE VALORES - 21/10/2016
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles ELP 0,70
+Bonos del Banco Central de Bolivia BLP PAP 0,74
+Bonos de Largo Plazo 1.651.258,25 TYS 0,90
+Bonos del Tesoro BIS 0,45 0,45
+Cupones de Bonos BME 0,40
+Depósitos a Plazo Fijo 28.585.027,87 BNB 1,30 0,45 0,80
+Letras del Banco Central de Bolivia BSO 0,60 0,45
+Letras BCB Prepagables BTB 0,45
+BS
+Pagarés Bursátiles CJN 1,20
+DPF
+Valores de Contenido Crediticio 885.729,05 CLA 0,40
+Total 31.122.015,17 FCO 1,60
+Fuente: BBV FEF 0,65
+FFO 0,76
+FPR 2,00 0,80
+NFB 0,60
+VTD VTC 0,90
+IOL 0,20
+NUT 0,30
+USD BLP TRA 0,31
+TYS 0,30
+Fuente: BBV
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 21- E oc E t U -2 U 016 18 A - r o g c t $ - 2 ( 0 * 1 ) 6 1 C 8 h -o il c e t $ -2 ( 0 * 1 * 6 ) M 21 é -o x c M t-2 N 0 ( 1 m 6 ) 2 L 1 ib -o o c r t - ( 2 $ 0 u 1 s 6 ) TIPO DE CAMBIO (e) al21-oct-16
+4 0,22 26,75 3,48 4,67 0,524 Argentina 15,131 Japón 103,810
+13 0,32 25,44 3,36 4,83 0,882 Reino Unido 0,818 México 18,632
+26 0,45 24,79 - 4,99 1,256 Brasil 3,157 Perú 3,360
+36 - 23,89 - - -
+52 - - - 5,19 1,566 Chile 666,280 Unión Europea 0,9192
+104 - - - - -
+Prime Rate 3 ,50
+Fed Funds 0,41
+(m) Mercado Secundario (e) Respecto al dólar
+(*) En Argentina (ultimas adjudicaciones), las TR corresponden: a 5,13,21 y 39 semanas.
+(**) En Chile, las TR corresponden: a 4 y 8 semanas.
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

@@ -1,0 +1,127 @@
+Información del 12-04-2016 al 13-04-2016
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us.12-abr-2016 Venta Efectiva $us.13-abr-2016 UFV
+13-abr-2016 6,86 6,96 0 0 2,11522
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+No existe oferta
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen operaciones Vigentes.
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 07/04/2016 al 13/04/2016
+Moneda Saldo Diario Tasa TEA (e) Tasa TEA e) Plazo (En días) Tasa de
+Disponible desde 23-10-14 Subasta (d) Subasta Mesa (f) Mesa Máximo Valoración g)
+MN 600.000.000 2,50% 2,53% 3,00% 3,04% 15 7,50%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+d) Tasa vigente del 7/04/2016 al 13/04/2016
+e) TEA referencial calculada para un plazo de 15 días.
+f) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+¿0 g) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME. Para colaterales en UFV la tasa es 5,50%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 07/04/2016 al 13/04/2016
+Moneda Saldo Disponible Tasa TEA (e) Tasa TEA (e) Plazo (En días)
+Semanal Subasta (d) Subasta Mesa (f) Mesa Máximo
+MN 3.000.000.000 2,50% 2,53% 3,00% 3,04% 15
+ME 25.000.000 4,00% 4,08% 4,50% 4,60% 15
+iv. Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (k) ME TEA (i)
+1er 4,00% 4,08% 5,50% 5,65%
+2do 4,50% 4,60% 6,00% 6,18%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+c C. DEPÓSITO ESPECIAL DE REGULACIÓN MONETARIA
+i. Operaciones de DERM vigentes
+No existe oferta
+D. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 15/2016
+miércoles 13/04/16 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Periodo de (j ) protección Moneda Plazo (En días) Modalidad Cantidad
+LB-MN BCB 09:10 - MN 91 Competitiva 150.000
+LR-MN BCB 09:20 91 MN 182 Competitiva 300.000
+LR-MN BCB 09:30 91 MN 273 Competitiva 100.000
+LR-MN BCB 09:40 91 MN 364 Competitiva 50.000
+BT-MN 2,50% TGN 09:10 - MN 1.456 Competitiva 1.000
+BT-MN 2,80% TGN 09:20 - MN 2.184 Competitiva 1.000
+BT-MN 3,00% TGN 09:30 - MN 2.912 Competitiva 1.000
+BT-MN 3,20% TGN 09:40 - MN 3.640 Competitiva 1.000
+BT-MN 3,60% TGN 09:50 - MN 5.460 Competitiva 1.000
+BT-MN 3,80% TGN 10:00 - MN 7.280 Competitiva 1.000
+BT-MN 4,00% TGN 10:10 - MN 10.920 Competitiva 1.000
+BT-MN 4,10% TGN 10:20 - MN 18.200 Competitiva 10.000
+BT-MN 4,30% TGN 10:30 - MN 36.400 Competitiva 20.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+06-abr 1,40% 1,40% 1,40% 7 30.000 - - - - -
+07-abr 1,20% 1,20% 1,20% 7 6.800 - - - - -
+08-abr 1,20% 1,20% 1,20% 28 88.000 - - - - -
+11-abr - - - - - - - - - -
+12-abr 1,20% 1,40% 1,31% 9 70.000 - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+III.INDICADORES MACROECONOMICOS (En Millones)
+Fecha al: Em B is s i ón Reservas $us Bancos Múltiples Dep B ó a s n it c o o s s d P e y l m S e is s tema Financ N ie o r B o a ( n $ c u o s s ) BDP SAM
+06-abr 39,541,98 12.373,67 18.965,96 1.024,72 1.217,28 195,85
+07-abr 39,505,42 12.357,37 18.961,31 1.024,31 1.214,41 195,85
+08-abr 39,544,38 12.322,61 18.853,38 1.024,51 1.214,38 195,85
+11-abr 39,661,69 12.321,47 18.793,25 1.021,43 1.210,34 199,49
+12-abr 39.717,33 12.437,32 (p) n.d. n.d. n.d. n.d.
+(
+(
+n
+p)
+.d .
+D
+)
+a
+N
+to
+o
+p
+d
+r
+i
+e
+s
+l
+p
+im
+on
+in
+ib
+a
+l
+r
+e
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+Fecha al: EFECTIVO TITULOS EFECTIVO TITULOS
+MN (*) ME MN (*) ME MN (*) ME MN (*) ME
+06-abr 9.071,75 312,80 25,41 1,28 9.134,66 310,61 34,34 3,72
+07-abr 9.310,57 302,86 -13,59 -1,81 9.193,30 308,03 18,37 1,88
+08-abr 9.389,06 240,26 -13,56 -1,74 9.242,24 291,09 10,38 0,97
+11-abr 9.037,64 227,37 -13,60 -0,70 9.201,32 278,34 5,59 0,64
+12-abr 8.780,92 262,47 0,17 -20,78 9.131,25 275,70 4,68 -2,93
+(n.d.) No disponible
+(p) datos preliminares. #
+A partir de fecha 21-01-2015 los datos del enceje diario y promedio, corresponden al Sistema Financiero. 0
+(*) Incluye cifras de MN-UFV.
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 12-a E b E r U -2 U 016 12 A -a rg b r $ - 2 ( 0 *) 16 12- C a h b i r le -2 $ 0 16 1 M 2- é a x b M r-2 N 0 ( 1 m 6 ) 1 L 2 i - b a o b r r ( -2 $ 0 u 1 s 6 ) TIPO DE CAMBIO (e) al12-abr-16
+4 0,19 38,00 3,42 3,74 0,436 Argentina 14,462 Japón 108,530
+13 0,22 34,00 - 3,83 0,630 Reino Unido 0,701 México 17,459
+26 0,34 31,99 - 3,96 0,896 Brasil 3,499 Perú 3,266
+36 - 32,25 - - -
+52 - - - 4,04 1,208 Chile 673,350 Unión Europea 0,8779
+104 - - - - -
+Prime Rate 3 ,50
+Fed Funds 0 ,37
+(m) Mercado Secundario (e) Respecto al dólar
+(*) En Argentina (ultimas adjudicaciones), las TR corresponden: a 5, 14,29 y 36 semanas.
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

@@ -1,0 +1,35 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS BCB 33 / 2026
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+Cantidad Ofertada: 700.000 Plazo: 28días
+Serie: LBN000042633
+150.000 BCB 7,1000 7,0600 7,3400 150.000
+40.000 BCB 7,1000 7,0600 7,3400 40.000
+43.000 BCB 7,1000 7,0600 7,3400 43.000
+1) 233.000 7,1000 7,0600 7,3400 233.000
+Cantidad Ofertada: 650.000 Plazo: 63días / 2 meses
+Serie: LBN000092633
+50.000 BCB 8,2600 8,1400 8,5500 50.000
+5.000 BCB 8,3000 8,1800 8,5900 5.000
+1) 55.000 8,2636 8,1500 8,5500 55.000
+Cantidad Ofertada: 600.000 Plazo: 91días / 3 meses
+Serie: LBN000132633
+15.000 BCB 8,7000 8,5100 8,9900 15.000
+40.000 BCB 8,7000 8,5100 8,9900 40.000
+50.000 BCB 8,8800 8,6900 9,1800 50.000
+1) 105.000 8,7857 8,5900 9,0800 105.000
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: yrodriguez@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta Fecha:12/08/2026 13:19:18

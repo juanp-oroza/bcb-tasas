@@ -1,0 +1,121 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado Abierto Información del 30-12-2022 al 03-01-2023
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+3/1/2023 6,86 6,96 2,40958
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Oferta de Valores en Mesa de Dinerovigente del 30/12/2022 al 03/01/2023
+Valor Moneda Plazo ( e *) n días pr P o e t r e i c o c d i o ó n d e (a) C v a a n lo ti r d e a s d ( b d ) e TR (%)
+LB MN 28 - 30.000 0,0500
+LB MN 63 - 30.000 0,1000
+LB MN 91 - 30.000 0,1300
+LB MN 182 - 40.000 0,1700
+LR MN 273 91 40.000 0,2000
+LR MN 364 91 30.000 0,2500
+Total 200.000
+a) En días, corresponde a los títulos con opción de rescate anticipado. El periodo de protección se contabiliza a partir de la fecha de
+emisión de los valores rescatables. Cuando la colocación de estos valores se realice en días posteriores a la fecha de emisión, a través de
+Mesa de Dinero, el periodo de protección se ajustará según el plazo restante que corresponda.
+b) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen reportos vigentes
+ii. Oferta diaria de Reportosvigente del 29/12/2022 al 04/01/2023
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (c) Subasta Mesa (e) Mesa Máximo Valoración (f)
+MN 250.000.000 6,00% 6,15% 6,50% 6,68% 60 11,00%
+ME 5.000.000 6,50% 6,71% 7,00% 7,24% 15 15,00%
+c) Tasa vigente del 29/12/2022 al 04/01/2023.
+d) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa para determinar el Valor de Ida en una operación de reporto con valores públicos. Para MN con valores de emisores privados: DPF AAA (12,50%), DPF AA1 (13,00%), DPF AA2 (13,70%),
+DPF AA3 (14,60%) y DPF A1(15,70).
+iii. Tasas para Créditos con garantía del Fondo RAL (g)
+Tramos MN TEA (h) ME TEA (h)
+1er 8,00% 8,32% 8,50% 8,86%
+2do 8,50% 8,86% 9,00% 9,41%
+g) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+h) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 01/2023
+Miércoles 04/01/2023 Apertura: Hrs. 9:00 am.
+Periodo de Plazo
+Emisor Cierre Moneda Modalidad Cantidad (j)
+protección (i) (En días)
+LB-MN BCB 09:10 - MN 28 Competitiva 30.000
+LB-MN BCB 09:20 - MN 63 Competitiva 30.000
+LB-MN BCB 09:30 - MN 91 Competitiva 30.000
+LB-MN BCB 09:40 - MN 182 Competitiva 40.000
+LR-MN BCB 09:50 91 MN 273 Competitiva 40.000
+LR-MN BCB 10:00 91 MN 364 Competitiva 30.000
+BT-MN 4,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 5,00% TGN 09:40 - MN 10.920 Competitiva 250.000
+BT-MN 5,10% TGN 09:50 - MN 18.200 Competitiva 250.000
+(i) En días, corresponde a los títulos con opción de rescate anticipado.
+(j) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II. MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al:
+Mín. Máx. Prom. (**) Plazo Prom. Monto Mín. Máx. Prom. (**) Plazo Prom. Monto
+23-dic 8,50% 8,50% 8,50% 6 6.000 - - - - -
+27-dic - - - - - - - - - -
+28-dic 5,00% 8,00% 5,22% 8 64.800 - - - - -
+29-dic - - - - - 2,50% 3,50% 3,00% 4 10.000
+30-dic 6,50% 6,50% 6,50% 5 70.000 - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio Ponderado por monto.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 30/12/2022
+Instrumentos (en M dó o l n ar to e s n a e m go e c r i i a c d a o n os) Moneda Instrumentos Emisores 1 - 7 8 T a - s 1 a 5 s de rendim 16 ie - n 2 t 2 o según ran 23 g o - 3 d 0 e plazo en d 31 ía - s 37 38 - 45
+Bonos Bancarios Bursátiles BEC 3,49%
+Bonos del Banco Central de Bolivia BGA 1,64%
+Bonos de Largo Plazo BIS 3,08%
+Bonos Municipales BME 3,26%
+Bonos del Tesoro BSO 2,50% 2,89%
+Cupones de Bonos 396.603,50 BTB 2,19% 2,19%
+DPF
+Letras del Tesoro BS BUN 3,50%
+Depósitos a Plazo Fijo 18.078.253,22 CRE 4,50%
+Letras del Banco Central de Bolivia FIE 3,45%
+Letras BCB Prepagables FPR 7,64%
+Pagarés Bursátiles FSL 4,55%
+Valores de Contenido Crediticio NFB 3,49%
+Total 18.474.856,72 CUP TGN 2,50%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 30/12/2022
+Mercado Bursátil
+Prom. Ponderado Tasas
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 6,20% 4,10% 4,13% 1,50% 8,00%
+MU
+ME
+MY
+MV
+Fuente: BBV
+(*) Incluye cifras de MN-UFV,
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO
+Plazo EEUU Chile $ Méx MN(j) Libor ($us)
+semanas 30-dic.-2022 Var. (%) Diaria 27-dic.-2022 Var. (%) Diaria 30-dic.-2022Var. (%) Diaria 30-dic.-2022Var. (%) Diaria
+4 4,00 (0,44%) 11,23 (0,00%) 10,24 (0,03%) 4,39 (0,02%)
+13 4,25 -(0,03%) - 10,71 -(0,04%) 4,77 (0,02%)
+26 4,56 (0,02%) 11,10 (0,00%) 10,83 -(0,02%) 5,14 (0,00%)
+52 - - 10,87 (0,04%) 5,48 (0,04%)
+Prime Rate 7,50 (0,00%)
+Fed Funds 4,33 (0,00%)
+(j) Mercado Secundario.
+B. TIPOS DE CAMBIO
+Tipo de Cambio (l) al30-dic.-2022
+Var. (%) Diaria Var. (%) Diaria
+Argentina 177,13 (0,35%) México 19,48 (0,06%)
+Brasil 5,21 (0,00%) Uruguay 39,87 (0,10%)
+Chile 850,57 -(7,27%) Reino Unido 0,83 (0,00%)
+Perú 3,81 (0,00%) Unión Europea 0,93 -(0,01%)
+(l) Respecto al dólar

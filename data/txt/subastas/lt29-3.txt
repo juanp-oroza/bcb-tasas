@@ -1,0 +1,51 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+29/3/2006
+RESULTADO DE SUBASTA LETRAS DEL TESORO 13 / 2006 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV (En UFVs)
+Monto Ofertado 15.000 Plazo 364 días
+Serie LTU00520613
+10.000 D 96,1200 3,9923% 3,8374% 3,9914% 10.000
+15.000 D 96,1150 3,9976% 3,8423% 3,9967% 5.000
+720 95,8990 4,2294% 4,0559% 4,2284% 0 E
+7.500 95,8980 4,2305% 4,0569% 4,2295% 0 E
+7.500 95,8980 4,2305% 4,0569% 4,2295% 0 E
+720 95,7780 4,3597% 4,1756% 4,3586% 0 E
+* 41.440 96,1180 3,9944% 3,8393% 3,9935% 15.000
+Moneda Nacional
+Monto Ofertado 15.000 Plazo 91 días
+Serie LTN00130613
+10.000 D 98,8100 4,7644% 4,7077% 4,8499% 10.000
+10.000 D 98,8000 4,8049% 4,7473% 4,8919% 5.000
+500 98,7520 4,9995% 4,9371% 5,0937% 0 E
+* 20.500 98,8070 4,7765% 4,7196% 4,8625% 15.000
+Monto Ofertado 20.000 Plazo 182 días
+Serie LTN00260613
+5.000 D 97,1040 5,8992% 5,7284% 5,9852% 5.000
+4.000 D 97,0900 5,9286% 5,7560% 6,0154% 4.000
+5.000 D 97,0870 5,9349% 5,7620% 6,0219% 5.000
+8.000 D 97,0730 5,9642% 5,7897% 6,0522% 6.000
+4.000 97,0600 5,9915% 5,8154% 6,0803% 0 E
+* 26.000 97,0880 5,9328% 5,7600% 6,0198% 20.000
+Monto Ofertado 25.000 Plazo 364 días
+Serie LTN00520613
+500 D 92,8900 7,5701% 7,0319% 7,5670% 500
+500 D 92,8810 7,5804% 7,0408% 7,5773% 500
+7.000 D 92,8660 7,5976% 7,0556% 7,5945% 7.000
+* 8.000 92,8680 7,5953% 7,0536% 7,5922% 8.000
+Moneda Extranjera
+Monto Ofertado 1.000 Plazo 364 días
+Serie LTEC0520613
+500 C 95,6030 4,5487% 4,3487% 4,5476% 500
+1.000 95,4700 4,6928% 4,4802% 4,6916% 0 PI
+* 1.500 95,6030 4,5487% 4,3487% 4,5476% 500
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

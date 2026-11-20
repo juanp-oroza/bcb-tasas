@@ -1,0 +1,126 @@
+Información del 09-03-2020 al 10-03-2020
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+10/03/2020 6,86 6,96 2,33918
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+No existe oferta
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo en días F. Vencimiento
+MN 30/01/2020 3,00 17.278.500,00 43 13/03/2020
+MN 31/01/2020 3,05 13.057.800,00 45 16/03/2020
+MN 31/01/2020 2,76 40.251.584,61 45 16/03/2020
+MN 03/02/2020 3,10 11.441.200,00 38 12/03/2020
+MN 03/02/2020 3,10 12.722.300,00 45 19/03/2020
+MN 03/02/2020 2,75 13.042.336,20 45 19/03/2020
+MN 05/02/2020 2,75 1.033.345,40 44 20/03/2020
+MN 06/02/2020 2,75 5.457.943,46 43 20/03/2020
+MN 07/02/2020 2,75 4.492.953,79 45 23/03/2020
+MN 07/02/2020 2,75 14.562.021,61 45 23/03/2020
+MN 10/02/2020 3,00 100.949.920,00 45 26/03/2020
+MN 12/02/2020 2,75 1.713.438,95 44 27/03/2020
+MN 21/02/2020 3,00 27.869.182,10 45 06/04/2020
+MN 21/02/2020 2,75 4.368.536,14 45 06/04/2020
+MN 27/02/2020 2,75 1.911.889,54 42 09/04/2020
+MN 28/02/2020 3,10 11.315.800,00 45 13/04/2020
+MN 28/02/2020 2,75 5.274.202,22 40 08/04/2020
+MN 02/03/2020 2,75 1.031.163,21 45 16/04/2020
+MN 02/03/2020 2,75 1.021.392,35 45 16/04/2020
+MN 02/03/2020 2,75 4.823.851,26 45 16/04/2020
+MN 05/03/2020 2,75 27.874.171,60 35 09/04/2020
+MN 05/03/2020 2,75 9.262.854,40 43 17/04/2020
+MN 09/03/2020 2,75 17.170.400,00 45 23/04/2020
+Total Vigente Bs 347.926.786,84
+ii. Oferta diaria de Reportos
+(*) Vigente del 05/03/2020 al 18/03/2020
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (e) Tasa TEA (e) Plazo (En días) Tasa de
+Disponible desde 7-11-19 Subasta (d) Subasta Mesa (f) Mesa Máximo Valoración (g)
+MN 150.000.000 2,75% 2,78% 3,25% 3,30% 45 7,75%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+d) Tasa vigente del 05/03/2020 al 18/03/2020.
+e) TEA referencial calculada para un plazo de 45 días (MN) y 15 días (ME).
+f) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+g) Tasa utilizada para determinar el Valor de Ida en una operación de reporto. Para MN con valores de emisores privados: DPF AAA (9,25%) y DPF AA1 (9,75%). Para MN-UFV la tasa es 5,75%
+iii. Tasas para Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (i) ME TEA (i)
+1er 3,25% 3,30% 5,50% 5,65%
+2do 3,75% 3,82% 6,00% 6,18%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 12/2020
+miércoles 18/03/2020 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre pr P o e t r e i c o c d i o ó n d e (j ) Moneda Plazo (En días) Modalidad Cantidad
+LB-MN BCB 09:10 - MN 91 Competitiva 50.000
+BT-MN 3,20% TGN 09:10 - MN 3.640 Competitiva 20.000
+BT-MN 3,60% TGN 09:20 - MN 5.460 Competitiva 60.000
+BT-MN 3,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 4,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 4,10% TGN 09:50 - MN 18.200 Competitiva 120.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+03-mar 8,50% 8,50% 8,50% 7 155.000 - - - - -
+04-mar 8,50% 8,50% 8,50% 6 71.000 - - - - -
+05-mar 8,50% 8,50% 8,50% 7 40.000 2,80% 2,85% 2,81% 6 12.000
+06-mar 8,50% 8,50% 8,50% 7 30.000 2,80% 2,80% 2,80% 7 2.000
+09-mar 8,50% 8,50% 8,50% 10 117.000 2,80% 2,80% 2,80% 7 5.000
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 09/03/2020
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 416.820,44 BGA 2.99%
+Bonos del Banco Central de Bolivia BIS 2.85%
+Bonos de Largo Plazo BME 3.30% 3.54% 4.00% 3.83%
+Bonos Municipales 219.312,60 BNB 3.50%
+Bonos del Tesoro 878.571,43 BSO 3.40% 3.50% 3.50%
+Cupones de Bonos DPF BTB 3.50% 3.50% 4.00%
+Depósitos a Plazo Fijo 11.643.154,87 BUN 3.50%
+Letras del Banco Central de Bolivia FFO 4.00% 4.10%
+Letras BCB Prepagables FIE 4.00% 4.00%
+BS
+Pagarés Bursátiles FPR 5.50%
+Valores de Contenido Crediticio 477.506,48 NFB 3.94%
+Total 13.635.365,82 BEC 5.00%
+Fuente: BBV BBB BNB 4.00%
+BSO 5.00%
+BMS MLP 5.00%
+BTS TGN 5.50%
+CRP 5.14%
+VTD FUB 5.00%
+PMC 5.00%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 09/03/2020
+}
+Mercado Bursátil
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 3.76% 3.76% 2.85% 5.50%
+MU
+ME
+MY
+MV
+Fuente:BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(k) Libor ($us)
+TIPO DE CAMBIO (l) al 9-mar-2020
+semanas 9-mar-2020 5-mar-2020 5-mar-2020 9-mar-2020 9-mar-2020
+4 0,59 - 1,70 6,90 0,725 Argentina 62,529 Japón 102,420
+13 0,34 - - 6,84 0,768 Reino Unido 0,763 México 21,059
+26 0,36 - - 6,88 0,735 Brasil 4,725 Perú 3,509
+52 - - - 6,54 0,744 Chile 841,950 Unión Europea 0,8735
+Prime Rate 4 ,25
+Fed Funds 1 ,09
+(k) Mercado Secundario. (l) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

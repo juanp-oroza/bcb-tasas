@@ -1,0 +1,42 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+6/5/2009
+RESULTADO DE SUBASTA LETRAS DEL TESORO 19 / 2009 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado 70.000 Plazo 91 días
+Serie LTN00130919
+25.000 D 98,753 4,9955% 4,9332% 5,0895% 25.000
+70.000 98,690 5,2512% 5,1824% 5,3551% 0 PI
+3.000 98,610 5,5764% 5,4989% 5,6937% 0 PI
+10.000 98,560 5,7799% 5,6967% 5,9059% 0 PI
+* 108.000 98,753 4,9955% 4,9332% 5,0895% 25.000
+Monto Ofertado 70.000 Plazo 182 días
+Serie LTN00260919
+70.000 D 97,780 4,4909% 4,3912% 4,5408% 70.000
+5.000 97,515 5,0406% 4,9154% 5,1034% 0 E
+25.000 97,414 5,2510% 5,1152% 5,3191% 0 E
+10.000 97,295 5,4993% 5,3505% 5,5741% 0 E
+5.000 97,215 5,6666% 5,5088% 5,7460% 0 E
+10.000 97,205 5,6875% 5,5286% 5,7675% 0 E
+10.000 97,205 5,6875% 5,5286% 5,7675% 0 E
+5.000 97,198 5,7022% 5,5424% 5,7826% 0 E
+* 140.000 97,780 4,4909% 4,3912% 4,5408% 70.000
+Monto Ofertado 70.000 Plazo 364 días
+Serie LTN00520919
+10.000 D 95,188 4,9997% 4,7591% 4,9983% 10.000
+25.000 D 95,188 4,9997% 4,7591% 4,9983% 25.000
+7.000 D 95,010 5,1944% 4,9352% 5,1929% 7.000
+10.000 94,759 5,4701% 5,1834% 5,4685% 0 PI
+10.000 94,757 5,4723% 5,1854% 5,4707% 0 PI
+5.000 94,368 5,9025% 5,5701% 5,9006% 0 PI
+* 67.000 95,158 5,0325% 4,7888% 5,0311% 42.000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

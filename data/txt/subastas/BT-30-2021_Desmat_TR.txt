@@ -1,0 +1,30 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+RESULTADOS DE SUBASTA BONOS DEL TGN-C 30 / 2021 28/07/2021
+(en miles) Pág 1 de 1
+Monto Monto Motivo de
+Emisor T.R.
+Demandado Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 200.000 Plazo: 7280días / 20años
+Serie: BTNC10402130 TRN: 4,80 %
+30.000 C 4,8000 % 30.000
+20.000 C 4,8000 % 20.000
+* 50.000 4,8000 % 50.000
+Monto Ofertado: 200.000 Plazo: 10920días / 30años
+Serie: BTNC15602130 TRN: 5,00 %
+40.000 C 5,0000 % 40.000
+40.000 C 5,0000 % 40.000
+* 80.000 5,0000 % 80.000
+Monto Ofertado: 200.000 Plazo: 18200días / 50años
+Serie: BTNC26002130 TRN: 5,10 %
+130.000 C 5,1000 % 130.000
+40.000 C 5,1000 % 40.000
+* 170.000 5,1000 % 170.000
+* Tasas promedio ponderado de adjudicación.
+Motivo de rechazo:
+DPM = Decisión de política monetaria D = BCB
+DPF = Decisión de política fiscal C = TGN
+Sistema de Subasta Electrónica

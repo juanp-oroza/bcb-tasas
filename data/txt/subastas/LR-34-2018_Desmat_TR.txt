@@ -1,0 +1,21 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+RESULTADOS DE SUBASTA LETRAS RESCATABLES DEL BCB 34 / 2018 22/08/2018
+(en miles) Pág 1 de 1
+Monto Monto Motivo de
+Emisor T.R. T.D. TEA
+Demandado Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 300.000 Plazo: 273días
+Serie: LRNR00391834
+60.000 0,1200 % 0,1199 % 0,1200 % 0 ER
+7.000 0,1200 % 0,1199 % 0,1200 % 0 ER
+3.000 0,1200 % 0,1199 % 0,1200 % 0 ER
+* 70.000 0
+* Tasas promedio ponderado de adjudicación.
+Motivo de rechazo:
+E = Exceso de demanda D = BCB
+ER = Exceso de Rendimiento C = TGN
+Sistema de Subasta Electrónica

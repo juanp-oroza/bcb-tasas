@@ -1,0 +1,108 @@
+Información del 22-02-2022 al 23-02-2022
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+23/02/22 6,86 6,96 2,37687
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 18/02/2022 al 22/02/2022
+No hubo oferta
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen operaciones de reporto vigentes
+ii. Oferta diaria de Reportos
+i. Vigente del 17/02/2022 al 23/02/2022
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (c) Subasta Mesa (e) Mesa Máximo Valoración (f)
+MN 250.000.000 6,00% 6,15% 6,50% 6,68% 60 11,00%
+ME 5.000.000 6,50% 6,71% 7,00% 7,24% 15 15,00%
+c) Tasa vigente del 17/02/2022 al 23/02/2022
+d) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa para determinar el Valor de Ida en una operación de reporto con valores públicos. Para MN con valores de emisores privados: DPF AAA (12,50%) ,DPF AA1 (13,00%), DPF AA2 (13,70%), DPF AA3 (14,60%) y DPF A1(15,70). Para MN-UFV la tasa es 9,00%
+iii. Tasas para Créditos con garantía del Fondo RAL (g)
+Tramos MN TEA (h) ME TEA (h)
+1er 8,00% 8,32% 8,50% 8,86%
+2do 8,50% 8,86% 9,00% 9,41%
+g) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+h) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 08/2022
+miércoles 23/02/2022 Apertura: Hrs.9:00 am.
+Emisor Cierre pr P o e t r e i c o c d i o ó n d e (i ) Moneda Plazo (En días) Modalidad Cantidad de Titulos(j)
+LR-MN BCB 09:20 91 MN 273 Competitiva 20.000
+BT-MN 4,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 5,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 5,10% TGN 09:50 - MN 18.200 Competitiva 200.000
+(i) En días, corresponde a los títulos con opción de rescate anticipado.
+(j) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+16-feb 4,50% 8,50% 4,86% 7 97.000 1,00% 1,00% 1,00% 14 4.000
+17-feb - - - - - - - - - -
+18-feb 8,00% 8,00% 8,00% 21 7.000 - - - - -
+21-feb - - - - - - - - - -
+22-feb - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 22/2/2022
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 415.050,04 BEC 0,80% 0,90%
+Bonos del Banco Central de Bolivia BGA 1,00%
+Bonos de Largo Plazo 25.773,76 BIS 1,00%
+Bonos Municipales BME 1,94%
+Bonos del Tesoro 943.084,89 BNB 1,02%
+Cupones de Bonos 1.812.984,50 BSO 0,85%
+DPF
+Letras del Tesoro BTB 0,80%
+Depósitos a Plazo Fijo 23.537.553,82 BUN 0,80% 0,80% 0,80%
+Letras del Banco Central de Bolivia FEF 2,50% 2,00% 3,35%
+Letras BCB Prepagables FFO 1,80%
+Pagarés Bursátiles FIE 0,80% 0,80%
+Valores de Contenido Crediticio 3.248.727,52 BS FSL 4,10%
+Total 29.983.174,53 BME 2,90%
+Fuente: BBV BNB 3,00%
+BBB
+BTB 2,50%
+FIE 3,50% 3,00%
+BLP TCB 3,00%
+BTS TGN 2,50%
+CUP TGN 2,50%
+FUB 4,50%
+VTD PMC 3,00% 3,00%
+PTL 3,00%
+USD DPF BSO 0,50%
+Fuente: BBV TA
+IV. TASAS PROMEDIO PONDERADAS AL 22/2/2022
+}
+Mercado Bursátil
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 1,50% 1,50% 0,80% 4,10%
+MU
+ME 0,50% 0,50% 0,50% 0,50%
+MY
+MV
+Fuente:BBV
+(*) Incluye cifras de MN-UFV.
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(j) Libor ($us)
+TIPO DE CAMBIO (l) al 22-feb.-2022
+semanas 22-feb.-2022 18-feb.-2022 18-feb.-2022 22-feb.-2022 22-feb.-2022
+4 0,02 - 5,50 5,95 0,18 Argentina 107,20 Japón 115,09
+13 0,36 - 6,84 6,34 0,49 Reino Unido 0,74 México 20,30
+26 0,71 - - 6,85 0,78 Brasil 5,05 Peru 3,73
+52 - - - 7,32 1,29 Chile 792,99 Unión Europea 0,88
+Prime Rate 3,25
+Fed Funds 0,08
+(j) Mercado Secundario. (l) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

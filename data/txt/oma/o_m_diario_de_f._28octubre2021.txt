@@ -1,0 +1,107 @@
+Información del 27-10-2021 al 28-10-2021
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+28/10/21 6,86 6,96 2,37072
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 29/10/2021 al 01/11/2021
+Valor TR N ( o % m ) inal Moneda Plazo en días (*) P p e r r o i t o e d c o c i d ó e n (a) C v a a n lo ti r d e a s d ( b d ) e TR Efect. % (c)
+BT 5,1000 MN 18.200 - 10.000 5,1000
+Total Bs 10.000
+a) En dias, corresponde a los títulos con opción de rescate anticipado. El periodo de protección se contabiliza a partir de la fecha de emisión de los valores rescatables. Cuando la colocación de estos valores se realice en días posteriores a la fecha
+de emisón, a través de Mesa de Dinero, el periodo de protección se ajustará según el plazo restante que corresponda.
+b) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+c) Tasa de rendimiento efectiva.
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen operaciones de reporto vigentes
+ii. Oferta diaria de Reportos
+i. Vigente del 28/10/2021 al 03/11/2021
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (e) Tasa TEA (e) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (d) Subasta Mesa (f) Mesa Máximo Valoración (g)
+MN 250.000.000 6,00% 6,15% 6,50% 6,68% 60 11,00%
+ME 5.000.000 6,50% 6,71% 7,00% 7,24% 15 15,00%
+d) Tasa vigente del 28/10/2021 al 03/11/2021
+e) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+f) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+g) Tasa para determinar el Valor de Ida en una operación de reporto. Para MN con valores de emisores privados: DPF AAA (12,50%) ,DPF AA1 (13,00%), DPF AA2 (13,70%), DPF AA3 (14,60%) y DPF A1(15,70). Para MN-UFV la tasa es 9,00%
+iii. Tasas para Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (i) ME TEA (i)
+1er 8,00% 8,32% 8,50% 8,86%
+2do 8,50% 8,86% 9,00% 9,41%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 44/2021
+miércoles 03/11/2021 Apertura: Hrs.9:00 am.
+Emisor Cierre pr P o e t r e i c o c d i o ó n d e (j ) Moneda Plazo (En días) Modalidad Cantidad de Titulos(k)
+LR-MN BCB 09:20 91 MN 273 Competitiva 50.000
+BT-MN 4,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 5,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 5,10% TGN 09:50 - MN 18.200 Competitiva 200.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+(k) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+21-oct - - - - - - - - - -
+22-oct - - - - - - - - - -
+25-oct 4,50% 4,50% 4,50% 6 90.000 1,00% 1,00% 1,00% 7 7.000
+26-oct - - - - - - - - - -
+27-oct - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 27/10/2021
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 342.716,50 BEC 1,50%
+Bonos del Banco Central de Bolivia BME 1,66% 2,40%
+Bonos de Largo Plazo 591.583,64 BNB 1,18% 1,69%
+Bonos Municipales BSO 3,00%
+Bonos del Tesoro DPF BTB 1,00% 3,60% 1,70%
+Cupones de Bonos FEF 1,50%
+Letras del Tesoro FFO 2,50% 2,00%
+BS
+Depósitos a Plazo Fijo 26.876.728,48 FIE 5,00% 2,00% 1,92% 1,97%
+Letras del Banco Central de Bolivia FSL 3,50%
+Letras BCB Prepagables BIS 3,00% 2,90% 3,00%
+BBB
+Pagarés Bursátiles BME 3,30%
+Valores de Contenido Crediticio 569.161,49 FIN 3,80%
+BLP
+Total 28.380.190,11 NUT 3,00% 3,00%
+Fuente: BBV VTD PMC 3,00% 3,00%
+Fuente: BBV
+TYS
+IV. TASAS PROMEDIO PONDERADAS AL 27/10/2021
+}
+Mercado Bursátil
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 2,41% 2,41% 1,00% 5,00%
+MU
+ME
+MY
+MV
+Fuente:BBV
+(*) Incluye cifras de MN-UFV.
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(k) Libor ($us)
+TIPO DE CAMBIO (l) al 27-oct.-2021
+semanas 27-oct.-2021 27-oct.-2021 27-oct.-2021 27-oct.-2021 27-oct.-2021
+4 0,06 - - 4,93 0,09 Argentina 99,65 Japón 113,79
+13 0,05 - - 5,44 0,13 Reino Unido 0,73 México 20,30
+26 0,06 - - 5,85 0,17 Brasil 5,57 Perú 3,98
+52 - - - 6,37 0,18 Chile 804,95 Unión Europea 0,86
+Prime Rate 3,25
+Fed Funds 0,08
+(k) Mercado Secundario. (l) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

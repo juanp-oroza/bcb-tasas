@@ -1,0 +1,135 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado Abierto Información del 24-07-2024 al 25-07-2024
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+25/07/2024 6,86 6,96 2,51322
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Oferta de Valores en Mesa de Dinero vigente del 26/07/2024 al 30/07/2024
+Periodo de Cantidad de valores
+Valor Emisor Plazo (días) TR (%)
+protección (a) (b)
+LR-MN BCB 364 91 300.000 4,1000
+BT-MN 4,80% TGN 3.640 - 150.000 4,8000
+BT-MN 5,00% TGN 5.460 - 50.000 5,0000
+a) En días, corresponde a los títulos con opción de rescate anticipado. El periodo de protección se contabiliza a partir de la fecha de emisión de los
+valores rescatables. Cuando la colocación de estos valores se realice en días posteriores a la fecha de emisión, a través de Mesa de Dinero, el periodo
+de protección se ajustará según el plazo restante que corresponda.
+b) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+B. OPERACIONES DE REPORTO
+i. Reportos Vigentes al 24/07/2024
+Plazo Prom.
+Moneda Saldo al T. Premio Prom. Monto
+(días)
+MN 24/07/2024 5,50% 193.931.588,44 33
+Total Vigente 193.931.588,44
+ii. Vencimientos Reportos de 25/07/2024
+No hubo vencimientos
+iii. Oferta diaria de Reportos vigente del 25/07/2024 al 31/07/2024
+Para Valores Públicos y Valores de Emisores Privados (DPF y Bonos Temáticos en MN)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo Tasa de
+Disponible desde 13-07-23 Subasta (c) Subasta Mesa (e) Mesa Máximo (días) Valoración (f)
+MN 200.000.000 5,50% 5,63% 6,00% 6,16% 45 10,50%
+ME (g) 2.000.000 6,00% 6,18% 6,50% 6,71% 15 15,00%
+c) Tasa vigente del 25/07/2024 al 31/07/2024.
+d) TEA referencial calculada para un plazo de 45 días (MN) y 15 días (ME).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa para determinar el Valor de Ida en una operación de reporto con valores públicos. Para MN con valores de emisores privados: DPF AAA (12,50%), DPF AA1 (13,50%), DPF AA2 (13,80%),
+DPF AA3 (14,50%), DPF A1(15,20%) y Bonos Temáticos AAA (10,25%)
+g) Operaciones con valores públicos en ME.
+iv. Tasas para Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (i) ME TEA (h)
+1er 5,70% 5,86% 8,00% 8,32%
+2do 6,00% 6,18% 8,50% 8,86%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 31/2024
+Miércoles 31/07/2024 Apertura: Hrs. 9:00 am.
+Periodo de Plazo
+Valor Emisor Cierre Moneda Modalidad Cantidad (k)
+protección (j) (días)
+LB-MN BCB 09:10 - MN 28 Competitiva 20.000
+LB-MN BCB 09:20 - MN 63 Competitiva 50.000
+LB-MN BCB 09:30 - MN 91 Competitiva 50.000
+LB-MN BCB 09:40 - MN 182 Competitiva 100.000
+LR-MN BCB 09:50 91 MN 273 Competitiva 250.000
+LR-MN BCB 10:00 91 MN 364 Competitiva 300.000
+BB-MU 0,90% BCB 09:10 - UFV 364 Competitiva 30.000
+BB-MU 0,95% BCB 09:20 - UFV 546 Competitiva 30.000
+BB-MU 1,40% BCB 09:30 - UFV 728 Competitiva 50.000
+BT-MN 4,80% TGN 09:10 - MN 3.640 Competitiva 150.000
+BT-MN 5,00% TGN 09:20 - MN 5.460 Competitiva 300.000
+BT-MN 5,23% TGN 09:30 - MN 7.280 Competitiva 150.000
+BT-MN 5,44% TGN 09:40 - MN 10.920 Competitiva 50.000
+BT-MN 5,55% TGN 09:50 - MN 18.200 Competitiva 50.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+(k) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II. MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al:
+Mín. Máx. Prom. (**) Plazo Prom. Monto Mín. Máx. Prom. (**) Plazo Prom. Monto
+18-jul 4,50% 4,50% 4,50% 15 17.000 - - - - -
+19-jul - - - - - - - - - -
+22-jul - - - - - - - - - -
+23-jul 8,00% 8,00% 8,00% 27 6.960 - - - - -
+24-jul - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio Ponderado por monto.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 24/07/2024
+Tasas de rendimiento según rango de plazo en días
+Monto negociado
+Instrumentos Moneda Instrumentos Emisores
+(en dólares americanos)
+1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 1.457.725,95 BGA 4,00% 3,70% 3,00%
+Bonos del Banco Central de Bolivia BIS 3,50%
+Bonos de Largo Plazo BME 3,00%
+Bonos BCB Prepagables BNB 3,80% 3,00%
+Bonos Municipales DPF BSO 3,80%
+Bonos del Tesoro BOB FEF 3,00%
+Cupones de Bonos 206.552,48 FFO 3,40%
+Letras del Tesoro FIE 4,00% 3,00%
+Depósitos a Plazo Fijo 6.425.622,17 NFB 3,70%
+Letras del Banco Central de Bolivia BBB BME 4,30%
+Letras BCB Prepagables CUP TGN 3,00%
+Pagarés Bursátiles Fuente: BBV
+Valores de Contenido Crediticio
+Total 8.089.900,60
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 24/07/2024
+Mercado Bursátil
+Prom. Ponderado Tasas
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 3,51% 3,51% 3,00% 4,00%
+MU
+ME
+MY
+MV
+Fuente: BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO
+Plazo EEUU Chile $ Méx MN Libor ($us)
+(j)
+semanas 24-jul.-2024 Var. (%) Diaria 24-jul.-2024 Var. (%) Diaria 24-jul.-2024 Var. (%) Diaria 24-jul.-2024 Var. (%) Diaria
+4 5,37 -(0,01%) - 10,87 (0,00%) 5,46 (0,00%)
+13 5,16 -(0,01%) - 11,09 (0,00%) 5,54 -(0,01%)
+26 4,94 -(0,02%) - 11,26 (0,00%) 5,57 (0,00%)
+52 - - - 11,37 (0,00%) 6,04 (0,00%)
+Prime Rate 8 ,50 (0,00%)
+Fed Funds 5,33 (0,00%)
+(j) Mercado Primario
+B. TIPOS DE CAMBIO
+Tipo de Cambio (l) al 24-jul.-2024
+Var. (%) Diaria Var. (%) Diaria
+Argentina 927,74 (1,67%) México 18,37 (0,24%)
+Brasil 5,66 (0,07%) Uruguay 40,17 (0,05%)
+Chile 948,19 (1,11%) Reino Unido 0,77 (0,00%)
+Perú 3,78 (0,02%) Unión Europea 0,92 (0,00%)
+(l) Respecto al dólar

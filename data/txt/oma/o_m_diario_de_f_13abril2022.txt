@@ -1,0 +1,103 @@
+Información del 12-04-2022 al 13-04-2022
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+13/04/22 6,86 6,96 2,37911
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 08/04/2022 al 12/04/2022
+No hubo oferta
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen operaciones de reporto vigentes
+ii. Oferta diaria de Reportos
+i. Vigente del 07/04/2022 al 13/04/2022
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (c) Subasta Mesa (e) Mesa Máximo Valoración (f)
+MN 250.000.000 6,00% 6,15% 6,50% 6,68% 60 11,00%
+ME 5.000.000 6,50% 6,71% 7,00% 7,24% 15 15,00%
+c) Tasa vigente del 07/04/2022 al 13/04/2022.
+d) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa para determinar el Valor de Ida en una operación de reporto con valores públicos. Para MN con valores de emisores privados: DPF AAA (12,50%) ,DPF AA1 (13,00%), DPF AA2 (13,70%), DPF AA3 (14,60%) y DPF A1(15,70), Para MN-UFV la tasa es 9,00%.
+iii. Tasas para Créditos con garantía del Fondo RAL (g)
+Tramos MN TEA (h) ME TEA (h)
+1er 8,00% 8,32% 8,50% 8,86%
+2do 8,50% 8,86% 9,00% 9,41%
+g) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+h) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 15/2022
+miércoles 13/04/2022 Apertura: Hrs. 9:00 am.
+Emisor Cierre pr P o e t r e i c o c d i o ó n d e (i ) Moneda Plazo (En días) Modalidad Cantidad de Titulos(j)
+LR-MN BCB 09:20 91 MN 274 Competitiva 20.000
+BT-MN 4,80% TGN 09:30 - MN 7.281 Competitiva 200.000
+BT-MN 5,00% TGN 09:40 - MN 10.921 Competitiva 200.000
+BT-MN 5,10% TGN 09:50 - MN 18.201 Competitiva 200.000
+(i) En días, corresponde a los títulos con opción de rescate anticipado.
+(j) Cada título tiene un valor nominal de 1,000 unidades en moneda origen.
+II. MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+6-abr - - - - - - - - - -
+7-abr - - - - - - - - - -
+8-abr - - - - - - - - - -
+11-abr - - - - - - - - - -
+12-abr 5,50% 5,50% 5,50% 29 5.970 - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio Ponderado por monto.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 12/4/2022
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles BEC 0,70%
+Bonos del Banco Central de Bolivia BIS 0,89% 0,70%
+Bonos de Largo Plazo 101.918,37 BME 2,50% 1,80% 2,00%
+Bonos Municipales BNB 0,75%
+Bonos del Tesoro BSO 1,00%
+Cupones de Bonos DPF BTB 0,78%
+Letras del Tesoro BS BUN 2,00% 2,00% 2,00% 3,00%
+Depósitos a Plazo Fijo 14.767.158,54 FFO 1,28% 3,00% 1,41%
+Letras del Banco Central de Bolivia FIE 1,83% 1,96%
+Letras BCB Prepagables FPR 8,00%
+Pagarés Bursátiles 50.000,00 NFB 1,10%
+Valores de Contenido Crediticio 218.658,89 BLP NIB 3,00%
+Total 15.137.735,80 VTD PML 4,00%
+Fuente: BBV UFV DPF FEF 1,50%
+BGA 0,50% 0,50%
+DPF
+BUN 0,50%
+USD
+BLP BNL 0,60%
+PGB NUT 0,60%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 12/4/2022
+}
+Mercado Bursátil
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 2,56% 1,74% 1,85% 0,70% 8,00%
+MU 1,50% 1,50% 1,50% 1,50%
+ME 0,50% 0,50% 0,50% 0,50%
+MY
+MV
+Fuente:BBV
+(*) Incluye cifras de MN-UFV,
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(j) Libor ($us)
+TIPO DE CAMBIO (l) al 12-abr.-2022
+semanas 12-abr.-2022 7-abr.-2022 7-abr.-2022 12-abr.-2022 12-abr.-2022
+4 0,18 - 7,10 6,53 0,55 Argentina 112,76 Japón 125,36
+13 0,73 - - 7,06 1,04 Reino Unido 0,77 México 19,80
+26 1,16 - - 7,69 1,56 Brasil 4,68 Peru 3,73
+52 - - - 8,67 2,31 Chile 805,73 Unión Europea 0,92
+Prime Rate 3,50
+Fed Funds 0,33
+(j) Mercado Secundario. (l) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

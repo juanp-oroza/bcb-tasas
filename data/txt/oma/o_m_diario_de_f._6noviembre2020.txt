@@ -1,0 +1,138 @@
+Información del 05-11-2020 al 06-11-2020
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+06/11/2020 6,86 6,96 2,35926
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 06/11/2020 al 10/11/2020
+No existe oferta regular
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo en días F. Vencimiento
+MN 11/09/2020 2,00 27.271.084,96 60 10/11/2020
+MN 11/09/2020 2,00 12.296.200,00 60 10/11/2020
+MN 21/09/2020 2,00 18.169.221,84 60 20/11/2020
+MN 21/09/2020 2,00 19.337.795,49 50 10/11/2020
+MN 23/09/2020 2,00 1.913.434,17 44 06/11/2020
+MN 23/09/2020 2,00 1.275.622,78 44 06/11/2020
+MN 23/09/2020 2,00 1.275.622,78 44 06/11/2020
+MN 23/09/2020 2,00 2.926.370,06 44 06/11/2020
+MN 24/09/2020 2,00 5.144.578,96 60 23/11/2020
+MN 28/09/2020 2,00 2.847.370,07 45 12/11/2020
+MN 30/09/2020 2,00 12.589.200,00 57 26/11/2020
+MN 01/10/2020 2,00 2.006.487,37 40 10/11/2020
+MN 01/10/2020 2,00 2.474.866,89 43 13/11/2020
+MN 08/10/2020 2,00 12.558.000,00 60 07/12/2020
+MN 12/10/2020 2,00 6.404.670,63 60 11/12/2020
+MN 15/10/2020 2,00 10.084.146,99 55 09/12/2020
+MN 15/10/2020 2,00 1.921.558,45 56 10/12/2020
+MN 20/10/2020 2,00 1.086.820,08 58 17/12/2020
+MN 20/10/2020 2,00 20.195.096,84 50 09/12/2020
+MN 21/10/2020 2,00 48.591.100,00 58 18/12/2020
+MN 22/10/2020 2,00 64.339.280,00 60 21/12/2020
+MN 03/11/2020 2,00 9.635.466,00 45 18/12/2020
+MN 03/11/2020 2,00 5.320.734,18 45 18/12/2020
+MN 05/11/2020 2,00 4.039.169,20 60 04/01/2021
+Total Vigente 293.703.897,74
+*)En f. 5-11-2020 cancelación anticipada de posturas Nros.:2812 (Bs51.6622.246,23), 2813 (Bs32.124.407,03) y 2814 (Bs41.084.050,51) sumando un total de Bs124.870.703,77 operaciones de fecha 15/10/2020
+ii. Reportos Excepcionales vigentes
+Moneda F. Operación T P . P ro r m em ed io io % Monto *) Plazo en días F. Vencimiento
+MN Ent. Bancarias 02/10/2020 0,20 622.474.355,58 90 31/12/2020
+MN Ent. No Bancarias 02/10/2020 0,20 91.622.547,79 90 31/12/2020
+MN Ent. Bancarias 09/10/2020 0,20 478.064.462,34 90 07/01/2021
+MN Ent. No Bancarias 09/10/2020 0,20 23.324.655,44 90 07/01/2021
+MN Ent. Bancarias 16/10/2020 0,50 100.000.000,00 90 14/01/2021
+MN Ent. No Bancarias 16/10/2020 0,50 99.237.815,66 90 14/01/2021
+MN Ent. Bancarias 23/10/2020 0,20 150.000.000,00 90 21/01/2021
+MN Ent. No Bancarias 23/10/2020 0,48 29.399.673,88 90 21/01/2021
+MN Ent. Bancarias 30/10/2020 0,50 29.999.999,99 90 28/01/2021
+MN Ent. No Bancarias 30/10/2020 0,50 4.281.573,12 90 28/01/2021
+Total Vigente 1.628.405.083,80
+*)En fecha 15-10-2020, cancelación anticipada por Bs15.544.849,67 de f. 2/10/2020
+iii. Oferta diaria de Reportos
+(*) Vigente del 05/11/2020 al 11/11/2020
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (e) Tasa TEA (e) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (d) Subasta Mesa (f) Mesa Máximo Valoración (g)
+MN 250.000.000 2,00% 2,02% 2,50% 2,53% 60 7,00%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+d) Tasa vigente del 05/11/2020 al 11/11/2020.
+e) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+f) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+g) Tasa para determinar el Valor de Ida en una operación de reporto. Para MN con valores de emisores privados: DPF AAA (8,50%) ,DPF AA1 (9,00%), DPF AA2 (9,70%), DPF AA3 (10,60%) y DPF A1(11,70). Para MN-UFV la tasa es 5,00%
+iv. Tasas para Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (i) ME TEA (i)
+1er 2,50% 2,53% 5,50% 5,65%
+2do 3,00% 3,04% 6,00% 6,18%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 46/2020
+miércoles 11/11/2020 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre pr P o e t r e i c o c d i o ó n d e (j ) Moneda Plazo (En días) Modalidad Cantidad de Titulos(k)
+LB-MN BCB 09:10 - MN 91 Competitiva 20.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+(k) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+29-oct - - - - - 2,80% 2,80% 2,80% 7 3.000
+30-oct - - - - - - - - - -
+03-nov 5,50% 5,90% 5,64% 7 80.000 2,90% 3,25% 3,08% 10 17.000
+04-nov 5,50% 5,50% 5,50% 7 50.000 3.45% 3,45% 3,45% 5 5.000
+05-nov 6,00% 6,00% 6,00% 8 20.000 - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 05/11/2020
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 2.274.727,41 BEC 4.00%
+Bonos del Banco Central de Bolivia BGA 7.00% 5.80% 4.75%
+Bonos de Largo Plazo 722.740,52 BIS 5.00% 5.00%
+Bonos Municipales BME 5.00%
+Bonos del Tesoro 9.374.359,65 BTB 7.00%
+Cupones de Bonos DPF BUN 3.50%
+Letras del Tesoro FEF 4.00%
+Depósitos a Plazo Fijo 27.672.091,96 FFO 9.39% 7.00%
+Letras del Banco Central de Bolivia BS FIE 12.80% 5.00% 5.09%
+Letras BCB Prepagables FPR 12.00% 11.50%
+Pagarés Bursátiles NFB 10.52% 7.00% 5.00%
+Valores de Contenido Crediticio 41.647,21 BIS 4.50%
+Total 40.085.566,75 BBB BME 4.44%
+Fuente: BBV BNB 4.50% 4.50%
+NIB 4.20%
+BLP
+PAR 4.50%
+BTS TGN 8.50% 8.50%
+VTD CRP 7.50%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 05/11/2020
+}
+Mercado Bursátil
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 7.62% 7.62% 3.50% 12.80%
+MU
+ME
+MY
+MV
+Fuente:BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(k) Libor ($us)
+TIPO DE CAMBIO (l) al 5-nov-2020
+semanas 5-nov-2020 28-oct-2020 28-oct-2020 5-nov-2020 5-nov-2020
+4 0,08 - - 4,25 0,127 Argentina 79,097 Japón 103,650
+13 0,09 - - 4,25 0,213 Reino Unido 0,762 México 20,712
+26 0,09 - - 4,31 0,246 Brasil 5,560 Perú 3,595
+52 - - - 4,42 0,334 Chile 755,840 Unión Europea 0,8462
+Prime Rate 3,25
+Fed Funds 0,09
+(k) Mercado Secundario. (l) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

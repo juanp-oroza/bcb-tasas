@@ -1,0 +1,53 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA BONOS BCB 3 / 2025
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+UNIDAD DE FOMENTO DE VIVIENDA
+Cantidad Ofertada: 60.000 Plazo: 364días / 1 años
+Serie: BBU000522503 TRN: 0,92 %
+12.091 BCB 0,9099 12.091
+10.000 BCB 0,9100 10.000
+7.400 BCB 0,9100 7.400
+1.158 BCB 0,9100 1.158
+15.000 BCB 0,9180 15.000
+10.000 BCB 0,9190 10.000
+19.652 BCB 0,9200 0 DPM
+15.000 BCB 0,9200 0 DPM
+1.932 BCB 0,9200 0 DPM
+1) 92.233 0,9138 55.649
+Cantidad Ofertada: 60.000 Plazo: 546días / 1.5 años
+Serie: BBU000782503 TRN: 0,97 %
+4.000 BCB 0,9700 4.000
+2.000 BCB 0,9700 2.000
+1) 6.000 0,9700 6.000
+Cantidad Ofertada: 60.000 Plazo: 728días / 2 años
+Serie: BBU001042503 TRN: 1,40 %
+780 BCB 1,4000 780
+1.000 BCB 1,4000 1.000
+11.580 BCB 1,4000 11.580
+2.000 BCB 1,4000 2.000
+7.724 BCB 1,4000 7.724
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 1 de 2
+SEOMA-reporteResultadoSubasta Fecha:15/01/2025 15:49:24
+Cantidad Cantidad Motivo de
+Emisor TRE(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+UNIDAD DE FOMENTO DE VIVIENDA
+1) 23.084 1,4000 23.084
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 2 de 2
+SEOMA-reporteResultadoSubasta Fecha:15/01/2025 15:49:24

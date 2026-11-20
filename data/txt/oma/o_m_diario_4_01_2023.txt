@@ -1,0 +1,114 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado Abierto Información del 03-01-2023 al 04-01-2023
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+4/1/2023 6,86 6,96 2,40978
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Oferta de Valores en Mesa de Dinerovigente del 30/12/2022 al 03/01/2023
+No hubo demanda
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen reportos vigentes
+ii. Oferta diaria de Reportosvigente del 29/12/2022 al 04/01/2023
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (c) Subasta Mesa (e) Mesa Máximo Valoración (f)
+MN 250.000.000 6,00% 6,15% 6,50% 6,68% 60 11,00%
+ME 5.000.000 6,50% 6,71% 7,00% 7,24% 15 15,00%
+c) Tasa vigente del 29/12/2022 al 04/01/2023.
+d) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa para determinar el Valor de Ida en una operación de reporto con valores públicos. Para MN con valores de emisores privados: DPF AAA (12,50%), DPF AA1 (13,00%), DPF AA2 (13,70%),
+DPF AA3 (14,60%) y DPF A1(15,70).
+iii. Tasas para Créditos con garantía del Fondo RAL (g)
+Tramos MN TEA (h) ME TEA (h)
+1er 8,00% 8,32% 8,50% 8,86%
+2do 8,50% 8,86% 9,00% 9,41%
+g) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+h) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 01/2023
+Miércoles 04/01/2023 Apertura: Hrs. 9:00 am.
+Periodo de Plazo
+Emisor Cierre Moneda Modalidad Cantidad (j)
+protección (i) (En días)
+LB-MN BCB 09:10 - MN 28 Competitiva 30.000
+LB-MN BCB 09:20 - MN 63 Competitiva 30.000
+LB-MN BCB 09:30 - MN 91 Competitiva 30.000
+LB-MN BCB 09:40 - MN 182 Competitiva 40.000
+LR-MN BCB 09:50 91 MN 273 Competitiva 40.000
+LR-MN BCB 10:00 91 MN 364 Competitiva 30.000
+BT-MN 4,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 5,00% TGN 09:40 - MN 10.920 Competitiva 250.000
+BT-MN 5,10% TGN 09:50 - MN 18.200 Competitiva 250.000
+(i) En días, corresponde a los títulos con opción de rescate anticipado.
+(j) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II. MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al:
+Mín. Máx. Prom. (**) Plazo Prom. Monto Mín. Máx. Prom. (**) Plazo Prom. Monto
+27-dic - - - - - - - - - -
+28-dic 5,00% 8,00% 5,22% 8 64.800 - - - - -
+29-dic - - - - - 2,50% 3,50% 3,00% 4 10.000
+30-dic 6,50% 6,50% 6,50% 5 70.000 - - - - -
+3-ene - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio Ponderado por monto.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 3/1/2023
+Instrumentos (en M dó o l n ar to e s n a e m go e c r i i a c d a o n os) Moneda Instrumentos Emisores 1 - 7 8 T a - s 1 a 5 s de rendim 16 ie - n 2 t 2 o según ran 23 g o - 3 d 0 e plazo en d 31 ía - s 37 38 - 45
+Bonos Bancarios Bursátiles 577.099,22 BEC 3,50%
+Bonos del Banco Central de Bolivia BGA 2,96% 3,07%
+Bonos de Largo Plazo 293.568,51 BME 6,00% 4,49% 4,04% 4,45%
+Bonos Municipales BNB 4,00%
+Bonos del Tesoro 6.461.178,06 BSO 3,00% 1,40%
+Cupones de Bonos 882.271,94 BTB 0,90%
+Letras del Tesoro DPF BUN 0,90%
+Depósitos a Plazo Fijo 27.356.531,25 FEF 3,19% 3,85%
+Letras del Banco Central de Bolivia BS FFO 1,20%
+Letras BCB Prepagables FIE 2,49%
+Pagarés Bursátiles FPR 7,50%
+Valores de Contenido Crediticio FSL 4,55%
+Total 35.570.648,98 NFB 1,20%
+Fuente: BBV BBB BNB 5,00%
+BLP SOF 2,70%
+BTS TGN 4,64%
+CUP TGN 5,00%
+USD BBB BME 0,80%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 3/1/2023
+Mercado Bursátil
+Prom. Ponderado Tasas
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 6,28% 4,01% 4,07% 0,90% 8,00%
+MU
+ME
+MY
+MV
+Fuente: BBV
+(*) Incluye cifras de MN-UFV,
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO
+Plazo EEUU Chile $ Méx MN(j) Libor ($us)
+semanas 3-ene.-2023 Var. (%) Diaria 3-ene.-2023 Var. (%) Diaria 3-ene.-2023Var. (%) Diaria 3-ene.-2023Var. (%) Diaria
+4 4,03 (0,03%) 11,25 (0,02%) 10,49 (0,25%) 4,40 (0,01%)
+13 4,36 (0,11%) - 10,79 (0,08%) 4,78 (0,01%)
+26 4,58 (0,02%) 11,10 (0,00%) 10,85 (0,02%) 5,14 (0,00%)
+52 - - 10,85 -(0,02%) 5,45 -(0,03%)
+Prime Rate 7,50 (0,00%)
+Fed Funds 4,33 (0,00%)
+(j) Mercado Secundario.
+B. TIPOS DE CAMBIO
+Tipo de Cambio (l) al3-ene.-2023
+Var. (%) Diaria Var. (%) Diaria
+Argentina 178,38 (1,25%) México 19,40 -(0,08%)
+Brasil 5,21 (0,00%) Uruguay 39,76 -(0,11%)
+Chile 859,51 (8,94%) Reino Unido 0,83 (0,00%)
+Perú 3,82 (0,01%) Unión Europea 0,95 (0,02%)
+(l) Respecto al dólar

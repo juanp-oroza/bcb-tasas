@@ -1,0 +1,23 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+RESULTADOS DE SUBASTA LETRAS DEL BCB 26 / 2023 28/06/2023
+(en miles) Pág 1 de 1
+Monto Monto Motivo de
+Emisor T.R. T.D. TEA
+Demandado Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 5.000 Plazo: 28días
+Serie: LBN000042326
+550 4,0000 % 3,9900 % 4,0700 % 0 DPM
+* 550 0
+Monto Ofertado: 5.000 Plazo: 182días
+Serie: LBN000262326
+5.000 5,1800 % 5,0500 % 5,2500 % 0 DPM
+* 5.000 0
+* Tasas promedio ponderado de adjudicación.
+Motivo de rechazo:
+DPM = Decisión de política monetaria D = BCB
+DPF = Decisión de política fiscal C = TGN
+Sistema de Subasta Electrónica

@@ -1,0 +1,61 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS RESCATABLES BCB 12 / 2026
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+Cantidad Ofertada: 500.000 Plazo: 182días / 6 meses
+Serie: LRNR00262612
+26.926 BCB 10,2500 9,7500 10,5100 26.926
+650 BCB 10,3000 9,7900 10,5600 650
+98.000 BCB 10,3000 9,7900 10,5600 98.000
+25.000 BCB 10,3400 9,8300 10,6000 25.000
+30.000 BCB 10,3500 9,8400 10,6100 30.000
+4.209 BCB 10,3500 9,8400 10,6100 4.209
+4.209 BCB 10,3500 9,8400 10,6100 4.209
+30.000 BCB 10,3900 9,8700 10,6600 0 DPM
+1) 218.994 10,3083 9,8000 10,5700 188.994
+Cantidad Ofertada: 900.000 Plazo: 273días / 9 meses
+Serie: LRNR00392612
+1.000 BCB 10,3500 9,6000 10,4800 1.000
+25.000 BCB 10,4000 9,6400 10,5300 25.000
+8.000 BCB 10,4400 9,6700 10,5700 0 DPM
+25.000 BCB 10,4900 9,7200 10,6200 0 DPM
+1) 59.000 10,3981 9,6400 10,5300 26.000
+Cantidad Ofertada: 1.000.000 Plazo: 364días / 1 años
+Serie: LRNR00522612
+5.000 BCB 11,0500 9,9400 11,0400 5.000
+1.000 BCB 11,0500 9,9400 11,0400 1.000
+25.000 BCB 11,1400 10,0100 11,1300 25.000
+9.416 BCB 11,1400 10,0100 11,1300 9.416
+25.000 BCB 11,1490 10,0200 11,1400 25.000
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: yrodriguez@bcb.gob.bo
+Página 1 de 2
+SEOMA-reporteResultadoSubasta Fecha:18/03/2026 15:30:46
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+30.000 BCB 11,1500 10,0200 11,1400 30.000
+166.911 BCB 11,1500 10,0200 11,1400 166.911
+5.000 BCB 11,1900 10,0500 11,1800 0 DPM
+7.766 BCB 11,1900 10,0500 11,1800 0 DPM
+167.063 BCB 11,2500 10,1000 11,2400 0 DPM
+1) 442.156 11,1463 10,0200 11,1400 262.327
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: yrodriguez@bcb.gob.bo
+Página 2 de 2
+SEOMA-reporteResultadoSubasta Fecha:18/03/2026 15:30:46

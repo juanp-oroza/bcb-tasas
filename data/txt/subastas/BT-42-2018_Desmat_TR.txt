@@ -1,0 +1,38 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+RESULTADOS DE SUBASTA BONOS DEL TGN-C 42 / 2018 17/10/2018
+(en miles) Pág 1 de 1
+Monto Monto Motivo de
+Emisor T.R.
+Demandado Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 20.000 Plazo: 3640días / 10años
+Serie: BTNC05201842 TRN: 3,20 %
+8.000 C 2,4000 % 8.000
+* 8.000 2,4000 % 8.000
+Monto Ofertado: 60.000 Plazo: 5460días / 15años
+Serie: BTNC07801842 TRN: 3,60 %
+12.000 C 2,7997 % 12.000
+* 12.000 2,7997 % 12.000
+Monto Ofertado: 200.000 Plazo: 7280días / 20años
+Serie: BTNC10401842 TRN: 3,80 %
+27.000 C 2,8400 % 27.000
+2.000 C 2,8400 % 2.000
+* 29.000 2,8400 % 29.000
+Monto Ofertado: 200.000 Plazo: 10920días / 30años
+Serie: BTNC15601842 TRN: 4,00 %
+50.000 C 2,9390 % 50.000
+15.000 C 2,9390 % 15.000
+* 65.000 2,9390 % 65.000
+Monto Ofertado: 120.000 Plazo: 18200días / 50años
+Serie: BTNC26001842 TRN: 4,10 %
+50.000 C 3,3500 % 50.000
+8.000 C 3,3500 % 8.000
+* 58.000 3,3500 % 58.000
+* Tasas promedio ponderado de adjudicación.
+Motivo de rechazo:
+E = Exceso de demanda D = BCB
+ER = Exceso de Rendimiento C = TGN
+Sistema de Subasta Electrónica

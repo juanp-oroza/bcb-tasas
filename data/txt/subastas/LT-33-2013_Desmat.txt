@@ -1,0 +1,42 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+14/8/2013
+RESULTADO DE SUBASTA LETRAS DEL TESORO 33 / 2013 Pág. 1 de 1
+AGRUPADOS
+(en miles)
+Monto Monto Motivo de Posturas
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo Agrupadas
+Moneda Nacional
+Monto Ofertado: 49,000 Plazo 91días
+Serie LTN000131333
+25,000 99.575 1.6885% 1.6813% 1.6992% 0 PI 1
+* 25,000 00.000 0.0000% 0.0000% 0.0000% 1
+Moneda Nacional
+Monto Ofertado: 120,000 Plazo 182días
+Serie LTN000261333
+7,000 7,000 D 99.133 1.7299% 1.7149% 1.7373% 7,000 1
+5,000 5,000 D 99.132 1.7320% 1.7169% 1.7394% 5,000 1
+25,000 25,000 D 99.128 1.7400% 1.7248% 1.7475% 25,000 1
+* 37,000 99.129 1.7380% 1.7229% 1.7455% 37,000 3
+Moneda Nacional
+Monto Ofertado: 250,000 Plazo 273días
+Serie LTN000391333
+7,000 7,000 D 98.690 1.7504% 1.7275% 1.7541% 7,000 1
+20,000 20,000 D 98.679 1.7653% 1.7420% 1.7691% 20,000 1
+125,000 125,000 D 98.675 1.7707% 1.7473% 1.7745% 125,000 1
+* 152,000 98.676 1.7694% 1.7459% 1.7731% 152,000 3
+Moneda Nacional
+Monto Ofertado: 280,000 Plazo 364días
+Serie LTN000521333
+10,000 10,000 D 98.066 1.9505% 1.9127% 1.9503% 10,000 1
+7,000 7,000 D 98.066 1.9505% 1.9127% 1.9503% 7,000 1
+15,000 15,000 D 98.058 1.9587% 1.9207% 1.9585% 15,000 1
+100,000 100,000 D 98.057 1.9597% 1.9216% 1.9595% 100,000 1
+* 132,000 98.058 1.9587% 1.9207% 1.9585% 132,000 4
+Total Final: 346,000 321,000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV

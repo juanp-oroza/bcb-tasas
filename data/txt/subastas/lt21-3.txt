@@ -1,0 +1,56 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+21/3/2007
+RESULTADO DE SUBASTA LETRAS DEL TESORO 12 / 2007 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV (En UFVs)
+Monto Ofertado 55.000 Plazo 364 días
+Serie LTU00520712
+4.000 D 97,979 2,0400% 1,9988% 2,0398% 4.000
+36.000 D 97,979 2,0400% 1,9988% 2,0398% 36.000
+10.000 D 97,941 2,0792% 2,0364% 2,0789% 10.000
+30.000 D 97,940 2,0802% 2,0374% 2,0800% 5.000
+15.000 97,855 2,1679% 2,1214% 2,1677% 0 E
+900 97,846 2,1772% 2,1303% 2,1770% 0 E
+55.000 97,844 2,1793% 2,1323% 2,1790% 0 E
+900 97,843 2,1803% 2,1333% 2,1801% 0 E
+30.000 97,834 2,1896% 2,1422% 2,1894% 0 E
+30.000 97,834 2,1896% 2,1422% 2,1894% 0 E
+55.000 97,820 2,2041% 2,1560% 2,2038% 0 E
+15.000 97,819 2,2051% 2,1570% 2,2049% 0 E
+35.000 97,817 2,2072% 2,1590% 2,2069% 0 E
+20.000 97,815 2,2093% 2,1610% 2,2090% 0 E
+900 97,776 2,2496% 2,1996% 2,2493% 0 E
+900 97,776 2,2496% 2,1996% 2,2493% 0 E
+10.000 97,626 2,4050% 2,3479% 2,4047% 0 E
+55.000 97,606 2,4258% 2,3677% 2,4254% 0 E
+2.000 97,510 2,5255% 2,4626% 2,5252% 0 E
+* 405.600 97,969 2,0503% 2,0087% 2,0501% 55.000
+Moneda Nacional
+Monto Ofertado 40.000 Plazo 182 días
+Serie LTN00260712
+1.000 D 97,316 5,4554% 5,3090% 5,5290% 1.000
+1.000 D 97,316 5,4554% 5,3090% 5,5290% 1.000
+1.000 D 97,315 5,4575% 5,3110% 5,5311% 1.000
+8.000 D 97,315 5,4575% 5,3110% 5,5311% 8.000
+* 11.000 97,315 5,4575% 5,3110% 5,5311% 11.000
+Monto Ofertado 50.000 Plazo 364 días
+Serie LTN00520712
+1.000 D 94,193 6,0973% 5,7432% 6,0952% 1.000
+8.000 D 94,190 6,1006% 5,7462% 6,0986% 8.000
+* 9.000 94,190 6,1006% 5,7462% 6,0986% 9.000
+Moneda Extranjera
+Monto Ofertado 1.000 Plazo 91 días
+Serie LTE00130712
+1.000 D 99,052 3,7862% 3,7503% 3,8401% 1.000
+1.000 99,000 3,9960% 3,9560% 4,0561% 0 E
+* 2.000 99,052 3,7862% 3,7503% 3,8401% 1.000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

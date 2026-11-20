@@ -1,0 +1,109 @@
+Información del 11-04-2016 al 12-04-2016
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us.11-abr-2016 Venta Efectiva $us.12-abr-2016 UFV
+12-abr-2016 6,86 6,96 0 0 2,11503
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 8/04/2016 al 12/04/2016
+Valor Moneda Plazo (En días) Pr P o e t r e i c o c d ió o n d ( e a ) Cantidad ( b d ) e valores T.D. TR TEA P U % (c)
+BT 4,10% MN 18.200 - 10.000 - 2,7489% 136,835
+a) En dias, corresponde a los títulos con opción de rescate anticipado. El periodo de protección se contabiliza a partir de la fecha de emisión de los valores rescatables. Cuando la colocación de estos valores se realice en días posteriores a la fecha de emisión, a través de Mesa de Dinero, el periodo de
+protección se ajustará según el plazo restante que corresponda.
+b) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+c) El precio unitario esta calculado para el día martes 12-04-2016.
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen operaciones Vigentes.
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 07/04/2016 al 13/04/2016
+Moneda Saldo Diario Tasa TEA (e) Tasa TEA e) Plazo (En días) Tasa de
+Disponible desde 23-10-14 Subasta (d) Subasta Mesa (f) Mesa Máximo Valoración g)
+MN 600.000.000 2,50% 2,53% 3,00% 3,04% 15 7,50%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+d) Tasa vigente del 7/04/2016 al 13/04/2016
+e) TEA referencial calculada para un plazo de 15 días.
+f) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+¿0 g) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME. Para colaterales en UFV la tasa es 5,50%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 07/04/2016 al 13/04/2016
+Moneda Saldo Disponible Tasa TEA (e) Tasa TEA (e) Plazo (En días)
+Semanal Subasta (d) Subasta Mesa (f) Mesa Máximo
+MN 3.000.000.000 2,50% 2,53% 3,00% 3,04% 15
+ME 25.000.000 4,00% 4,08% 4,50% 4,60% 15
+iv. Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (k) ME TEA (i)
+1er 4,00% 4,08% 5,50% 5,65%
+2do 4,50% 4,60% 6,00% 6,18%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+c C. DEPÓSITO ESPECIAL DE REGULACIÓN MONETARIA
+i. Operaciones de DERM vigentes
+No existe oferta
+D. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 15/2016
+miércoles 13/04/16 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Periodo de (j ) protección Moneda Plazo (En días) Modalidad Cantidad
+LB-MN BCB 09:10 - MN 91 Competitiva 150.000
+LR-MN BCB 09:20 91 MN 182 Competitiva 300.000
+LR-MN BCB 09:30 91 MN 273 Competitiva 100.000
+LR-MN BCB 09:40 91 MN 364 Competitiva 50.000
+BT-MN 2,50% TGN 09:10 - MN 1.456 Competitiva 1.000
+BT-MN 2,80% TGN 09:20 - MN 2.184 Competitiva 1.000
+BT-MN 3,00% TGN 09:30 - MN 2.912 Competitiva 1.000
+BT-MN 3,20% TGN 09:40 - MN 3.640 Competitiva 1.000
+BT-MN 3,60% TGN 09:50 - MN 5.460 Competitiva 1.000
+BT-MN 3,80% TGN 10:00 - MN 7.280 Competitiva 1.000
+BT-MN 4,00% TGN 10:10 - MN 10.920 Competitiva 1.000
+BT-MN 4,10% TGN 10:20 - MN 18.200 Competitiva 10.000
+BT-MN 4,30% TGN 10:30 - MN 36.400 Competitiva 20.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+05-abr 1,30% 1,40% 1,34% 7 126.000 1,00% 1,00% 1,00% 7 2.000
+06-abr 1,40% 1,40% 1,40% 7 30.000 - - - - -
+07-abr 1,20% 1,20% 1,20% 7 6.800 - - - - -
+08-abr 1,20% 1,20% 1,20% 28 88.000 - - - - -
+11-abr - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+III.INDICADORES MACROECONOMICOS (En Millones)
+Fecha al: Em B is s i ón Reservas $us Bancos Múltiples Dep B ó a s n it c o o s s d P e y l m S e is s tema Financ N ie o r B o a ( n $ c u o s s ) BDP SAM
+05-abr 39.487,08 12.371,19 18.959,48 1.027,61 1.216,91 195,85
+06-abr 39,541,98 12.373,67 18.965,96 1.024,72 1.217,28 195,85
+07-abr 39,505,42 12.357,37 18.961,31 1.024,31 1.214,41 195,85
+08-abr 39,544,38 12.322,61 18.853,38 1.024,51 1.214,38 195,85
+11-abr 39,661,69 12.321,47 (p) n.d. n.d. n.d. n.d.
+(n.d.) No disponible
+(p) Dato preliminar
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+Fecha al: EFECTIVO TITULOS EFECTIVO TITULOS
+MN (*) ME MN (*) ME MN (*) ME MN (*) ME
+05-abr 9.197,57 308,42 43,28 6,17 9.197,57 308,42 43,28 6,17
+06-abr 9.071,75 312,80 25,41 1,28 9.134,66 310,61 34,34 3,72
+07-abr 9.310,57 302,86 -13,59 -1,81 9.193,30 308,03 18,37 1,88
+08-abr 9.389,06 240,26 -13,56 -1,74 9.242,24 291,09 10,38 0,97
+11-abr 9.037,64 227,37 -13,60 -0,70 9.201,32 278,34 5,59 0,64
+(n.d.) No disponible
+(p) datos preliminares. #
+A partir de fecha 21-01-2015 los datos del enceje diario y promedio, corresponden al Sistema Financiero. 0
+(*) Incluye cifras de MN-UFV.
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 11-a E b E r U -2 U 016 5 A -a r b g r $ -2 0 (* 1 ) 6 C 5- h a i b le r - $ 2 0 (* 1 * 6 ) 1 M 1- é a x b r M -2 N 0 ( 1 m 6 ) 1 L 1 i - b a o b r r - ( 2 $ 0 u 1 s 6 ) TIPO DE CAMBIO (e) al11-abr-16
+4 0,18 38,00 - 3,74 0,435 Argentina 14,521 Japón 107,920
+13 0,21 34,00 3,50 3,83 0,631 Reino Unido 0,702 México 17,642
+26 0,32 32,19 3,70 3,96 0,895 Brasil 3,498 Perú 3,288
+36 - 32,25 - - -
+52 - - 3,75 4,06 1,205 Chile 679,790 Unión Europea 0,8767
+104 - - - - -
+Prime Rate 3 ,50
+Fed Funds 0 ,37
+(m) Mercado Secundario (e) Respecto al dólar
+(*) En Argentina (ultimas adjudicaciones), las TR corresponden: a 5, 14,29 y 36 semanas.
+(**) En Chile, las TR corresponden: a13, 26 y 52 semanas.
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

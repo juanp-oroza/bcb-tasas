@@ -1,0 +1,164 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado Abierto
+Información del 24-02-2026 al 25-02-2026
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO OFICIAL UFV
+Fecha Compra Venta
+25/02/2026 6,86 6,96 3,13560
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+No existe oferta
+B. OPERACIONES DE REPORTO
+Reportos Regulares Vigentes al 24/02/2026
+Moneda O F p e e c r h a a c i d ó e n Tasa Premio (%) Monto Plazo en días Ve F n e c c i h m a i e d n e t o
+MN 18/02/2026 11,25 5.952.000,00 8 26/02/2026
+MN 18/02/2026 11,25 5.952.000,00 8 26/02/2026
+MN 18/02/2026 11,25 5.952.000,00 8 26/02/2026
+MN 18/02/2026 11,25 5.952.000,00 8 26/02/2026
+MN 18/02/2026 11,25 5.816.000,00 7 25/02/2026
+MN 18/02/2026 11,25 5.816.000,00 7 25/02/2026
+MN 18/02/2026 11,25 5.816.000,00 7 25/02/2026
+MN 20/02/2026 11,25 1.237.000,00 10 02/03/2026
+MN 20/02/2026 11,25 1.237.000,00 10 02/03/2026
+MN 20/02/2026 11,25 1.237.000,00 10 02/03/2026
+MN 20/02/2026 11,25 1.237.000,00 10 02/03/2026
+MN 20/02/2026 11,25 1.237.000,00 10 02/03/2026
+MN 20/02/2026 11,25 1.163.000,00 10 02/03/2026
+MN 20/02/2026 11,25 1.163.000,00 10 02/03/2026
+MN 20/02/2026 11,25 1.163.000,00 10 02/03/2026
+MN 20/02/2026 11,25 1.163.000,00 10 02/03/2026
+MN 20/02/2026 11,25 1.748.000,00 10 02/03/2026
+MN 20/02/2026 11,25 2.331.000,00 10 02/03/2026
+MN 20/02/2026 11,25 4.513.000,00 10 02/03/2026
+MN 20/02/2026 11,25 7.878.000,00 10 02/03/2026
+MN 20/02/2026 11,25 1.055.000,00 5 25/02/2026
+MN 20/02/2026 11,25 2.457.000,00 5 25/02/2026
+MN 23/02/2026 11,25 4.216.000,00 9 04/03/2026
+MN 23/02/2026 11,25 5.835.000,00 8 03/03/2026
+MN 23/02/2026 11,25 5.834.000,00 8 03/03/2026
+MN 23/02/2026 11,25 9.450.000,00 8 03/03/2026
+MN 24/02/2026 11,25 1.194.000,00 8 04/03/2026
+MN 24/02/2026 11,25 4.739.000,00 8 04/03/2026
+MN 24/02/2026 11,25 1.451.000,00 8 04/03/2026
+MN 24/02/2026 11,25 5.837.000,00 8 04/03/2026
+MN 24/02/2026 11,25 5.837.000,00 8 04/03/2026
+MN 24/02/2026 11,25 1.207.000,00 9 05/03/2026
+MN 24/02/2026 11,25 1.207.000,00 9 05/03/2026
+MN 24/02/2026 11,25 1.207.000,00 9 05/03/2026
+MN 24/02/2026 11,25 1.165.000,00 9 05/03/2026
+MN 24/02/2026 11,25 4.590.000,00 9 05/03/2026
+MN 24/02/2026 11,25 1.133.000,00 9 05/03/2026
+MN 24/02/2026 11,25 1.197.000,00 9 05/03/2026
+MN 24/02/2026 11,25 6.247.000,00 9 05/03/2026
+Total Vigente 134.421.000,00
+Vencimientos Reportos de 25/02/2026
+Moneda F. de Reporto T. Premio % Monto Inicial Plazo (días)
+MN 18/02/2026 11,25 5.816.000,00 7
+MN 18/02/2026 11,25 5.816.000,00 7
+MN 18/02/2026 11,25 5.816.000,00 7
+MN 20/02/2026 11,25 1.055.000,00 5
+MN 20/02/2026 11,25 2.457.000,00 5
+Total 20.960.000,00
+Oferta diaria de ReportosVigente del 19/02/2026 al 25/02/2026
+Operaciones Colateralizadas con Valores Públicos y de Emisores Privados (DPF y Bonos Temáticos en MN)
+Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo Tasa de
+Moneda Disponible a partir de fecha: Subasta (c) Subasta Mesa (e) Mesa Máximo (días) Valoración (f)
+5-2-2026
+MN 200.000.000 11,25% 11,89% 11,75% 12,45% 10 12,75%
+c) Tasa vigente del 19/02/2026 al 25/02/2026
+d) TEA referencial calculada para un plazo de 10 días (MN).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa de valoración para valores públicos BCB (12,75%) y TGN (16,25%). Para MN con valores de emisores privados: DPF AAA (18,25%), DPF AA1 (19,25%), DPF AA2 (19,55%), DPF AA3
+(20,25%), DPF A1 (20,95%), DPF A2 (21,55%) y Bonos Temáticos AAA (14,50%), AA1 (14,75%), AA2 (15,00%), AA3 (15,25%), A1 (15,50%), A2 (15,75%). Admisión de DPF en MN emitidos
+hasta el 30/06/2025.
+g) No existe Oferta de Reporto en Moneda Extranjera (ME).
+Tasas para Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (i) ME TEA (h)
+1er 11,45% 12,12% 8,00% 8,32%
+2do 11,75% 12,45% 8,50% 8,86%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES PÚBLICOS EN SUBASTA
+Semana 9/2026
+Miércoles 25/02/2026 Apertura: Hrs. 9:00 am.
+Valor Emisor Cierre pr P o e t r e io cc d i o ó n d e (j ) Moneda ( P d l í a a z s o ) Modalidad Cantidad (k)
+LB-MN BCB 09:10 - MN 91 Competitiva 100.000
+LR-MN BCB 09:20 91 MN 182 Competitiva 500.000
+LR-MN BCB 09:30 91 MN 273 Competitiva 900.000
+LR-MN BCB 09:40 91 MN 364 Competitiva 1.000.000
+BT-MN 10,52% TGN 09:50 - MN 546 Competitiva 300.000
+BT-MN 10,55% TGN 10:00 - MN 728 Competitiva 300.000
+BT-MN 10,57% TGN 10:10 - MN 1.092 Competitiva 300.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+(k) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado Abierto
+II. MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Mín. Máx. Prom. (**) Plazo Prom. Monto Mín. Máx. Prom. (**) Plazo Prom. Monto
+18-feb-26 - - - - - - - - - -
+19-feb-26 5,35% 5,35% 5,35% 28 10.000 - - - - -
+20-feb-26 - - - - - - - - - -
+23-feb-26 - - - - - - - - - -
+24-feb-26 - - - - - - - - - -
+iii) Moneda Nacional Indexada a la UFV
+Fecha al: Mín. Máx. Prom. (**) Plazo Prom. Monto
+18-feb-26 - - - - -
+19-feb-26 - - - - -
+20-feb-26 - - - - -
+23-feb-26 - - - - -
+24-feb-26 - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 24/02/2026
+Instrumentos (en M dó o l n a t r o e s n e a g m o e c r i i a c d a o n os) Moneda Instrumentos Emisores 1 - 7 Tasa 8 s - d 1 e 5 rendimiento s 1 e 6 g ú - n 2 2 rango de pla 2 zo 3 - e n 30 días 31 - 37 38 - 45
+Bonos Bancarios Bursátiles BEC 7,00%
+Bonos del Banco Central de Bolivia 4.000.100,74 BGA 6,00%
+Bonos de Largo Plazo 515.094,38 BIS 6,00%
+Bonos BCB Prepagables DPF BME 4,88% 5,58%
+Bonos Verdes, Sociales y/o Sostenibles BNB 5,40% 7,00%
+B C o u n p o o s n e d s e l d T e e B s o o n ro os 728.862,97 BOB F F E IE F 5 5 , , 5 5 0 0 % %
+L D e e t p ra ó s s i d to e s l T a e P s l o a r z o o Fijo 3.819.991,40 BLP N ID XS I 6 6 , , 0 9 0 0 % %
+Letras del Banco Central de Bolivia 2.082.271,87 BTS TGN 5,50%
+Letras BCB Prepagables 924.039,00 LBS BCB 4,00%
+Pagarés Bursátiles LRS BCB 6,50%
+Valores de Contenido Crediticio DMV DPF BIS 3,00%
+Total 12.070.360,36 UFV BBS BCB -8,00%
+Fuente: BBV USD B D L P P F B PO NB L 0,85% 0,30%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 24/02/2026
+Mercado Bursátil
+Prom. Ponderado Tasas
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 5,09% 5,97% 5,58% 3,00% 7,00%
+MU
+ME 0,30% 0,30% 0,30% 0,30%
+MY
+MV 3,00% 3,00% 3,00% 3,00%
+Fuente: BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO
+Plazo EEUU Chile $ (k) Méx MN(j) Libor ($us)
+semanas 24-feb.-2026 Var. (%) Diaria 24-feb.-2026 Var. (%) 24-feb.-2026 Var. (%) Diaria 24-feb.-2026Var. (%) Diaria
+4 3,68 -(0,01%) 4,49 (0,00%) 6,83 -(0,01%) 4,96 (0,00%)
+13 3,59 (0,01%) - 7,05 (0,10%) 4,85 (0,00%)
+26 3,52 (0,00%) - 7,05 -(0,06%) 4,68 (0,00%)
+52 - - 7,22 (0,00%) 6,04 (0,00%)
+Prime Rate 6 ,75 (0,00%)
+Fed Funds 3,64 (0,00%)
+(j) Mercado Primario
+(k) Tasa equivalente a 2 semanas.
+B. TIPOS DE CAMBIO
+Tipo de Cambio (l) al24-feb.-2026
+Var. (%) Diaria Var. (%) Diaria
+Argentina 1.379,70 (10,45%) México 17,18 -(0,09%)
+Brasil 5,15 -(0,02%) Uruguay 38,50 (0,03%)
+Chile 860,97 -(5,38%) Reino Unido 0,74 (0,00%)
+Perú 3,36 (0,00%) Unión Europea 0,85 (0,00%)
+(l) Respecto al dólar

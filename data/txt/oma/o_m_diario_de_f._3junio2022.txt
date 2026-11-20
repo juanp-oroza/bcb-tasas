@@ -1,0 +1,108 @@
+Información del 02-06-2022 al 03-06-2022
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+03/06/22 6,86 6,96 2,38190
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 03/06/2022 al 07/06/2022
+No existe oferta
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen operaciones de reporto vigentes
+ii. Oferta diaria de Reportos
+i. Vigente del 02/06/2022 al 15/06/2022
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (c) Subasta Mesa (e) Mesa Máximo Valoración (f)
+MN 250.000.000 6,00% 6,15% 6,50% 6,68% 60 11,00%
+ME 5.000.000 6,50% 6,71% 7,00% 7,24% 15 15,00%
+c) Tasa vigente del 02/06/2022 al 15/06/2022.
+d) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa para determinar el Valor de Ida en una operación de reporto con valores públicos. Para MN con valores de emisores privados:
+DPF AAA (12,50%) ,DPF AA1 (13,00%), DPF AA2 (13,70%), DPF AA3 (14,60%) y DPF A1(15,70), Para MN-UFV la tasa es 9,00%.
+iii. Tasas para Créditos con garantía del Fondo RAL (g)
+Tramos MN TEA (h) ME TEA (h)
+1er 8,00% 8,32% 8,50% 8,86%
+2do 8,50% 8,86% 9,00% 9,41%
+g) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+h) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 24/2022
+miércoles 15/06/2022 Apertura: Hrs. 9:00 am.
+Emisor Cierre pr P o e t r e i c o c d i o ó n d e (i ) Moneda Plazo (En días) Modalidad Cantidad de Titulos(j)
+LR-MN BCB 09:20 91 MN 273 Competitiva 20.000
+BT-MN 4,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 5,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 5,10% TGN 09:50 - MN 18.200 Competitiva 200.000
+(i) En días, corresponde a los títulos con opción de rescate anticipado.
+(j) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II. MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+27-may 5,50% 5,50% 5,50% 4 50.000 2,00% 2,00% 2,00% 5 2.000
+30-may 5,50% 5,50% 5,50% 9 10.000 - - - - -
+31-may 5,50% 5,50% 5,50% 7 50.000 - - - - -
+1-jun 5,50% 5,50% 5,50% 7 10.000 - - - - -
+2-jun 5,50% 5,50% 5,50% 7 50.000 2,00% 2,00% 2,00% 7 3.000
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio Ponderado por monto.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 2/6/2022
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Instrumentos Emisores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 415.118,95 BEC 4,00% 4,00%
+Bonos del Banco Central de Bolivia BGA 4,50% 5,00% 4,50%
+Bonos de Largo Plazo BIS 3,30% 4,21%
+Bonos Municipales BME 4,50%
+Bonos del Tesoro 7.126.188,68 BNB 4,00% 4,00%
+Cupones de Bonos BSO 4,00% 4,00% 4,00%
+Letras del Tesoro DPF BTB 3,87% 4,00%
+Depósitos a Plazo Fijo 29.821.166,52 BUN 4,00% 4,03% 4,03%
+Letras del Banco Central de Bolivia FEF 4,00% 4,00% 4,00%
+Letras BCB Prepagables BS FFO 4,00% 4,47% 4,00% 4,48% 4,50%
+Pagarés Bursátiles FIE 4,00% 4,00% 4,50% 4,50% 4,82%
+Valores de Contenido Crediticio 805.691,32 FPR 8,00%
+Total 38.168.165,47 NFB 4,00%
+Fuente: BBV BME 4,50%
+BBB
+BNB 4,50%
+BTS TGN 5,00%
+CRP 6,50%
+VTD FUB 4,50%
+PML 4,00%
+BNB 0,70%
+USD DPF
+FIE 0,70%
+Fuente: BBV
+TYS
+IV. TASAS PROMEDIO PONDERADAS AL 2/6/2022
+}
+Mercado Bursátil
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 4,31% 4,31% 3,30% 8,00%
+MU
+ME 0,70% 0,70% 0,70% 0,70%
+MY
+MV
+Fuente:BBV
+(*) Incluye cifras de MN-UFV,
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(j) Libor ($us)
+TIPO DE CAMBIO (l) al 2-jun.-2022
+semanas 2-jun.-2022 1-jun.-2022 1-jun.-2022 2-jun.-2022 2-jun.-2022
+4 0,74 - - 7,14 1,12 Argentina 120,47 Japón 129,86
+13 1,09 - 9,25 7,70 1,63 Reino Unido 0,80 México 19,56
+26 1,58 - 9,31 8,36 2,11 Brasil 4,79 Perú 3,70
+52 - - - 9,07 2,78 Chile 812,95 Unión Europea 0,93
+Prime Rate 4,00
+Fed Funds 0 ,83
+(j) Mercado Secundario. (l) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

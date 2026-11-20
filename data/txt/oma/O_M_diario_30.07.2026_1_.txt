@@ -1,0 +1,134 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado Abierto
+Adquirió operaciones de reporto por Bs168 millones para reducri su posición de cambios con la colarteralización de valores en MVDOL
+Información del 29-07-2026 al 30-07-2026
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+Fecha TIPO DE CAMBIO OFICIA V L alor UFV
+30/07/2026 11,89 3,31999
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+No existe oferta
+B. OPERACIONES DE REPORTO
+Reportos Regulares Vigentes al 29/07/2026
+Moneda O F p e e c r h a a c i d ó e n Tas ( a % P ) remio Monto Plazo en días Ve F n e c c i h m a i e d n e t o
+MN 15/07/2026 12,75 6.227.000,00 15 30/07/2026
+MN 15/07/2026 12,75 6.227.000,00 15 30/07/2026
+MN 22/07/2026 12,75 6.250.000,00 14 05/08/2026
+MN 22/07/2026 12,75 6.250.000,00 14 05/08/2026
+MN 22/07/2026 12,75 6.250.000,00 14 05/08/2026
+MN 23/07/2026 12,75 4.875.000,00 12 04/08/2026
+MN 27/07/2026 12,75 51.848.538,00 14 10/08/2026
+MN 29/07/2026 12,75 32.196.200,00 15 13/08/2026
+Total Vigente 120.123.738,00
+Vencimiento Reportos de 30/07/2026
+Moneda F. de Reporto T. Premio % Monto Inicial Plazo (días)
+MN 15/07/2026 12,75 6.227.000,00 15
+MN 15/07/2026 12,75 6.227.000,00 15
+Total 12.454.000,00
+Oferta diaria de ReportosVigente del 30/07/2026 al 05/08/2026
+Operaciones Colateralizadas con Valores Públicos y de Emisores Privados (DPF y Bonos Temáticos en MN)
+Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo Tasa de
+Moneda Disponible a partir de fecha: Subasta (c) Subasta Mesa (e) Mesa Máximo (días) Valoración (f)
+30-7-2026
+MN 200.000.000 13,00% 13,84% 13,50% 14,41% 15 14,50%
+c) Tasa vigente del 30/07/2026 al 05/08/2026
+d) TEA referencial calculada para un plazo de 15 días (MN).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa de valoración para valores públicos BCB (14,50%) y TGN (18,00%). Para MN con valores de emisores privados: DPF AAA (20,00%), DPF AA1 (21,00%), DPF AA2 (21,30%), DPF AA3 (22,00%),
+DPF A1 (22,70%), DPF A2 (23,30%) y Bonos Temáticos AAA (16,25%), AA1 (16,50%), AA2 (16,75%), AA3 (17,00%), A1 (17,25%), A2 (17,50%).
+g) No existe Oferta de Reporto en Moneda Extranjera (ME).
+Tasas para Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (i) ME TEA (h)
+1er 13,20% 14,09% 8,00% 8,32%
+2do 13,50% 14,43% 8,50% 8,86%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES PÚBLICOS EN SUBASTA
+Semana 32/2026
+Miércoles 05/08/2026 Apertura: Hrs. 9:00 am.
+Valor Emisor Cierre p P ro e t r e io cc d i o ó n d e (j ) Moneda ( P d l í a a z s o ) Modalidad Cantidad (k)
+LB-MN BCB 09:10 - MN 30 Competitiva 400.000
+LB-MN BCB 09:20 - MN 65 Competitiva 800.000
+LB-MN BCB 09:30 - MN 93 Competitiva 800.000
+LR-MN BCB 09:40 91 MN 184 Competitiva 500.000
+LR-MN BCB 09:50 91 MN 275 Competitiva 500.000
+BT-MN 10,45% TGN 10:00 - MN 366 Competitiva 300.000
+BT-MN 10,71% TGN 10:10 - MN 548 Competitiva 200.000
+BT-MN 10,73% TGN 10:20 - MN 730 Competitiva 100.000
+BT-MN 10,75% TGN 10:30 - MN 1.094 Competitiva 100.000
+BT-MN 10,77% TGN 10:40 - MN 1.458 Competitiva 150.000
+BT-MN 10,80% TGN 10:50 - MN 1.822 Competitiva 150.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+(k) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado Abierto
+Adquirió operaciones de reporto por Bs168 millones para reducri su posición de cambios con la colarteralización de valores en MVDOL
+II. MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(En miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Mín. Máx. Prom. (**) Plazo Prom. Monto Mín. Máx. Prom. (**) Plazo Prom. Monto
+23-jul-26 - - - - - - - - - -
+24-jul-26 4,50% 4,50% 4,50% 28 14.000 - - - - -
+27-jul-26 - - - - - - - - - -
+28-jul-26 - - - - - - - - - -
+29-jul-26 - - - - - - - - - -
+iii) Moneda Nacional Indexada a la UFV iv) Moneda Nacional con Mantenimiento de Valor respecto al Dólar
+Fecha al: Mín. Máx. Prom. (**) Plazo Prom. Monto Mín. Máx. Prom. (**) Plazo Prom. Monto
+23-jul-26 - - - - - - - - - -
+24-jul-26 - - - - - - - - - -
+27-jul-26 - - - - - - - - - -
+28-jul-26 - - - - - - - - - -
+29-jul-26 - - - - - - - - - -
+O(*)p e Irnaccluioynee osp ienrtearcbioannecsa rdiaes E rnetaidliazaddeass F pinoar nscoiendraeso .d De aVtiovsie Pndreal imenintraer eostr.as (IFD).
+(**) Promedio ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 29/07/2026
+Instrumentos (en M dó o l n a t r o e s n e a g m o e c r i i a c d a o n os) Moneda Instrumentos Emisores 1 - 7 Tas 8 a s - 1 d 5 e rendimiento 1 s 6 e g - ú 2 n 2 rango de pla 2 z 3 o - e 3 n 0 días 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 8 4.748 BEC 8,50%
+Bonos del Banco Central de Bolivia BME 5,93% 8,50%
+Bonos de Largo Plazo 8 4.119 BNB 5,00% 8,50%
+Bonos BCB Prepagables DPF BTB 3,00%
+Bonos del Tesoro 3 18.124 BUN 8,50%
+Bonos Verdes, Sociales y/o Sostenibles FEF 5,00%
+Cupones de Bonos 5 83.033 BOB FFO 4,50%
+Letras del Tesoro FIE 7,55%
+Depósitos a Plazo Fijo 8 .465.497 BBB BME 4,60%
+Letras del Banco Central de Bolivia 3 18.211 BLP BNL 3,00%
+Letras BCB Prepagables BTS TGN 3,00%
+Pagarés Bursátiles CUP TGN 4,00%
+Valores de Contenido Crediticio LBS BCB 3,00%
+Total 9.853.731 UFV DPF BME 0,00%
+Fuente: BBV Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 29/07/2026
+Mercado Bursátil
+Prom. Ponderado Tasas
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 7,83% 7,83% 3,00% 8,50%
+MU 0,00% 0,00% 0,00% 0,00%
+ME
+MY
+MV
+Fuente: BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO
+Plazo EEUU Chile $ (k) Méx MN(j) Libor ($us)
+semanas 29-jul.-2026 Var. Diaria 28-jul.-2026 Var. 29-jul.-2026 Var. Diaria 29-jul.-2026 Var. Diaria
+4 3,64 -0,05 4,49 0,00 6,20 0,00 4,96 0,00
+13 3,67 -0,09 - - 6,56 0,00 4,85 0,00
+26 3,81 -0,09 - - 6,78 0,00 4,68 0,00
+52 - - - - 6,93 0,00 6,04 0,00
+Prime Rate 6 ,75 0,00
+Fed Funds 3 ,63 0,00
+(j) Mercado Primario
+(k) Tasa equivalente a 2 semanas.
+B. TIPOS DE CAMBIO
+Tipo de Cambio (l) al29-jul.-2026
+Var. Diaria Var. Diaria
+Argentina 1.495,22 -4,53 México 17,41 -0,02
+Brasil 5,09 -0,03 Uruguay 40,20 0,00
+Chile 931,26 -1,22 Reino Unido 0,75 0,00
+Perú 3,40 0,00 Unión Europea 0,87 -0,01
+(l) Respecto al dólar

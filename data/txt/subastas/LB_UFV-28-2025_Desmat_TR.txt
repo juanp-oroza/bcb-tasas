@@ -1,0 +1,57 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS BCB 28 / 2025
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+UNIDAD DE FOMENTO DE VIVIENDA
+Cantidad Ofertada: 15.000 Plazo: 182días / 6 meses
+Serie: LBU000262528
+5.300 BCB -3,5100 -3,5700 -3,4800 5.300
+8.180 BCB -3,5100 -3,5700 -3,4800 8.180
+500 BCB -3,2500 -3,3000 -3,2200 0 DPM
+1.080 BCB -3,2500 -3,3000 -3,2200 0 DPM
+540 BCB -3,2500 -3,3000 -3,2200 0 DPM
+500 BCB -3,2500 -3,3000 -3,2200 0 DPM
+1.340 BCB -3,2500 -3,3000 -3,2200 0 DPM
+500 BCB -3,2000 -3,2500 -3,1700 0 DPM
+710 BCB -3,2000 -3,2500 -3,1700 0 DPM
+710 BCB -3,1500 -3,2000 -3,1300 0 DPM
+500 BCB -3,0000 -3,0500 -2,9800 0 DPM
+1) 19.860 -3,5100 -3,5700 -3,4800 13.480
+Cantidad Ofertada: 15.000 Plazo: 273días / 9 meses
+Serie: LBU000392528
+500 BCB -3,4500 -3,5400 -3,4400 500
+700 BCB -3,4000 -3,4900 -3,3900 0 DPM
+700 BCB -3,4000 -3,4900 -3,3900 0 DPM
+3.600 BCB -3,3000 -3,3800 -3,2900 0 DPM
+1.200 BCB -3,2500 -3,3300 -3,2400 0 DPM
+500 BCB -3,2000 -3,2800 -3,1900 0 DPM
+500 BCB -3,0000 -3,0700 -2,9900 0 DPM
+1) 7.700 -3,4500 -3,5400 -3,4400 500
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 1 de 2
+SEOMA-reporteResultadoSubasta Fecha:09/07/2025 15:44:31
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+UNIDAD DE FOMENTO DE VIVIENDA
+Cantidad Ofertada: 20.000 Plazo: 364días / 1 años
+Serie: LBU000522528
+1.780 BCB -3,5500 -3,6800 -3,5500 0 DPM
+500 BCB -2,0000 -2,0400 -2,0000 0 DPM
+1) 2.280 0,0000
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 2 de 2
+SEOMA-reporteResultadoSubasta Fecha:09/07/2025 15:44:31

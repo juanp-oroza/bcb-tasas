@@ -1,0 +1,119 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado Abierto Información del 04-11-2025 al 05-11-2025
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+UFV
+Fecha Compra Venta
+05/11/2025 6,86 6,96 2,95501
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+No existe oferta
+B. OPERACIONES DE REPORTO
+Reportos Vigentes al 04/11/2025
+Moneda Saldo al T. Premio Prom. Monto Plaz (d o í a P s r ) om.
+MN 04/11/2025 7,95% 208.842.300,00 40
+Total Vigente 208.842.300,00
+Vencimientos Reportos de05/11/2025
+No hubo vencimientos
+Oferta diaria de Reportos Vigente del 30/10/2025 al 05/11/2025
+Para Valores Públicos y Valores de Emisores Privados (DPF y Bonos Temáticos en MN)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo Tasa de
+Disponib 3 le 0 - a 0 6 p - a 2 r 0 ti 2 r 5 de fecha: Subasta (c) Subasta Mesa (e) Mesa Máximo (días) Valoración (f)
+MN 750.000.000 8,00% 8,29% 8,50% 8,82% 45 9,50%
+c) Tasa vigente del 30/10/2025 al 05/11/2025
+d) TEA referencial calculada para un plazo de 45 días (MN).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa de valoración para valores públicos BCB (9,50%) y TGN (13,00%). Para MN con valores de emisores privados: DPF AAA (15,00%), DPF AA1 (16,00%), DPF AA2 (16,30%), DPF AA3 (17,00%),
+DPF A1(17,70%), DPF A2(18,30%) y Bonos Temáticos AAA (11,25%), AA1 (11,50%), AA2 (11,75%), AA3 (12,00%), A1 (12,25%), A2 (12,50%). Admisión de DPF en MN emitidos hasta el 30/06/2025.
+g) No existe Oferta de Reporto en Moneda Extranjera (ME).
+Tasas para Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (i) ME TEA (h)
+1er 8,20% 8,54% 8,00% 8,32%
+2do 8,50% 8,86% 8,50% 8,86%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES PÚBLICOS EN SUBASTA
+Semana 45/2025
+Miércoles 05/11/2025 Apertura: Hrs. 9:00 am.
+Valor Emisor Cierre p P ro e t r e io c d ci o ó n d e (j ) Moneda ( P d la ía z s o ) Modalidad Cantidad (k)
+LB-MN BCB 09:30 - MN 28 Competitiva 1.000
+LB-MN BCB 09:40 - MN 63 Competitiva 1.000
+LB-MN BCB 09:50 - MN 91 Competitiva 1.000
+LB-MN BCB 10:00 - MN 182 Competitiva 250.000
+LR-MN BCB 10:10 91 MN 273 Competitiva 450.000
+LR-MN BCB 10:20 91 MN 364 Competitiva 500.000
+BT-MN 7,90% TGN 10:00 - MN 2.912 Competitiva 300.000
+BT-MN 8,00% TGN 10:10 - MN 3.276 Competitiva 300.000
+BT-MN 8,10% TGN 10:20 - MN 3.640 Competitiva 250.000
+BT-MN 8,30% TGN 10:30 - MN 5.460 Competitiva 50.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+(k) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II. MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al:
+Mín. Máx. Prom. (**) Plazo Prom. Monto Mín. Máx. Prom. (**) Plazo Prom. Monto
+28-oct - - - - - - - - - -
+29-oct - - - - - - - - - -
+30-oct - - - - - - - - - -
+31-oct 7,50% 7,50% 7,50% 28 10.000 - - - - -
+4-nov - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio ponderado por monto.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 04/11/2025
+Instrumentos (en M dó o l n a t r o e s n e a g m o e c r i i a c d a o n os) Moneda Instrumentos Emisores 1 - 7 8 T - a 1 s 5 as de rendimie 1 n 6 t o - 2 s 2 egún rango d 2 e 3 p - l a 3 z 0 o en días 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 124.452,09 BEC 6,00% 4,50% 3,00%
+Bonos del Banco Central de Bolivia 6.885.987,40 BIS 4,50%
+Bonos de Largo Plazo 33.369,54 BME 5,40% 5,00%
+Bonos BCB Prepagables 413.921,63 BSO 3,00%
+DPF
+Bonos Verdes, Sociales y/o Sostenibles BTB 3,00%
+Bonos del Tesoro BOB FFO 3,00%
+Cupones de Bonos 172.827,99 FIE 3,00%
+Letras del Tesoro 1.312.202,33 FPR 6,00%
+Depósitos a Plazo Fijo 7.344.866,59 BLP BNL 3,00%
+Letras del Banco Central de Bolivia 172.203,50 CUP TGN 3,50%
+Letras BCB Prepagables LTS TGN 6,00%
+Pagarés Bursátiles BBS BCB -10,00% -10,00% -10,00%
+Valores de Contenido Crediticio BRS BCB -10,00% -10,00%
+UFV
+Total 16.459.831,07 LBS BCB -12,00%
+Fuente: BBV LTS TGN -10,00%
+BBB FIE 0,60%
+USD
+BLP POL 0,60%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 04/11/2025
+Mercado Bursátil
+Prom. Ponderado Tasas
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 4,96% 4,96% 3,00% 6,00%
+MU
+ME
+MY
+MV
+Fuente: BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO
+Plazo EEUU Chile $ (k) Méx MN(j) Libor ($us)
+semanas 4-nov.-2025 Var. (%) Diaria 4-nov.-2025 Var. (%) 4-nov.-2025 Var. (%) Diaria 4-nov.-2025 Var. (%) Diaria
+4 3,94 -(0,03%) 4,72 (0,00%) 7,30 (0,20%) 4,96 (0,00%)
+13 3,78 -(0,01%) - 7,23 (0,00%) 4,85 (0,00%)
+26 3,66 -(0,02%) - 7,29 -(0,10%) 4,68 (0,00%)
+52 - - - 7,37 (0,00%) 6,04 (0,00%)
+Prime Rate 7 ,00 (0,00%)
+Fed Funds 3,87 (0,01%)
+(j) Mercado Primario
+(k) Tasa equivalente a 2 semanas.
+B. TIPOS DE CAMBIO
+Tipo de Cambio (l) al4-nov.-2025
+Var. (%) Diaria Var. (%) Diaria
+Argentina 1.458,84 (13,61%) México 18,63 (0,06%)
+Brasil 5,40 (0,02%) Uruguay 39,80 -(0,01%)
+Chile 946,38 (3,82%) Reino Unido 0,77 (0,01%)
+Perú 3,39 (0,02%) Unión Europea 0,87 (0,00%)
+(l) Respecto al dólar

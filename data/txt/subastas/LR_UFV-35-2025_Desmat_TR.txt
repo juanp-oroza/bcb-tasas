@@ -1,0 +1,34 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS RESCATABLES BCB 35 / 2025
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+UNIDAD DE FOMENTO DE VIVIENDA
+Cantidad Ofertada: 5.000 Plazo: 182días / 6 meses
+Serie: LRUR00262535
+655 BCB -12,5000 -13,3400 -12,1100 655
+5.000 BCB -12,0000 -12,7800 -11,6400 4.345
+2.000 BCB -2,0000 -2,0200 -1,9900 0 DPM
+1) 7.655 -12,0655 -12,8500 -11,7100 5.000
+Cantidad Ofertada: 5.000 Plazo: 273días / 9 meses
+Serie: LRUR00392535
+5.000 BCB -8,0000 -8,5200 -7,9200 0 DPM
+2.000 BCB -2,0000 -2,0300 -2,0000 0 DPM
+1) 7.000 0,0000
+Cantidad Ofertada: 7.000 Plazo: 364días / 1 años
+Serie: LRUR00522535
+1.233 BCB -11,0000 -12,3800 -11,0100 1.233
+3.040 BCB -10,1000 -11,2500 -10,1100 0 DPM
+1.000 BCB -8,1000 -8,8200 -8,1000 0 DPM
+1) 5.273 -11,0000 -12,3800 -11,0100 1.233
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: vkuno@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta Fecha:27/08/2025 15:18:36

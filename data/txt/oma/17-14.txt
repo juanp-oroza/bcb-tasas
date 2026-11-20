@@ -1,0 +1,139 @@
+Información del 15-07-2014 al 17-07-2014
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us.15-jul-2014 Venta Efectiva $us.17-jul-2014 UFV
+17-jul-2014 6,86 6,96 0,00 0,00 1,96466
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 18/07/2014 al 22/07/2014
+Título Moneda Plazo (Días) Cantidad de Valores (3) TD TR TEA P U % (2)
+CD (1) MN 364 466.012 5,0321% 5,3018% 5,3000% 94,912
+(1) En cumplimiento a las determinaciones del Acta de Directorio N° 023/2014, la oferta está dirigida exclusivamente a las Entidades que Administran los fondos del Sistema Integral de Pensiones y las Entidades Aseguradoras y Reaseguradoras.
+(2) Precio Unitario calculado para el día viernes 18-07-2014.
+(3) Los horarios admitidos para el regitro de la demanda son: a) viernes, lunes y martes de Hrs. 09:00 a Hrs. 14:00.
+ii. Vigente del 18/07/2014 al 22/07/2014
+Título Moneda Plazo (Días) Cantidad de Valores TD TR * TEA P U % **
+LB MN 273 50.000 3,7912% 3,9034% 3,9217% 97,125
+LB MN 364 300.000 5,0212% 5,2898% 5,2882% 94,923
+BB 2,00% MN 728 200.000 - 5,3949% - 93,578
+Total …………………………… 550.000
+* Para los BTs se utiliza TR en lugar de TEA..
+** El precio unitario esta calculado para el día viernes 18-07-2014
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN 03/07/2014 6,00 80.379.725,08 15 18/07/2014
+MN 07/07/2014 6,00 64.439.448,14 15 22/07/2014
+MN 08/07/2014 6,00 42.423.451,50 13 21/07/2014
+MN 08/07/2014 6,00 66.517.211,35 15 23/07/2014
+MN 09/07/2014 6,00 20.836.112,02 12 21/07/2014
+MN 09/07/2014 6,00 79.166.124,86 15 24/07/2014
+MN 10/07/2014 6,00 33.733.356,74 15 25/07/2014
+MN 11/07/2014 6,00 50.285.880,10 14 25/07/2014
+MN 14/07/2014 6,00 64.986.029,53 15 29/07/2014
+MN 15/07/2014 6,00 51.980.500,00 15 30/07/2014
+MN 15/07/2014 6,00 70.345.266,51 15 30/07/2014
+Total Vigente Bs 625.093.105,83
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0,00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 17/07/2014 al 23/07/2014
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible desde 29-05-2014 Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 250.000.000 6,00% 6,18% 6,50% 6,71% 15 11,00%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME, para colaterales en UFV es 9,00%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 17/07/2014 al 23/07/2014
+Moneda Saldo Disponible Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 624.906.894,17 6,00% 6,18% 6,50% 6,71% 15
+ME 25.000.000 4,00% 4,08% 4,50% 4,60% 15
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía del Fondo RAL (1)
+Tramos MN TEA a) ME TEA a)
+1er 7,50% 7,78% 5,50% 5,65%
+2do 8,00% 8,32% 6,00% 6,18%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+C. SUBASTA PÚBLICA DE VALORES PÚBLICOS Y SERVICIOS DE DEPÓSITOS BANCARIOS
+i. Subasta Electrónica de Valores Públicos de la semana 30/2014
+miercoles 23/07/14 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo Modalidad Cantidad
+LB-MN BCB 9:10 MN 91 Competitiva 80.000
+LB-MN BCB 9:20 MN 182 Competitiva 130.000
+LB-MN BCB 9:30 MN 273 Competitiva 270.000
+LB-MN BCB 9:40 MN 364 Competitiva 480.000
+BB-MN 2,00% BCB 9:50 MN 728 Competitiva 340.000
+BT-MN 2,50% TGN 9:10 MN 1.456 Competitiva 1.000
+BT-MN 2,80% TGN 9:20 MN 2.184 Competitiva 1.000
+BT-MN 3,00% TGN 9:30 MN 2.912 Competitiva 1.000
+BT-MN 3,20% TGN 9:40 MN 3.640 Competitiva 1.000
+BT-MN 3,60% TGN 9:50 MN 5.460 Competitiva 10.000
+BT-MN 3,80% TGN 10:00 MN 7.280 Competitiva 30.000
+BT-MN 4,00% TGN 10:10 MN 10.920 Competitiva 50.000
+BT-MN 4,50% TGN 10:20 MN 18.200 Competitiva 100.000
+ii.Subasta para Servicio Extendido de Depósitos Bancarios (SED-ME)
+No existe oferta para SED-ME
+iii.Subasta para Servicio Restringido de Depósitos Bancarios (SRD-ME)
+No existe oferta para SRD-ME
+iv. Créditos con cargo al Servicio Extendido de Depósitos (SED-ME)
+No existe oferta para SED-ME
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+09-jul - - - - - - - - - -
+10-jul 6,00% 6,00% 6,00% 14 30.000 - - - - -
+11-jul - - - - - - - - - -
+14-jul - - - - - 1,60% 1,60% 1,60% 7 2.000
+15-jul - - - - - 1,60% 1,60% 1,60% 8 6.000
+B. OPERACIONES INTERBANCARIAS DE OTRAS ENTIDADES (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+09-jul 4,50% 6,50% 5,66% 8 80.000 - - - - -
+10-jul 4,50% 6,00% 5,27% 10 95.000 1,70% 1,70% 1,70% 7 2.000
+11-jul 5,50% 5,60% 5,53% 21 42.000 - - - - -
+14-jul 6,00% 6,00% 6,00% 7 20.000 1,70% 1,70% 1,70% 10 2.000
+15-jul 5,50% 6,50% 6,06% 9 100.000 - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Banco Los Andes, Banco Solidario, Banco FIE, Banco Fortaleza,Mutuales y FFPs
+III.INDICADORES MACROECONOMICOS (En Millones)
+Fecha al: Emisión Bs (*) Reservas $us (*) Dep. Banc. $us Dep. No Banc. $us
+09-jul 35.928,50 14.857,98 13.402,38 2.514,77
+10-jul 36.043,67 14.849,70 13.358,58 2.515,19
+11-jul 35.970,48 14.857,21 13.388,55 2.513,48
+14-jul 36.019,17 15.075,50 13.347,55 2.517,58
+15-jul 36.034,14 15.004,80 p) n.d n.d
+(n.d.) No disponible
+(p) Dato preliminar
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+EFECTIVO TITULOS EFECTIVO TITULOS
+Fecha al:
+MN ME MUFV MN ME MUFV MN ME MUFV MN ME MUFV
+09-jul 3.095,79 119,01 -4,32 18,12 -4,40 0,03 2.929,73 118,08 -4,01 10,86 -1,93 0,00
+10-jul 2.729,97 108,79 -2,35 -26,13 5,73 0,00 2.920,39 117,86 -3,68 5,34 -0,76 0,00
+11-jul 3.348,90 95,74 -2,61 -11,88 -9,10 0,00 2.959,34 115,85 -3,58 3,77 -1,52 0,00
+14-jul 3.407,01 96,38 -2,58 13,28 2,23 0,00 3.046,97 111,59 -3,37 2,21 -2,34 0,00
+15-jul 2.725,47 73,54 -2,75 21,64 3,29 -0,02 2.725,47 73,54 -2,75 21,64 3,29 -0,02
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 15- E ju E l U -2 U 014 15 A - r j g u l $ -2 ( 0 * 1 ) 4 C 15 h - i j l u e l - $ 2 0 (* 1 * 4 ) 1 M 5- é j x u l M -2 N 0 ( 1 m 4 ) 15- L ju ib l- o 2 r 014 TIPO DE CAMBIO (e) al 15-julio-2014
+4 - - 0,00 - 0,156 Argentina 8,151 Japón 101,697
+13 0,02 26,80 3,80 - 0,234 Reino Unido 0,583 México 12,960
+26 0,05 27,52 - - 0,327 Brasil 2,221 Perú 2,783
+36 - - - - -
+52 - 28,22 - - 0,554 Chile 557,650 Unión Europea 0,7371
+104 - - - - -
+Prime Rate 3,25
+Fed Funds 0,09
+(m) Mercado Secundario (e) Respecto al dólar
+(*) En Argentina, las TR corresponden: a 13,28 y 50 semanas
+(**) Chile, la TR corresponde a 13 semanas.
+Atentamente.
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

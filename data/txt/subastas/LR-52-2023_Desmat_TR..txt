@@ -1,0 +1,35 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS RESCATABLES BCB 52 / 2023
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+Cantidad Ofertada: 300.000 Plazo: 273días / 9 meses
+Serie: LRNR00392352
+100.000 BCB 3,9000% 3,7900% 3,9200% 0 DPM
+1) 100.000 0
+Cantidad Ofertada: 500.000 Plazo: 364días / 1 años
+Serie: LRNR00522352
+3.100 BCB 4,0000% 3,8400% 4,0000% 3.100
+5.150 BCB 4,0000% 3,8400% 4,0000% 5.150
+5.557 BCB 4,1500% 3,9800% 4,1500% 0 DPM
+100.000 BCB 4,1500% 3,9800% 4,1500% 0 DPM
+5.557 BCB 4,1500% 3,9800% 4,1500% 0 DPM
+50.000 BCB 4,1500% 3,9800% 4,1500% 0 DPM
+5.557 BCB 4,1500% 3,9800% 4,1500% 0 DPM
+7.000 BCB 4,2000% 4,0300% 4,2000% 0 DPM
+50.000 BCB 4,2000% 4,0300% 4,2000% 0 DPM
+1) 231.921 4,0000% 3,8400% 4,0000% 8.250
+Motivo de rechazo:
+1) Tasas promedio ponderado de adjudicación.
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: jvega@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta
+Fecha:27/12/2023 15:05:56

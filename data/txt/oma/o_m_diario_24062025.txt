@@ -1,0 +1,131 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado Abierto Información del 23-06-2025 al 24-06-2025
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO UFV
+Fecha Compra Venta
+24/06/2025 6,86 6,96 2,73725
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+OfertaVigente del 20/06/2025 al 24/06/2025
+Valor Emisor Plazo (días) p P ro e t r e io cc d i o ó n d e (a) Ca d n i t s id p a o d n i d b e le v s a l ( o b r ) es TR (%)
+LB-MN BCB 28 - 10.000 1,7500
+LB-MN BCB 63 - 20.000 2,5000
+LB-MN BCB 91 - 30.000 3,2000
+LB-MN BCB 182 - 50.000 4,4000
+LR-MN BCB 273 91 70.000 5,2000
+LR-MN BCB 364 91 89.444 5,5000
+BT-MN 5,95% TGN 2.912 - 0 5,9500
+a) En días, corresponde a los títulos con opción de rescate anticipado. El periodo de protección se contabiliza a partir de la fecha de emisión de los
+valores rescatables. Cuando la colocación de estos valores se realice en días posteriores a la fecha de emisión, a través de Mesa de Dinero, el
+periodo de protección se ajustará según el plazo restante que corresponda.
+b) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+B. OPERACIONES DE REPORTO
+Reportos Vigentes al 23/06/2025
+Moneda Saldo al T. Premio Prom. Monto Plaz (d o í a P s r ) om.
+MN 23/06/2025 6,02% 2.007.524.922,97 38
+Total Vigente * 2.007.524.922,97
+* Cancelación Anticipada por un valor ida de Bs115.562.694,80
+Vencimientos Reportos de24/06/2025
+Moneda F. de Reporto T. Premio Monto Inicial Plazo (días)
+MN 13/05/2025 6,60% 28.603.000,00 42
+MN 27/05/2025 6,20% 8.291.000,00 28
+Oferta diaria de Reportos Vigente del 20/06/2025 al 25/06/2025
+Para Valores Públicos y Valores de Emisores Privados (DPF y Bonos Temáticos en MN)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo Tasa de
+D 16 is -0 p 5 o - n 2 i 0 b 2 le 5 a partir de fecha: Subasta (c) Subasta Mesa (e) Mesa Máximo (días) Valoración (f)
+MN 300.000.000 6,00% 6,16% 6,50% 6,69% 45 11,00%
+c) Tasa vigente del 20/06/2025 al 25/06/2025
+d) TEA referencial calculada para un plazo de 45 días (MN).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa para determinar el Valor de Ida en una operación de reporto con valores públicos. Para MN con valores de emisores privados: DPF AAA (13,00%), DPF AA1 (14,00%), DPF AA2 (14,30%),
+DPF AA3 (15,00%), DPF A1(15,70%), DPF A2(16,30%) y Bonos Temáticos AAA (10,50%). Admisión de DPF en MN emitidos hasta el 31/12/2024.
+g) No existe Oferta de Reporto en Moneda Extranjera (ME).
+Tasas para Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (i) ME TEA (h)
+1er 6,20% 6,39% 8,00% 8,32%
+2do 6,50% 6,71% 8,50% 8,86%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES PÚBLICOS EN SUBASTA
+Semana 26/2025
+Miércoles 25/06/2025 Apertura: Hrs. 9:00 am.
+Valor Emisor Cierre pr P o e t r e io cc d i o ó n d e (j ) Moneda ( P d l í a a z s o ) Modalidad Cantidad (k)
+LB-MN BCB 09:10 - MN 28 Competitiva 20.000
+LB-MN BCB 09:20 - MN 63 Competitiva 50.000
+LB-MN BCB 09:30 - MN 91 Competitiva 50.000
+LB-MN BCB 09:40 - MN 182 Competitiva 100.000
+LR-MN BCB 09:50 91 MN 273 Competitiva 100.000
+LR-MN BCB 10:00 91 MN 364 Competitiva 100.000
+LB-MU BCB 09:10 - UFV 182 Competitiva 20.000
+LB-MU BCB 09:20 - UFV 273 Competitiva 20.000
+LB-MU BCB 09:30 - UFV 364 Competitiva 30.000
+BB-MU 0,97% BCB 09:40 - UFV 546 Competitiva 30.000
+BB-MU 1,40% BCB 09:50 - UFV 728 Competitiva 40.000
+BT-MN 5,30% TGN 09:40 - MN 728 Competitiva 200.000
+BT-MN 5,50% TGN 09:50 - MN 1.092 Competitiva 150.000
+BT-MN 5,95% TGN 10:00 - MN 2.912 Competitiva 200.000
+BT-MN 6,05% TGN 10:10 - MN 3.276 Competitiva 200.000
+BT-MN 6,15% TGN 10:20 - MN 3.640 Competitiva 100.000
+BT-MN 6,25% TGN 10:30 - MN 5.460 Competitiva 50.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+(k) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II. MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Mín. Máx. Prom. (**) Plazo Prom. Monto Mín. Máx. Prom. (**) Plazo Prom. Monto
+16-jun 4,80% 4,80% 4,80% 2 30.000 - - - - -
+17-jun - - - - - - - - - -
+18-jun 4,80% 4,80% 4,80% 6 70.000 - - - - -
+20-jun - - - - - - - - - -
+23-jun - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio ponderado por monto.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 23/06/2025
+Instrumentos (en M dó o l n a t r o e s n e a g m o e c r i i a c d a o n os) Moneda Instrumentos Emisores 1 - 7 8 T - a 1 s 5 as de rendimie 1 n 6 t o - 2 s 2 egún rango de 2 3 p - la 3 z 0 o en días 31 - 37 38 - 45
+Bonos Bancarios Bursátiles BEC 4,00% 4,00%
+Bonos del Banco Central de Bolivia 313.013,60 BNB 4,20% 4,20% 3,00%
+Bonos de Largo Plazo 1.196.959,90 BTB 3,00%
+Bonos BCB Prepagables DPF BUN 3,00%
+Bonos Verdes, Sociales y/o Sostenibles FEF 3,00% 3,50%
+C Bo u n p o o s n e d s e l d T e e B s o o n ro os 306.122,45 BOB F F F IE O 3,00% 3,00% 3,00%
+D Le e t p ra ó s s i d to e s l T a e P s l o a r z o o Fijo 5.706.556,01 BLP P S O O L F 4,10% 3,00%
+Letras del Banco Central de Bolivia 79.765,60 BTS TGN 3,00% 4,00%
+Letras BCB Prepagables 59.627,48 LRS BCB 3,00%
+Pagarés Bursátiles 84.170,55 PGB DTC 4,50%
+Valores de Co T n o te ta n l ido Crediticio 7.746.215,59 UFV B LB B S S B B C C B B - - 3 5 , , 5 5 0 0 % %
+Fuente: BBV USD DPF BGA 1,00%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 23/06/2025
+Mercado Bursátil
+Prom. Ponderado Tasas
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 3,75% 3,75% 3,00% 4,20%
+MU
+ME 0,80% 1,00% 0,87% 0,80% 1,00%
+MY
+MV
+Fuente: BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO
+Plazo EEUU Chile $ (k) Méx MN(j) Libor ($us)
+semanas 23-jun.-2025 Var. (%) Diaria 18-jun.-2025 Var. (%) 23-jun.-2025 Var. (%) Diaria 23-jun.-2025 Var. (%) Diaria
+4 4,13 -(0,027%) 4,97 (0,00%) 8,14 (0,00%) 4,96 (0,00%)
+13 4,16 -(0,045%) - 8,03 (0,00%) 4,85 (0,00%)
+26 4,09 -(0,043%) - 8,06 (0,00%) 4,68 (0,00%)
+52 - - - 8,31 (0,00%) 6,04 (0,00%)
+Prime Rate 7 ,50 (0,00%)
+Fed Funds 4,33 (0,00%)
+(j) Mercado Primario
+(k) Tasa equivalente a 2 semanas.
+B. TIPOS DE CAMBIO
+Tipo de Cambio (l) al23-jun.-2025
+Var. (%) Diaria Var. (%) Diaria
+Argentina 1.171,39 (7,02%) México 19,15 -(0,02%)
+Brasil 5,50 -(0,02%) Uruguay 40,42 -(0,18%)
+Chile 947,94 (6,58%) Reino Unido 0,74 (0,00%)
+Perú 3,59 -(0,01%) Unión Europea 0,86 -(0,01%)
+(l) Respecto al dólar

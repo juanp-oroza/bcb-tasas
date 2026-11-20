@@ -1,0 +1,114 @@
+Información del 08-02-2019 al 11-02-2019
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+11/02/2019 6,86 6,96 2,29465
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+No existe oferta
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen reportos vigentes
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 07/02/2019 al 13/02/2019
+Moneda Monto Diario Tasa TEA (f) Tasa TEA (f) Plazo (En días) Tasa de
+Disponible desde 23-10-14 Subasta (e) Subasta Mesa (g) Mesa Máximo Valoración (h)
+MN 600.000.000 2,50% 2,53% 3,00% 3,04% 15 7,50%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+e) Tasa vigente del 07/02/2019 al 13/02/2019.
+f) TEA referencial calculada para un plazo de 15 días.
+g) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+¿0 h) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME. Para colaterales en UFV la tasa es 5,50%
+iii. Créditos con garantía del Fondo RAL (i)
+Tramos MN TEA (j) ME TEA (j)
+1er 3,50% 3,56% 5,50% 5,65%
+2do 4,00% 4,08% 6,00% 6,18%
+i) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+j) TEA calculada para un plazo de 7 días.
+c C. DEPÓSITO ESPECIAL DE REGULACIÓN MONETARIA
+i. Operaciones de DERM vigentes
+No existe oferta
+D. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 07/2019
+miércoles 13/02/2019 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre pr P o e t r e i c o c d i o ó n d e (j ) Moneda Plazo (En días) Modalidad Cantidad
+LB-MN BCB 09:10 - MN 91 Competitiva 400.000
+BT-MN 3,20% TGN 09:10 - MN 3.640 Competitiva 20.000
+BT-MN 3,60% TGN 09:20 - MN 5.460 Competitiva 60.000
+BT-MN 3,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 4,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 4,10% TGN 09:50 - MN 18.200 Competitiva 120.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+04-feb 4,30% 4,30% 4,30% 7 10.000 2,80% 2,80% 2,80% 7 1.500
+05-feb - - - - - 2,80% 3,00% 2,91% 8 19.000
+06-feb - - - - - 2,80% 2,80% 2,80% 5 2.000
+07-feb - - - - - - - - - -
+08-feb - - - - - 2,80% 2,80% 2,80% 5 2.000
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN EL RUEDO DE LA BOLSA BOLIVIANA DE VALORES 08/02/2019
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 669.468,52 BEC 3.50% 3.50% 3.50%
+Bonos del Banco Central de Bolivia BIS 3.19%
+Bonos de Largo Plazo 469.864,47 BME 3.35% 3.35%
+Bonos Municipales 360.074,83 BNB 3.33% 3.00% 3.08%
+Bonos del Tesoro BSO 3.50% 3.44% 3.29%
+Cupones de Bonos 1.429.373,18 DPF BTB 3.22% 3.30%
+Depósitos a Plazo Fijo 38.331.197,76 BUN 3.30%
+Letras del Banco Central de Bolivia FEF 3.10%
+Letras BCB Prepagables FFO 3.20%
+Pagarés Bursátiles FIE 3.15% 3.36%
+Valores de Contenido Crediticio 253.715,79 FPR 3.30% 3.50%
+Total 41.513.694,55 BEC 3.65%
+Fuente: BBV BS BGA 3.70%
+BME 3.40%
+BBB
+BNB 3.30% 3.37%
+BSO 3.70%
+FIE 3.68% 3.40%
+EFO 3.50%
+FEF 3.48%
+BLP IOL 3.70%
+NUT 3.40%
+TYS 3.70%
+BMS MLP 3.40%
+CUP TGN 3.00%
+PMC 3.70%
+VTD
+VTC 3.70%
+BEC 0.90%
+BUN 0.90%
+DPF
+USD FFO 0.80%
+FIE 0.90%
+BLP BPC 0.80%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 08/02/2019
+Mercado Bursátil Mercado Extrabursátil Consolidado
+Prom. Ponderado Tasas Prom. Tasas Prom. Tasas
+Moneda CVT Reporto General Min Max Extrabursátil Min Max General Min Max
+Plazos Hasta 45 Días
+ME 0.89% 0.89% 0.80% 0.90%
+MN 2.25% 3.32% 3.31% 2.25% 3.70%
+MV
+Fuente:BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 8-f E e E b- U 2 U 019 24-e A n r e g - $ 2 019 24- C e h n i e le -2 $ 0 19 M 8- é fe x b M -2 N 01 (m 9 ) L 8 i - b fe o b r - ( 2 $ 0 u 1 s 9 ) TIPO DE CAMBIO (e) al8-feb-19
+4 2,41 - - 7,92 2,504 Argentina 37,837 Japón 109,770
+13 2,37 - 2,95 8,15 2,698 Reino Unido 0,773 México 19,071
+26 2,42 - - 8,25 2,742 Brasil 3,732 Perú 3,323
+52 - - - 8,27 2,936 Chile 658,830 Unión Europea 0,8832
+Prime Rate 5,50
+Fed Funds 2,40
+(m) Mercado Secundario. (e) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

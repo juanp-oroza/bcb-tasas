@@ -1,0 +1,60 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA LETRAS BCB 46 / 2026
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+Cantidad Ofertada: 200.000 Plazo: 14días
+Serie: LBN000022646
+50.000 BCB 7,7000 7,6800 7,9900 50.000
+20.000 BCB 7,7500 7,7300 8,0500 20.000
+40.000 BCB 7,7900 7,7700 8,0900 40.000
+50.000 BCB 7,7999 7,7800 8,1000 50.000
+100.303 BCB 7,8000 7,7800 8,1000 28.596
+40.000 BCB 7,8000 7,7800 8,1000 11.404
+30.000 BCB 7,9000 7,8800 8,2100 0 ED
+1) 330.303 7,7680 7,7400 8,0600 200.000
+Cantidad Ofertada: 900.000 Plazo: 28días
+Serie: LBN000042646
+35.000 BCB 8,2300 8,1800 8,5500 35.000
+20.000 BCB 8,3000 8,2500 8,6300 20.000
+1) 55.000 8,2555 8,2000 8,5800 55.000
+Cantidad Ofertada: 900.000 Plazo: 63días / 2 meses
+Serie: LBN000092646
+35.000 BCB 9,1500 9,0100 9,5000 35.000
+30.000 BCB 9,1500 9,0100 9,5000 30.000
+1) 65.000 9,1500 9,0100 9,5000 65.000
+Cantidad Ofertada: 800.000 Plazo: 91días / 3 meses
+Serie: LBN000132646
+18.218 BCB 9,3000 9,0900 9,6300 18.218
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: yrodriguez@bcb.gob.bo
+Página 1 de 2
+SEOMA-reporteResultadoSubasta Fecha:11/11/2026 14:29:45
+Cantidad Cantidad Motivo de
+Emisor TRE(%) TD(%) TEA(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+7.100 BCB 9,3000 9,0900 9,6300 7.100
+25.000 BCB 9,3000 9,0900 9,6300 25.000
+5.000 BCB 9,3500 9,1300 9,6800 5.000
+35.000 BCB 9,3500 9,1300 9,6800 35.000
+30.709 BCB 9,3500 9,1300 9,6800 30.709
+10.000 BCB 9,3500 9,1300 9,6800 10.000
+1) 131.027 9,3308 9,1200 9,6600 131.027
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: yrodriguez@bcb.gob.bo
+Página 2 de 2
+SEOMA-reporteResultadoSubasta Fecha:11/11/2026 14:29:45

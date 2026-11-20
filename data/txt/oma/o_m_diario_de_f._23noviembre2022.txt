@@ -1,0 +1,113 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado Abierto Información del 22-11-2022 al 23-11-2022
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+23/11/22 6,86 6,96 2,40165
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Oferta de Valores en Mesa de Dinerovigente del 18/11/2022 al 22/11/2022
+No hubo demanda
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+No existen reportos vigentes
+ii. Oferta diaria de Reportosvigente del 17/11/2022 al 23/11/2022
+Para Valores Públicos y Valores de Emisores Privados (DPF)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo (En días) Tasa de
+Disponible desde 12-06-20 Subasta (c) Subasta Mesa (e) Mesa Máximo Valoración (f)
+MN 250.000.000 6,00% 6,15% 6,50% 6,68% 60 11,00%
+ME 5.000.000 6,50% 6,71% 7,00% 7,24% 15 15,00%
+c) Tasa vigente del 17/11/2022 al 23/11/2022.
+d) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa para determinar el Valor de Ida en una operación de reporto con valores públicos. Para MN con valores de emisores privados: DPF AAA (12,50%) ,DPF AA1 (13,00%), DPF AA2 (13,70%),
+DPF AA3 (14,60%) y DPF A1(15,70).
+iii. Tasas para Créditos con garantía del Fondo RAL (g)
+Tramos MN TEA (h) ME TEA (h)
+1er 8,00% 8,32% 8,50% 8,86%
+2do 8,50% 8,86% 9,00% 9,41%
+g) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+h) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 47/2022
+Miércoles 23/11/2022 Apertura: Hrs. 9:00 am.
+Periodo de Plazo
+Emisor Cierre Moneda Modalidad Cantidad (j)
+protección (i) (En días)
+LB-MN BCB 09:10 - MN 28 Competitiva 20.000
+LB-MN BCB 09:20 - MN 63 Competitiva 20.000
+LB-MN BCB 09:30 - MN 91 Competitiva 30.000
+LB-MN BCB 09:40 - MN 182 Competitiva 40.000
+LR-MN BCB 09:50 91 MN 273 Competitiva 40.000
+(i) En días, corresponde a los títulos con opción de rescate anticipado.
+(j) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II. MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al:
+Mín. Máx. Prom. (**) Plazo Prom. Monto Mín. Máx. Prom. (**) Plazo Prom. Monto
+16-nov - - - - - - - - - -
+17-nov 8,00% 8,00% 8,00% 20 3.800 - - - - -
+18-nov - - - - - - - - - -
+21-nov - - - - - 2,00% 2,00% 2,00% 3 5.000
+22-nov - - - - - 5,00% 5,00% 5,00% 7 5.000
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio Ponderado por monto.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 22/11/2022
+Instrumentos (en M dó o l n ar to e s n a e m go e c r i i a c d a o n os) Moneda Instrumentos Emisores 1 - 7 8 T a - s 1 a 5 s de rendim 16 ie - n 2 t 2 o según ran 23 g o - 3 d 0 e plazo en d 31 ía - s 37 38 - 45
+Bonos Bancarios Bursátiles 605.938,78 BEC 1,52% 1,50% 1,95%
+Bonos del Banco Central de Bolivia BGA 2,04%
+Bonos de Largo Plazo 500.000,00 BIS 1,84% 1,50% 1,39% 1,98%
+Bonos Municipales BME 3,00% 2,98%
+Bonos del Tesoro 5.897.644,60 BNB 3,28% 1,93%
+Cupones de Bonos 319.475,22 BSO 4,00% 1,50% 1,52%
+Letras del Tesoro DPF BTB 1,69% 1,75%
+Depósitos a Plazo Fijo 26.844.790,67 BUN 5,34% 1,40%
+BS
+Letras del Banco Central de Bolivia FEF 1,50% 1,98%
+Letras BCB Prepagables FFO 3,35% 2,03%
+Pagarés Bursátiles FIE 1,95% 1,97%
+Valores de Contenido Crediticio FPR 8,00%
+Total 34.167.849,27 NFB 2,30% 2,00%
+Fuente: BBV BBB BNB 2,80%
+BTS TGN 4,79%
+CUP TGN 2,50%
+UFV DPF FEF 0,20%
+BBB FSL 2,00%
+USD
+BLP TSM 2,00%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 22/11/2022
+Mercado Bursátil
+Prom. Ponderado Tasas
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 6,08% 2,55% 2,64% 1,24% 8,00%
+MU 0,20% 0,20% 0,20% 0,20%
+ME
+MY
+MV
+Fuente: BBV
+(*) Incluye cifras de MN-UFV,
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO
+Plazo EEUU Chile $ Méx MN(j) Libor ($us)
+semanas 22-nov.-2022 Var. (%) Diaria 22-nov.-2022 Var. (%) Diaria 22-nov.-2022Var. (%) Diaria 22-nov.-2022Var. (%) Diaria
+4 3,86 (0,00%) 11,20 -(0,05%) 9,70 -(0,19%) 4,02 (0,04%)
+13 4,14 -(0,02%) - 10,30 -(0,13%) 4,70 (0,01%)
+26 4,52 (0,03%) 10,90 (0,11%) 10,73 (0,00%) 5,16 -(0,01%)
+52 - - 10,85 (0,04%) 5,58 (0,01%)
+Prime Rate 7,00 (0,00%)
+Fed Funds 3,83 (0,00%)
+(j) Mercado Secundario.
+B. TIPOS DE CAMBIO
+Tipo de Cambio (l) al22-nov.-2022
+Var. (%) Diaria Var. (%) Diaria
+Argentina 164,49 (1,33%) México 19,45 -(0,13%)
+Brasil 5,37 (0,06%) Uruguay 39,40 -(0,18%)
+Chile 927,43 -(14,60%) Reino Unido 0,84 -(0,01%)
+Perú 3,85 (0,01%) Unión Europea 0,97 -(0,01%)
+(l) Respecto al dólar

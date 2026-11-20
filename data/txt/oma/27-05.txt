@@ -1,0 +1,135 @@
+6
+Al: 27-May-2011
+M&M DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda 26-May-2011 Venta Efectiva27-May-2011 UFV
+27-May-2011 6.89 6.99 0.00 0.00 1.62091
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN 24/05/2011 3.50 24,995,268.50 15 08/06/2011
+MN 25/05/2011 3.10 24,989,602.50 12 06/06/2011
+MN 26/05/2011 4.50 24,996,036.70 15 10/06/2011
+Total Vigente Bs. 74,980,907.70
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0.00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 26/05/2011 al 01/06/2011
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 25,000,000.00 4.50% 4.60% 5.00% 5.12% 15 9.50%
+ME 5,000,000.00 8.75% 9.13% 9.25% 9.67% 15 17.25%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME, para colaterales en UFV es 6%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 26/05/2011 al 01/06/2011
+Moneda Saldo Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 50,019,092.30 4.50% 4.60% 5.00% 5.12% 15
+ME 25,000,000.00 8.75% 9.13% 9.25% 9.67% 15
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía en el Fondo RAL
+Tramos MN TEA a) ME TEA a)
+1er 6.00% 6.18% 10.25% 10.78%
+2do 6.50% 6.71% 10.75% 11.34%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+B. SUBASTA PÚBLICA DE VALORES PÚBLICOS Y SERVICIOS DE DEPÓSITOS BANCARIOS
+i. Subasta Electrónica de Valores Públicos de la semana 22/2011
+Miercoles 01/06/11 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo Modalidad Cantidad
+LT-MU BCB 09:10 MN-UFV (*) 364 Competitiva 1,000
+LT-ME BCB 09:20 ME 91 Competitiva 100
+LT-MN BCB 09:30 MN 91 Competitiva 65,000
+LT-MN BCB 09:40 MN 182 Competitiva 90,000
+LT-MN BCB 09:50 MN 364 Competitiva 230,000
+BT-MN 2,00% BCB 10:00 MN 728 Competitiva 80,000
+BT-MN 2,50% TGN 10:10 MN 1,456 Competitiva 1,000
+BT-MN 2,80% TGN 10:20 MN 2,184 Competitiva 1,000
+BT-MN 3,00% TGN 10:30 MN 2,912 Competitiva 2,000
+BT-MN 3,20% TGN 10:40 MN 3,640 Competitiva 5,000
+BT-MN 3,60% TGN 10:50 MN 5,460 Competitiva 10,000
+BT-MN 3,80% TGN 11:00 MN 7,280 Competitiva 30,000
+BT-MN 4,00% TGN 11:10 MN 10,920 Competitiva 200,000
+(*) Valores en Moneda Nacional indexada a la Unidad de Fomento de Vivienda (UFV).
+ii.Subasta para Servicio Extendido de Depósitos Bancarios (SED-ME)
+No existe oferta para SED-ME
+iii.Subasta para Servicio Restringido de Depósitos Bancarios (SRD-ME)
+No existe oferta para SRD-ME
+iv. Créditos con cargo al Servicio Extendido de Depósitos (SED-ME)
+Tasa Plazo
+10.25% 7 días
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS CON PLAZO HASTA 30 DÍAS
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+20-May 2.50% 3.00% 2.76% 6 36,000 - - - - -
+23-May 3.50% 3.50% 3.50% 2 50,000 - - - - -
+24-May 3.00% 3.50% 3.13% 3 40,000 1.00% 1.00% 1.00% 6 6,000
+25-May 2.75% 5.00% 4.00% 1 45,000 1.00% 1.00% 1.00% 5 6,000
+26-May 4.30% 4.30% 4.30% 7 43,000 1.00% 1.00% 1.00% 5 4,000
+B. OPERACIONES INTERBANCARIAS CON PLAZO MAYOR A 30 DIAS Y OTRAS OPERACIONES (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+20-May - - - - - 1.00% 1.00% 1.00% 7 4,000
+23-May - - - - - - - - - -
+24-May 2.76% 2.76% 2.76% 3 20,000 - - - - -
+25-May 3.00% 3.00% 3.00% 8 17,000 - - - - -
+26-May 3.50% 3.50% 3.50% 1 10,000 - - - - -
+(*) Incluye operaciones de Banco Los Andes, Banco Solidario, Mutuales y FFPs
+C. OPERACIONES INTERBANCARIAS EN MONEDA NACIONAL - UFV
+A la fecha Min. Max. Prom. Plazo Prom. Monto
+20-May - - - - -
+23-May - - - - -
+24-May - - - - -
+25-May - - - - -
+26-May - - - - -
+D. OTRAS OPERACIONES INTERBANCARIAS EN MONEDA NACIONAL - UFV (*)
+A la fecha Min. Max. Prom. Plazo Prom. Monto
+20-May - - - - -
+23-May - - - - -
+24-May - - - - -
+25-May - - - - -
+26-May - - - - -
+III.INDICADORES MACROECONOMICOS (En Millones)
+Fecha al: Emisión (*) Reservas (*) Dep. Banc. Dep. No Banc.
+4 Bs. $us $us $us 97
+20-May 23,776.29 10,671.10 7,422.74 1,608.67
+23-May 23,755.61 10,682.93 7,417.94 1,608.90
+24-May 23,722.50 10,650.30 7,433.39 1,613.54
+25-May 23,664.68 10,683.24 7,398.40 1,617.20
+26-May 23,629.31 10,669.79 p) n.d. n.d.
+(n.d.) No disponible
+(p) Dato preliminar
+(*) A partir de fecha 17-09-2010, la Emisión y Reservas se muestran con dos decimales.
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+EFECTIVO TITULOS EFECTIVO TITULOS
+Fecha al:
+MN ME MUFV MN ME MUFV MN ME MUFV MN ME MUFV
+20-May 785.81 126.20 18.77 -10.06 0.95 0.32 1155.57 129.22 23.11 1.21 -0.57 -0.06
+23-May 695.37 127.66 18.58 -9.00 0.49 0.37 1069.88 128.68 22.15 -1.13 -0.28 0.02
+24-May 714.57 109.59 19.37 -14.68 11.21 -0.45 714.57 109.59 19.37 -14.68 11.21 -0.45
+25-May 815.32 118.85 19.79 -0.73 13.13 -0.27 764.94 114.22 19.58 -7.71 12.17 -0.36
+26-May 764.72 198.79 20.07 -0.12 10.43 -0.16 764.87 142.41 19.74 -5.18 11.59 -0.29
+(p) datos preliminares.
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(m) Libor
+semanas 26-May-11 24-May-11 24-May-11 26-May-11 26-May-11 TIPO DE CAMBIO (e) al 26/05/2011
+4 0.03 - - - 0.191 Argentina 4.086 Japón 81.320
+13 0.05 - - - 0.254 Reino Unido 0.610 México 11.677
+26 0.10 - - 4.01 0.404 Brasil 1.612 Perú 2.749
+36 - - - - -
+52 - - - - 0.731 Chile 469.485 Unión Europea 0.7077
+104 - - - - -
+Prime Rate 3.25
+Fed Funds 0.10
+(m) Mercado Secundario (e) Respecto al dólar
+ATENTAMENTE
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

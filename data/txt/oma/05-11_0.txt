@@ -1,0 +1,133 @@
+6
+Al: 5-Nov-2010
+M&M DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda 4-Nov-2010 Venta Efectiva5-Nov-2010 UFV
+5-Nov-2010 6.97 7.07 0.00 0.00 1.55368
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN - - - - -
+Total Vigente Bs. 0.00
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0.00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 04/11/2010 al 10/11/2010
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 25,000,000.00 3.00% 3.04% 3.50% 3.56% 15 8.00%
+ME 5,000,000.00 8.75% 9.13% 9.25% 9.67% 15 17.25%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME, para colaterales en UFV es 6%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 04/11/2010 al 10/11/2010
+Moneda Saldo Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 125,000,000.00 3.00% 3.04% 3.50% 3.56% 15
+ME 25,000,000.00 8.75% 9.13% 9.25% 9.67% 15
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía en el Fondo RAL
+Tramos MN TEA a) ME TEA a)
+1er 4.50% 4.60% 10.25% 10.78%
+2do 5.00% 5.12% 10.75% 11.34%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+B. SUBASTA PÚBLICA DE VALORES PÚBLICOS Y SERVICIOS DE DEPÓSITOS BANCARIOS
+i. Subasta Electrónica de Valores Públicos de la semana 45/2010
+Miercoles 10/11/10 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo Modalidad Cantidad
+LT-MU BCB 09:10 MN-UFV (*) 364 Competitiva 1,000
+LT-ME BCB 09:20 ME 91 Competitiva 100
+LT-MN BCB 09:30 MN 91 Competitiva 45,000
+LT-MN BCB 09:40 MN 182 Competitiva 50,000
+LT-MN BCB 09:50 MN 364 Competitiva 90,000
+BT-MN 2,00% TGN 10:00 MN 728 Competitiva 1,000
+BT-MN 2,50% TGN 10:10 MN 1,456 Competitiva 1,000
+BT-MN 2,80% TGN 10:20 MN 2,184 Competitiva 1,000
+BT-MN 3,00% TGN 10:30 MN 2,912 Competitiva 2,000
+BT-MN 3,20% TGN 10:40 MN 3,640 Competitiva 5,000
+BT-MN 3,60% TGN 10:50 MN 5,460 Competitiva 10,000
+BT-MN 3,80% TGN 11:00 MN 7,280 Competitiva 30,000
+BT-MN 4,00% TGN 11:10 MN 10,920 Competitiva 150,000
+(*) Valores en Moneda Nacional indexada a la Unidad de Fomento de Vivienda (UFV).
+ii.Subasta para Servicio Extendido de Depósitos Bancarios (SED-ME)
+No existe oferta para SED-ME
+iii.Subasta para Servicio Restringido de Depósitos Bancarios (SRD-ME)
+No existe oferta para SRD-ME
+iv. Créditos con cargo al Servicio Extendido de Depósitos (SED-ME)
+Tasa Plazo
+10.25% 7 días
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS CON PLAZO HASTA 30 DÍAS
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+28-Oct - - - - - - - - - -
+29-Oct - - - - - - - - - -
+01-Nov - - - - - - - - - -
+03-Nov - - - - - - - - - -
+04-Nov - - - - - - - - - -
+B. OPERACIONES INTERBANCARIAS CON PLAZO MAYOR A 30 DIAS Y OTRAS OPERACIONES (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+28-Oct 1.00% 1.00% 1.00% 7 9,000 - - - - -
+29-Oct 0.85% 0.85% 0.85% 3 3,000 1.15% 1.15% 1.15% 3 1,500
+01-Nov - - - - - 0.90% 0.90% 0.90% 15 3,000
+03-Nov - - - - - - - - - -
+04-Nov - - - - - - - - - -
+(*) Incluye operaciones de Banco Los Andes, Banco Solidario, Mutuales y FFPs
+C. OPERACIONES INTERBANCARIAS EN MONEDA NACIONAL - UFV
+A la fecha Min. Max. Prom. Plazo Prom. Monto
+28-Oct - - - - -
+29-Oct - - - - -
+01-Nov - - - - -
+03-Nov - - - - -
+04-Nov - - - - -
+D. OTRAS OPERACIONES INTERBANCARIAS EN MONEDA NACIONAL - UFV (*)
+A la fecha Min. Max. Prom. Plazo Prom. Monto
+28-Oct - - - - -
+29-Oct - - - - -
+01-Nov - - - - -
+03-Nov - - - - -
+04-Nov - - - - -
+(*) Incluye operaciones de Banco Los Andes, Banco Solidario, Banco Fie, Mutuales y FFPs
+III.INDICADORES MACROECONOMICOS (En Millones)
+Fecha al: Emisión (*) Reservas (*) Dep. Banc. Dep. No Banc.
+4 Bs. $us $us $us 97
+28-Oct 19,620.92 9,166.70 7,276.78 1,519.19
+29-Oct 19,720.61 9,207.69 7,299.43 1,522.96
+01-Nov 19,823.09 9,208.63 7,344.62 1,525.51
+03-Nov 19,889.55 9,176.12 7,368.08 1,524.12
+04-Nov 19,994.16 9,180.99 p) n.d. n.d.
+(n.d.) No disponible
+(p) Dato preliminar
+(*) A partir de fecha 17-09-2010, la Emisión y Reservas se muestran con dos decimales.
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+Fecha EFECTIVO TITULOS EFECTIVO TITULOS
+al: MN ME MUFV MN ME MUFV MN ME MUFV MN ME MUFV
+28-Oct 3,275.44 300.08 18.56 12.38 -0.48 -1.28 3,288.09 300.55 17.57 10.75 0.54 -1.87
+29-Oct 3,239.93 297.75 18.83 11.69 -1.88 0.08 3,276.05 299.85 17.89 10.99 -0.07 -1.38
+01-Nov 3,496.31 301.33 19.28 -14.96 0.31 1.94 3,297.19 299.46 18.35 7.48 -0.53 -0.49
+03-Nov 3,658.80 277.08 22.31 16.23 5.94 -10.15 3,359.50 297.18 18.89 5.96 0.28 -1.29
+04-Nov 3,700.09 275.44 22.35 8.64 3.05 -10.50 3,393.56 295.01 19.24 6.23 0.56 -2.21
+(p) datos preliminares.
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ Chile $ Méx MN(m) Libor
+semanas 4-Nov-10 2-Nov-10 2-Nov-10 4-Nov-10 4-Nov-10 TIPO DE CAMBIO (e) al 04/11/2010
+4 0.11 - 2.80 - 0.253 Argentina 3.959 Japón 80.678
+13 0.11 11,25 - - 0.286 Reino Unido 0.614 México 12.229
+26 0.15 11,70 - 4.14 0.443 Brasil 1.671 Perú 2.794
+36 - - - - -
+52 - 12,75 - 0.756 Chile 479.950 Unión Europea 0.7036
+104 - - - - -
+Prime Rate 3.25
+Fed Funds 0.20
+(m) Mercado Secundario (e) Respecto al dólar
+ATENTAMENTE
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

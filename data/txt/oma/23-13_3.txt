@@ -1,0 +1,126 @@
+Al: 23-jul-2013
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us.22-jul-2013 Venta Efectiva $us.23-jul-2013 UFV
+23-jul-2013 6.86 6.96 0 0 1.84945
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i) Vigente del 19/07/2013 al 23/07/2013
+Plazo Restante
+Título Moneda Cantidad de Valores TD TR TEA P U % *
+(Días)
+LT MN 87 20,000 0.9600% 0.9622% 0.9657% 99.768
+LT MN 178 40,000 1.7151% 1.7297% 1.7373% 99.152
+LT MN 269 70,000 1.7866% 1.8108% 1.8149% 98.665
+LT MN 360 69,491 1.9130% 1.9503% 1.9503% 98.087
+Saldo Disponible 199,491
+* Precio unitario calculado para el día: martes 23-07-2013
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN - - - - -
+Total Vigente Bs. 0.00
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0.00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 18/07/2013 al 24/07/2013
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 25,000,000.00 4.00% 4.08% 4.50% 4.60% 15 9.00%
+ME 5,000,000.00 4.00% 4.08% 4.50% 4.60% 15 12.50%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME, para colaterales en UFV es 7.00%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 18/07/2013 al 24/07/2013
+Moneda Saldo Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 125,000,000.00 4.00% 4.08% 4.50% 4.60% 15
+ME 25,000,000.00 4.00% 4.08% 4.50% 4.60% 15
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía del Fondo RAL (1)
+Tramos MN TEA a) ME TEA a)
+1er 5.50% 5.65% 5.50% 5.65%
+2do 6.00% 6.18% 6.00% 6.18%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+C. SUBASTA PÚBLICA DE VALORES PÚBLICOS Y SERVICIOS DE DEPÓSITOS BANCARIOS
+i. Subasta Electrónica de Valores Públicos de la semana 30/2013
+Miércoles 24/07/13 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo Modalidad Cantidad
+LT-MN BCB 09:10 MN 91 Competitiva 49,000
+LT-MN BCB 09:20 MN 182 Competitiva 120,000
+LT-MN BCB 09:30 MN 273 Competitiva 200,000
+LT-MN BCB 09:40 MN 364 Competitiva 330,000
+BT-MN 2,00% BCB 09:50 MN 728 Competitiva 1,000
+BT-MN 2,50% TGN 09:10 MN 1,456 Competitiva 1,000
+BT-MN 2,80% TGN 09:20 MN 2,184 Competitiva 1,000
+BT-MN 3,00% TGN 09:30 MN 2,912 Competitiva 1,000
+BT-MN 3,20% TGN 09:40 MN 3,640 Competitiva 1,000
+BT-MN 3,60% TGN 09:50 MN 5,460 Competitiva 30,000
+BT-MN 3,80% TGN 10:00 MN 7,280 Competitiva 30,000
+BT-MN 3,90% TGN 10:10 MN 9,100 Competitiva 30,000
+BT-MN 4,00% TGN 10:20 MN 10,920 Competitiva 50,000
+BT-MN 4,50% TGN 10:30 MN 18,200 Competitiva 50,000
+ii.Subasta para Servicio Extendido de Depósitos Bancarios (SED-ME)
+No existe oferta para SED-ME
+iii.Subasta para Servicio Restringido de Depósitos Bancarios (SRD-ME)
+No existe oferta para SRD-ME
+iv. Créditos con cargo al Servicio Extendido de Depósitos (SED-ME)
+No existe oferta para SED-ME
+5.50% 7 días
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS CON PLAZO HASTA 30 DÍAS
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+15-jul - - - - - - - - - -
+17-jul 1.40% 1.40% 1.40% 30 50,000 1.00% 1.00% 1.00% 8 5,000
+18-jul 1.00% 1.00% 1.00% 4 20,000 - - - - -
+19-jul - - - - - - - - - -
+22-jul - - - - - - - - - -
+B. OPERACIONES INTERBANCARIAS CON PLAZO MAYOR A 30 DIAS Y OTRAS OPERACIONES (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+15-jul - - - - - - - - - -
+17-jul - - - - - 1.00% 1.00% 1.00% 7 5,000
+18-jul 1.00% 1.00% 1.00% 4 40,000 1.00% 1.00% 1.00% 8 5,000
+19-jul 1.45% 1.45% 1.45% 28 30,000 - - - - -
+22-jul - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Banco Los Andes, Banco Solidario, Mutuales y FFPs
+III.INDICADORES MACROECONOMICOS (En Millones)
+Fecha al: Emisión Bs (*) Reservas $us (*) Dep. Banc. $us Dep. No Banc. $us
+15-jul 32,447.95 14,197.09 11,598.47 2,363.51
+17-jul 32,339.21 14,204.74 11,612.12 2,359.86
+18-jul 32,288.51 14,265.93 11,539.07 2,365.32
+19-jul 32,226.95 14,246.54 11,528.88 2,367.46
+22-jul 32,286.79 14,263.24 p) n.d. n.d.
+(n.d.) No disponible
+(p) Dato preliminar
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+EFECTIVO TITULOS EFECTIVO TITULOS
+Fecha al:
+MN ME MUFV MN ME MUFV MN ME MUFV MN ME MUFV
+15-jul 5,174.27 265.64 1.84 -23.28 -0.20 0.00 5,072.06 284.79 4.60 5.27 1.20 0.00
+17-jul 4,946.53 259.40 1.85 6.04 -6.67 -0.02 5,060.40 262.52 1.84 -8.62 -3.44 -0.01
+18-jul 4,254.38 265.03 2.52 4.94 0.25 0.00 4,791.72 263.36 2.07 -4.10 -2.21 -0.01
+19-jul 4,456.13 258.19 2.81 1.69 2.31 0.00 4,707.82 262.06 2.25 -2.65 -1.08 0.00
+22-jul 4,239.46 258.77 2.81 -0.07 3.03 0.01 4,569.00 260.49 2.49 -1.04 0.48 0.00
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+Plazo EEUU Arg $ (*) Chile $ Méx MN(m) Libor
+semanas 22-jul-2013 15-jul-2013 15-jul-2013 22-jul-2013 22-jul-2013 TIPO DE CAMBIO (e) al 22-julio-2013
+4 0.01 - - - 0.191 Argentina 5.462 Japón 99.528
+13 0.01 - - - 0.265 Reino Unido 0.651 México 12.504
+26 0.06 - - 3.82 0.397 Brasil 2.233 Perú 2.781
+36 - - - - -
+52 - - - - 0.681 Chile 503.870 Unión Europea 0.7583
+104 - - - - -
+Prime Rate 3.25
+Fed Funds 0.09
+(m) Mercado Secundario (e) Respecto al dólar
+Atentamente.
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

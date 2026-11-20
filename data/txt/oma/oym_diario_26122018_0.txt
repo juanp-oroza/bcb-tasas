@@ -1,0 +1,96 @@
+1nformación del 24-12-2018 al 26-12-2018
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+26/12/2018 6,86 6,96 2,29031
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+No existe oferta
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo en días F. Vencimiento
+MN 24/12/2018 2,50 280.460.500,00 2 26/12/2018
+Total Vigente Bs 280.460.500,00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 20/12/2018 al 26/12/2018
+Moneda Monto Diario Tasa TEA (f) Tasa TEA (f) Plazo (En días) Tasa de
+Disponible desde 23-10-14 Subasta (e) Subasta Mesa (g) Mesa Máximo Valoración (h)
+MN 600.000.000 2,50% 2,53% 3,00% 3,04% 15 7,50%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+e) Tasa vigente del 20/12/2018 al 26/12/2018.
+f) TEA referencial calculada para un plazo de 15 días.
+g) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+¿0 h) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME. Para colaterales en UFV la tasa es 5,50%
+iii. Créditos con garantía del Fondo RAL (i)
+Tramos MN TEA (j) ME TEA (j)
+1er 3,50% 3,56% 5,50% 5,65%
+2do 4,00% 4,08% 6,00% 6,18%
+i) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+j) TEA calculada para un plazo de 7 días.
+c C. DEPÓSITO ESPECIAL DE REGULACIÓN MONETARIA
+i. Operaciones de DERM vigentes
+No existe oferta
+D. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 52/2018
+miércoles 26/12/2018 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre pr P o e t r e i c o c d i o ó n d e (j ) Moneda Plazo (En días) Modalidad Cantidad
+LR-MN BCB 09:10 91 MN 182 Competitiva 300.000
+LR-MN BCB 09:20 91 MN 273 Competitiva 100.000
+BT-MN 3,20% TGN 09:10 - MN 3.640 Competitiva 20.000
+BT-MN 3,60% TGN 09:20 - MN 5.460 Competitiva 60.000
+BT-MN 3,80% TGN 09:30 - MN 7.280 Competitiva 200.000
+BT-MN 4,00% TGN 09:40 - MN 10.920 Competitiva 200.000
+BT-MN 4,10% TGN 09:50 - MN 18.200 Competitiva 120.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+II MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. (**) Plazo Prom. Monto Min. Max. Prom. (**) Plazo Prom. Monto
+18-dic - - - - - 2,00% 2,50% 2,41% 7 20.000
+19-dic 4,50% 4,50% 4,50% 7 20.000 2,00% 2,00% 2,00% 7 1.500
+20-dic - - - - - 2,00% 2,00% 2,00% 6 1.500
+21-dic 4,50% 4,50% 4,50% 7 10.000 - - - - -
+24-dic 4,45% 4,50% 4,47% 9 20.000 - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+(**) Promedio Ponderado por monto y plazo.
+III. OPERACIONES DE REPORTO REALIZADAS EN EL RUEDO DE LA BOLSA BOLIVIANA DE VALORES 24/12/2018
+Monto negociado Tasas de rendimiento según rango de plazo en días
+Instrumentos (en dólares Moneda Valores
+americanos) 1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 2.186.588,92 BME 5.80%
+Bonos del Banco Central de Bolivia BSO 5.50% 5.25%
+Bonos de Largo Plazo DPF BUN 5.40%
+Bonos Municipales BS FEF 5.40%
+Bonos del Tesoro FPR 4.00% 5.50%
+Cupones de Bonos BME 5.10%
+BBB
+Depósitos a Plazo Fijo 11.895.612,91 BNB 5.10%
+Letras del Banco Central de Bolivia Fuente: BBV
+Letras BCB Prepagables
+Pagarés Bursátiles
+Valores de Contenido Crediticio
+Total 14.082.201,83
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 24/12/2018
+Mercado Bursátil Mercado Extrabursátil Consolidado
+Prom. Ponderado Tasas Prom. Tasas Prom. Tasas
+Moneda CVT Reporto General Min Max Extrabursátil Min Max General Min Max
+Plazos Hasta 45 Días
+ME
+MN 5.24% 5.24% 4.01% 5.81%
+MV
+Fuente:BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 24- E d E ic U -2 U 018 19- A di r c g - 2 $ 0 18 19 C -d h i i c l - e 2 $ 0 18 2 M 4 é -d x i c M -2 N 0 ( 1 m 8 ) 2 L 4 ib -d o i r c - ( 2 $ 0 u 1 s 8 ) TIPO DE CAMBIO (e) al24-dic-18
+4 2,38 - 2,77 8,28 2,506 Argentina 37,987 Japón 110,420
+13 2,33 - 2,95 8,32 2,813 Reino Unido 0,787 México 19,884
+26 2,43 - - 8,57 2,894 Brasil 3,893 Perú 3,360
+52 - - - 8,66 3,048 Chile 688,750 Unión Europea 0,8774
+Prime Rate 5,50
+Fed Funds 2 ,40
+(m) Mercado Secundario. (e) Respecto al dólar
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

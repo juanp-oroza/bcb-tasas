@@ -1,0 +1,24 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+RESULTADOS DE SUBASTA LETRAS DEL BCB 47 / 2022 23/11/2022
+(en miles) Pág 1 de 1
+Monto Monto Motivo de
+Emisor T.R. T.D. TEA
+Demandado Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 20.000 Plazo: 28días
+Serie: LBN000042247
+14.200 D 0,0500 % 0,0500 % 0,0500 % 14.200
+5.800 D 0,0500 % 0,0500 % 0,0500 % 5.800
+* 20.000 0,0500 % 0,0500 % 0,0500 % 20.000
+Monto Ofertado: 20.000 Plazo: 63días
+Serie: LBN000092247
+10.700 D 0,1000 % 0,1000 % 0,1000 % 10.700
+* 10.700 0,1000 % 0,1000 % 0,1000 % 10.700
+* Tasas promedio ponderado de adjudicación.
+Motivo de rechazo:
+DPM = Decisión de política monetaria D = BCB
+DPF = Decisión de política fiscal C = TGN
+Sistema de Subasta Electrónica

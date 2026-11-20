@@ -1,0 +1,127 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado Abierto Información del 03-08-2023 al 04-08-2023
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+Fecha Compra Venta UFV
+4/8/2023 6,86 6,96 2,44918
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Oferta de Valores en Mesa de Dinerovigente del 04/08/2023 al 08/08/2023
+Valor Moneda Plazo en días pr P o e t r e i c o c d ió o n d e (a) Cantidad ( b d ) e valores TR (%)
+BT 4,80% MN 3.640 - 75.000 4,8000
+BT 5,00% MN 5.460 - 75.000 5,0000
+a) En días, corresponde a los títulos con opción de rescate anticipado. El periodo de protección se contabiliza a partir de la fecha de emisión de los
+valores rescatables. Cuando la colocación de estos valores se realice en días posteriores a la fecha de emisión, a través de Mesa de Dinero, el periodo
+de protección se ajustará según el plazo restante que corresponda.
+b) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+B. OPERACIONES DE REPORTO
+i. Reportos Vigentes al 03/08/2023
+Moneda Saldo al T. Premio Prom. Monto Plazo Prom. en días
+MN 03/08/2023 5,44% 394.240.633,25 52
+Total Vigente 394.240.633,25
+ii. Vencimientos Reportos de04/08/2023
+Moneda F. de Reporto T. Premio Monto Inicial Plazo en días
+MN 07/06/2023 4,50% 1.326.400,00 58
+MN 30/06/2023 5,50% 9.311.000,00 35
+10.637.400,00
+iii. Oferta diaria de Reportosvigente del 03/08/2023 al 09/08/2023
+Para Valores Públicos y Valores de Emisores Privados (DPF MN)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo (En días) Tasa de
+Disponible desde 13-07-23 Subasta (c) Subasta Mesa (e) Mesa Máximo Valoración (f)
+MN 200.000.000 5,50% 5,63% 6,00% 6,15% 60 10,50%
+ME (g) 2.000.000 6,00% 6,18% 6,50% 6,71% 15 14,50%
+c) Tasa vigente del 03/08/2023 al 09/08/2023.
+d) TEA referencial calculada para un plazo de 60 días (MN) y 15 días (ME).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa para determinar el Valor de Ida en una operación de reporto con valores públicos. Para MN con valores de emisores privados: DPF AAA (12,00%), DPF AA1 (12,50%), DPF AA2
+(13,20%), DPF AA3 (14,10%) y DPF A1(15,20%).
+g) Operaciones con valores públicos en ME.
+iv. Tasas para Créditos con garantía del Fondo RAL (g)
+Tramos MN TEA (h) ME TEA (h)
+1er 5,70% 5,86% 8,00% 8,32%
+2do 6,00% 6,18% 8,50% 8,86%
+g) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+h) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 32/2023
+Miércoles 09/08/2023 Apertura: Hrs. 9:00 am.
+Valor Emisor Cierre pr P o e t r e i c o c d i o ó n d e (i ) Moneda (E P n l a d z í o as ) Modalidad Cantidad (j)
+LB-MN BCB 09:10 - MN 28 Competitiva 5.000
+LB-MN BCB 09:20 - MN 63 Competitiva 5.000
+LB-MN BCB 09:30 - MN 91 Competitiva 5.000
+LB-MN BCB 09:40 - MN 182 Competitiva 10.000
+LR-MN BCB 09:50 91 MN 273 Competitiva 50.000
+LR-MN BCB 10:00 91 MN 364 Competitiva 50.000
+BR-MU 0,60% BCB 09:10 91 UFV 546 Competitiva 10.000
+BR-MU 1,00% BCB 09:20 91 UFV 728 Competitiva 20.000
+BT-MN 4,80% TGN 09:10 - MN 3.640 Competitiva 150.000
+BT-MN 5,00% TGN 09:20 - MN 5.460 Competitiva 300.000
+BT-MN 5,23% TGN 09:30 - MN 7.280 Competitiva 150.000
+BT-MN 5,44% TGN 09:40 - MN 10.920 Competitiva 50.000
+BT-MN 5,55% TGN 09:50 - MN 18.200 Competitiva 50.000
+(i) En días, corresponde a los títulos con opción de rescate anticipado.
+(j) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II. MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al:
+Mín. Máx. Prom. (**) Plazo Prom. Monto Mín. Máx. Prom. (**) Plazo Prom. Monto
+28-jul 8,00% 8,00% 8,00% 28 7.500 - - - - -
+31-jul 8,00% 8,00% 8,00% 23 2.700 - - - - -
+1-ago - - - - - - - - - -
+2-ago - - - - - - - - - -
+3-ago - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio Ponderado por monto.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 03/08/2023
+Instrumentos (en M dó o l n a t r o e s n a e m go e c r i i a c d a o n os) Moneda Instrumentos Emisores Tasas de rendimiento según rango de plazo en días
+1 - 7 8 - 15 16 - 22 23 - 30 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 195.777,99 BEC 5,00% 3,00% 4,50%
+Bonos del Banco Central de Bolivia BIS 3,00%
+Bonos de Largo Plazo 19.635,57 BME 3,00% 4,50% 4,29%
+Bonos Municipales BNB 4,50% 3,00%
+Bonos del Tesoro BSO 4,50%
+DPF
+Cupones de Bonos 862.208,45 CRE 3,00%
+Letras del Tesoro BS FEF 3,00%
+Depósitos a Plazo Fijo 5.181.486,88 FFO 3,00% 3,00%
+Letras del Banco Central de Bolivia FIE 3,00% 3,00%
+Letras BCB Prepagables NFB 4,50%
+Pagarés Bursátiles BBB FEF 5,00%
+Valores de Contenido Crediticio BLP CMI 5,00%
+Total 6.259.108,89 CUP TGN 3,00%
+Fuente: BBV USD BBB BME 1,00%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 03/08/2023
+Mercado Bursátil
+Prom. Ponderado Tasas
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 3,00% 3,64% 3,52% 3,00% 5,00%
+MU
+ME
+MY
+MV
+Fuente: BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO
+Plazo EEUU Chile $ Méx MN(j) Libor ($us)
+semanas 3-ago.-2023 Var. (%) Diaria 28-jul.-2023 Var. (%) Diaria 3-ago.-2023 Var. (%) Diaria 3-ago.-2023 Var. (%) Diaria
+4 5,35 -(0,01%) 10,44 (0,00%) 11,28 (0,00%) 5,43 (0,00%)
+13 5,24 (0,00%) - 11,34 (0,00%) 5,63 (0,00%)
+26 5,24 (0,00%) - 11,35 (0,00%) 5,86 (0,00%)
+52 - - 11,30 (0,00%) 6,04 (0,00%)
+Prime Rate 8 ,50 (0,00%)
+Fed Funds 5,33 (0,00%)
+(j) Mercado Primario
+B. TIPOS DE CAMBIO
+Tipo de Cambio (l) al3-ago.-2023
+Var. (%) Diaria Var. (%) Diaria
+Argentina 278,08 (0,70%) México 17,29 (0,28%)
+Brasil 4,88 (0,08%) Uruguay 38,03 (0,37%)
+Chile 852,36 (4,10%) Reino Unido 0,79 (0,00%)
+Perú 3,70 (0,04%) Unión Europea 0,91 (0,00%)
+(l) Respecto al dólar

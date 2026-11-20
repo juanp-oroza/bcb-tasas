@@ -1,0 +1,26 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA BONOS BCB 34 / 2024
+BCB
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+UNIDAD DE FOMENTO DE VIVIENDA
+Cantidad Ofertada: 30.000 Plazo: 364días / 1 años
+Serie: BBU000522434 TRN: 0,90 %
+4.364 BCB 0,9000 4.364
+3.174 BCB 0,9000 3.174
+1) 7.538 0,9000 7.538
+Cantidad Ofertada: 50.000 Plazo: 728días / 2 años
+Serie: BBU001042434 TRN: 1,40 %
+7.378 BCB 1,4000 7.378
+1) 7.378 1,4000 7.378
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: jvega@bcb.gob.bo
+Página 1 de 1
+SEOMA-reporteResultadoSubasta Fecha:21/08/2024 15:47:23

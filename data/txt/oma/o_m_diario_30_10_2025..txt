@@ -1,0 +1,127 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado Abierto Información del 29-10-2025 al 30-10-2025
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO
+UFV
+Fecha Compra Venta
+30/10/2025 6,86 6,96 2,94475
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+OfertaVigente del 31/10/2025 al 04/11/2025
+Valor Emisor Plazo (días) p P ro e t r e io cc d i o ó n d e (a) Ca d n i t s id p a o d n i d b e le v s a l ( o b r ) es TR (%)
+LB-MN BCB 182 - 250.000 8,4600
+LR-MN BCB 273 91 450.000 8,8000
+LR-MN BCB 364 91 500.000 9,1500
+BT-MN 9,50% TGN 546 - 300.000 9,5000
+a) En días, corresponde a los títulos con opción de rescate anticipado. El periodo de protección se contabiliza a partir de la fecha de emisión de los valores
+rescatables. Cuando la colocación de estos valores se realice en días posteriores a la fecha de emisión, a través de Mesa de Dinero, el periodo de
+protección se ajustará según el plazo restante que corresponda.
+b) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+B. OPERACIONES DE REPORTO
+Reportos Vigentes al 29/10/2025
+Moneda Saldo al T. Premio Prom. Monto Plaz (d o í a P s r ) om.
+MN 29/10/2025 7,71% 257.093.305,56 42
+Total Vigente 257.093.305,56
+Vencimientos Reportos de30/10/2025
+Moneda F. de Reporto T. Premio Monto Inicial Plazo (días)
+MN 16/09/2025 6,50% 9.545.687,41 44
+MN 19/09/2025 7,00% 50.000.318,15 41
+Oferta diaria de Reportos Vigente del 30/10/2025 al 05/11/2025
+Para Valores Públicos y Valores de Emisores Privados (DPF y Bonos Temáticos en MN)
+Moneda Monto Diario Tasa TEA (d) Tasa TEA (d) Plazo Tasa de
+Disponib 3 le 0 - a 0 6 p - a 2 r 0 ti 2 r 5 de fecha: Subasta (c) Subasta Mesa (e) Mesa Máximo (días) Valoración (f)
+MN 750.000.000 8,00% 8,29% 8,50% 8,82% 45 9,50%
+c) Tasa vigente del 30/10/2025 al 05/11/2025
+d) TEA referencial calculada para un plazo de 45 días (MN).
+e) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+f) Tasa de valoración para valores públicos BCB (9,50%) y TGN (13,00%). Para MN con valores de emisores privados: DPF AAA (15,00%), DPF AA1 (16,00%), DPF AA2 (16,30%), DPF AA3 (17,00%),
+DPF A1(17,70%), DPF A2(18,30%) y Bonos Temáticos AAA (11,25%), AA1 (11,50%), AA2 (11,75%), AA3 (12,00%), A1 (12,25%), A2 (12,50%). Admisión de DPF en MN emitidos hasta el 30/06/2025.
+g) No existe Oferta de Reporto en Moneda Extranjera (ME).
+Tasas para Créditos con garantía del Fondo RAL (h)
+Tramos MN TEA (i) ME TEA (h)
+1er 8,20% 8,54% 8,00% 8,32%
+2do 8,50% 8,86% 8,50% 8,86%
+h) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+i) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES PÚBLICOS EN SUBASTA
+Semana 45/2025
+Miércoles 05/11/2025 Apertura: Hrs. 9:00 am.
+Valor Emisor Cierre p P ro e t r e io c d ci o ó n d e (j ) Moneda ( P d la ía z s o ) Modalidad Cantidad (k)
+LB-MN BCB 09:30 - MN 28 Competitiva 1.000
+LB-MN BCB 09:40 - MN 63 Competitiva 1.000
+LB-MN BCB 09:50 - MN 91 Competitiva 1.000
+LB-MN BCB 10:00 - MN 182 Competitiva 250.000
+LR-MN BCB 10:10 91 MN 273 Competitiva 450.000
+LR-MN BCB 10:20 91 MN 364 Competitiva 500.000
+BT-MN 7,90% TGN 10:00 - MN 2.912 Competitiva 300.000
+BT-MN 8,00% TGN 10:10 - MN 3.276 Competitiva 300.000
+BT-MN 8,10% TGN 10:20 - MN 3.640 Competitiva 250.000
+BT-MN 8,30% TGN 10:30 - MN 5.460 Competitiva 50.000
+(j) En días, corresponde a los títulos con opción de rescate anticipado.
+(k) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+II. MERCADO MONETARIO
+OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al:
+Mín. Máx. Prom. (**) Plazo Prom. Monto Mín. Máx. Prom. (**) Plazo Prom. Monto
+23-oct - - - - - - - - - -
+24-oct 7,50% 7,50% 7,50% 28 20.000 - - - - -
+27-oct 4,50% 4,50% 4,50% 28 14.000 - - - - -
+28-oct - - - - - - - - - -
+29-oct - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda entre otras (IFD).
+(**) Promedio ponderado por monto.
+III. OPERACIONES DE REPORTO REALIZADAS EN LA BOLSA BOLIVIANA DE VALORES 29/10/2025
+Instrumentos (en M dó o l n a t r o e s n e a g m o e c r i i a c d a o n os) Moneda Instrumentos Emisores 1 - 7 8 T - a 1 s 5 as de rendimie 1 n 6 t o - 2 s 2 egún rango d 2 e 3 p - l a 3 z 0 o en días 31 - 37 38 - 45
+Bonos Bancarios Bursátiles 66.547,52 BEC 3,00%
+Bonos del Banco Central de Bolivia BGA 4,50%
+Bonos de Largo Plazo 463.726,58 BIS 5,00%
+Bonos BCB Prepagables 977.214,93 DPF BME 4,64%
+Bonos Verdes, Sociales y/o Sostenibles BNB 4,20%
+Bonos del Tesoro FEF 4,00%
+BOB
+Cupones de Bonos 992.279,45 FIE 3,00%
+Letras del Tesoro 2.285.828,50 BBB FIE 3,00%
+Depósitos a Plazo Fijo 7.667.784,95 BLP BNL 3,00%
+Letras del Banco Central de Bolivia 165.602,44 CUP TGN 3,00%
+Letras BCB Prepagables PGB NUT 4,05%
+Pagarés Bursátiles 44.088,36 VTD PRC 4,02%
+Valores de Contenido Crediticio 47.672,08 BRS BCB -13,50%
+Total 12.710.744,81 UFV LBS BCB -12,00%
+Fuente: BBV LTS TGN -12,00%
+USD BLP EMT 3,00%
+Fuente: BBV
+IV. TASAS PROMEDIO PONDERADAS AL 29/10/2025
+Mercado Bursátil
+Prom. Ponderado Tasas
+Moneda CVT Reporto General Min Max
+Plazos Hasta 45 Días
+MN 4,75% 4,75% 3,00% 5,00%
+MU
+ME
+MY
+MV
+Fuente: BBV
+V. MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO
+Plazo EEUU Chile $ (k) Méx MN(j) Libor ($us)
+semanas 29-oct.-2025 Var. (%) Diaria 28-oct.-2025 Var. (%) 29-oct.-2025 Var. (%) Diaria 29-oct.-2025 Var. (%) Diaria
+4 3,93 -(0,04%) 4,72 (0,00%) 7,10 (0,00%) 4,96 (0,00%)
+13 3,78 (0,07%) - 7,23 (0,00%) 4,85 (0,00%)
+26 3,70 (0,08%) - 7,39 (0,00%) 4,68 (0,00%)
+52 - - - 7,37 (0,00%) 6,04 (0,00%)
+Prime Rate 7 ,00 -(0,25%)
+Fed Funds 4,12 (0,00%)
+(j) Mercado Primario
+(k) Tasa equivalente a 2 semanas.
+B. TIPOS DE CAMBIO
+Tipo de Cambio (l) al29-oct.-2025
+Var. (%) Diaria Var. (%) Diaria
+Argentina 1.437,70 -(35,73%) México 18,47 (0,04%)
+Brasil 5,36 (0,00%) Uruguay 39,88 (0,01%)
+Chile 941,76 -(1,60%) Reino Unido 0,76 (0,01%)
+Perú 3,39 (0,00%) Unión Europea 0,86 (0,00%)
+(l) Respecto al dólar
