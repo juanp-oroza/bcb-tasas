@@ -1,0 +1,50 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+26/8/2009
+RESULTADO DE SUBASTA BONOS DEL TESORO 35 / 2009 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado 5,000 Plazo 1456 días 2.0007% 2.0007%
+2.0007%
+Serie BTNC2080935 TRN 7.50 %
+5,000 C 121.265 2.0007% -5.2578% -4.6554% 5,000
+* 5,000 121.265 2.0007% -5.2578% -4.6554% 5,000
+Monto Ofertado 5,000 Plazo 2184 días 3.0020% 0.0000%
+0.0000%
+Serie BTNC3120935 TRN 7.80 %
+5,000 126.425 3.0020% -4.3558% -3.7913% 0 PI
+* 5,000 0
+Monto Ofertado 10,000 Plazo 2912 días 3.2001% 3.2001%
+3.2001%
+Serie BTNC4160935 TRN 8.00 %
+10,000 C 133.961 3.2001% -4.1985% -3.5500% 10,000
+* 10,000 133.961 3.2001% -4.1985% -3.5500% 10,000
+Monto Ofertado 20,000 Plazo 3640 días 4.5000% 0.0000%
+0.0000%
+Serie BTNC5200935 TRN 8.20 %
+20,000 129.797 4.5000% -2.9470% -2.5464% 0 PI
+* 20,000 0
+Monto Ofertado 50,000 Plazo 5460 días 5.3750% 5.3750%
+5.3750%
+Serie BTNC7800935 TRN 8.60 %
+50,000 C 133.161 5.3750% -2.1864% -1.8706% 50,000
+15,000 131.611 5.5001% -2.0842% -1.7948% 0 E
+* 65,000 133.161 5.3750% -2.1864% -1.8706% 50,000
+Monto Ofertado 70,000 Plazo 7280 días 7.9899% 0.0000%
+0.0000%
+Serie BTNC10400935 TRN 8.80 %
+70,000 108.061 7.9899% -0.3986% -0.3826% 0 PI
+46,000 107.956 7.9999% -0.3934% -0.3778% 0 PI
+* 116,000 0
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV
+26/8/2009
+Pág. 1 de 1
+Motivo de

@@ -1,0 +1,31 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+5/11/2014
+RESULTADO DE SUBASTA LETRAS DEL BCB 45 / 2014 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 50,000 Plazo 182 días
+Serie LBN000261445
+30,000 D 99.095 1.8065% 1.7901% 1.8145% 30,000
+* 30,000 99.095 1.8065% 1.7901% 1.8145% 30,000
+Monto Ofertado: 160,000 Plazo 273 días
+Serie LBN000391445
+50,000 D 98.410 2.1306% 2.0967% 2.1360% 50,000
+50,000 98.400 2.1442% 2.1099% 2.1497% 0 PI
+50,000 98.360 2.1987% 2.1626% 2.2045% 0 PI
+* 150,000 98.410 2.1306% 2.0967% 2.1360% 50,000
+Monto Ofertado: 340,000 Plazo 364 días
+Serie LBN000521445
+50,000 D 97.635 2.3957% 2.3390% 2.3954% 50,000
+150,000 97.555 2.4787% 2.4181% 2.4784% 0 PI
+150,000 97.544 2.4902% 2.4290% 2.4898% 0 PI
+* 350,000 97.635 2.3957% 2.3390% 2.3954% 50,000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV

@@ -1,0 +1,35 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+6/2/2008
+RESULTADO DE SUBASTA BONOS DEL TESORO 06 / 2008 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV
+Monto Ofertado 100.000 Plazo 728 días 2,8280% 2,8303%
+2,8303%
+Serie BTU01040806 TRN 3,50 %
+1.000 D 101,310 2,8280% -0,6478% -0,6415% 1.000
+15.000 D 101,305 2,8305% -0,6453% -0,6391% 15.000
+* 16.000 101,305 2,8303% -0,6453% -0,6391% 16.000
+Monto Ofertado 80.000 Plazo 1456 días 3,2158% 3,2179%
+3,2179%
+Serie BTU02080806 TRN 4,00 %
+44.000 D 102,950 3,2158% -0,7294% -0,7163% 44.000
+19.000 D 102,933 3,2202% -0,7252% -0,7122% 19.000
+20.000 D 102,931 3,2208% -0,7247% -0,7117% 17.000
+1.500 102,923 3,2229% -0,7227% -0,7098% 0 E
+10.000 102,911 3,2260% -0,7198% -0,7070% 0 E
+* 94.500 102,942 3,2179% -0,7274% -0,7144% 80.000
+Monto Ofertado 4.000 Plazo 2184 días 3,3050% 0,0000%
+0,0000%
+Serie BTUC3120806 TRN 4,50 %
+2.000 106,520 3,3050% -1,0747% -1,0357% 0 PI
+* 2.000 0
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

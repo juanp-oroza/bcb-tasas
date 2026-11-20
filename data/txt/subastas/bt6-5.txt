@@ -1,0 +1,56 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+6/5/2009
+RESULTADO DE SUBASTA BONOS DEL TESORO 19 / 2009 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV
+Monto Ofertado 10.000 Plazo 3640 días 5,0000% 0,0000%
+0,0000%
+Serie BTUC5200919 TRN 5,00%
+10.000 100,000 5,0000% 0,0000% 0,0000% 0 PI
+* 10.000 0
+Moneda Nacional
+Monto Ofertado 70.000 Plazo 728 días 7,5477% 7,5477%
+7,5477%
+Serie BTNC1040919 TRN 7,00%
+50.000 C 98,991 7,5477% 0,4990% 0,5027% 50.000
+5.000 98,200 7,9819% 0,8901% 0,9023% 0 PI
+30.000 98,171 7,9979% 0,9045% 0,9170% 0 PI
+3.000 98,171 7,9979% 0,9045% 0,9170% 0 PI
+* 88.000 98,991 7,5477% 0,4990% 0,5027% 50.000
+Monto Ofertado 150.000 Plazo 1456 días 10,9976% 0,0000%
+0,0000%
+Serie BTNC2080919 TRN 7,50%
+80.000 88,828 10,9976% 2,7623% 2,9725% 0 PI
+90.000 88,827 10,9979% 2,7626% 2,9728% 0 PI
+20.000 87,355 11,4988% 3,1265% 3,3991% 0 PI
+8.000 87,206 11,5501% 3,1634% 3,4428% 0 PI
+* 198.000 0
+Monto Ofertado 50.000 Plazo 2184 días 12,9899% 0,0000%
+0,0000%
+Serie BTNC3120919 TRN 7,80%
+50.000 78,668 12,9899% 3,5163% 4,0342% 0 PI
+8.800 78,635 12,9993% 3,5217% 4,0414% 0 PI
+683 78,633 12,9998% 3,5220% 4,0418% 0 PI
+50.000 78,632 13,0001% 3,5222% 4,0421% 0 PI
+* 109.483 0
+Monto Ofertado 50.000 Plazo 2912 días 13,4999% 0,0000%
+0,0000%
+Serie BTNC4160919 TRN 8,00%
+50.000 73,422 13,4999% 3,2857% 3,8933% 0 PI
+25.000 73,418 13,5009% 3,2862% 3,8940% 0 PI
+* 75.000 0
+Monto Ofertado 60.000 Plazo 3640 días 14,5001% 0,0000%
+0,0000%
+Serie BTNC5200919 TRN 8,20%
+30.000 67,112 14,5001% 3,2527% 4,0231% 0 PI
+* 30.000 0
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

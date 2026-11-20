@@ -1,0 +1,53 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+14/3/2007
+RESULTADO DE SUBASTA BONOS DEL TESORO 11 / 2007 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV
+Monto Ofertado 1.000 Plazo 728 días 3,1555% 3,1555%
+3,1555%
+Serie BTUC1040711 TRN 3,50 %
+1.000 C 100,668 3,1555% -0,3303% -0,3287% 1.000
+* 1.000 100,668 3,1555% -0,3303% -0,3287% 1.000
+Monto Ofertado 1.000 Plazo 1456 días 3,8337% 3,8337%
+3,8337%
+Serie BTUC2080711 TRN 4,00 %
+1.000 C 100,616 3,8337% -0,1523% -0,1517% 1.000
+1.000 100,435 3,8823% -0,1076% -0,1073% 0 E
+1.000 100,040 3,9888% -0,0099% -0,0099% 0 E
+* 3.000 100,616 3,8337% -0,1523% -0,1517% 1.000
+Monto Ofertado 2.000 Plazo 2184 días 4,6496% 4,6496%
+4,6496%
+Serie BTUC3120711 TRN 4,50 %
+2.000 C 99,217 4,6496% 0,1291% 0,1297% 2.000
+2.000 99,215 4,6500% 0,1294% 0,1300% 0 E
+2.000 99,191 4,6546% 0,1334% 0,1340% 0 E
+720 99,007 4,6900% 0,1637% 0,1646% 0 E
+* 6.720 99,217 4,6496% 0,1291% 0,1297% 2.000
+Monto Ofertado 2.000 Plazo 2912 días 5,3507% 5,3507%
+5,3507%
+Serie BTUC4160711 TRN 4,80 %
+2.000 C 96,427 5,3507% 0,4417% 0,4508% 2.000
+2.000 96,117 5,3996% 0,4800% 0,4908% 0 E
+740 96,115 5,3999% 0,4803% 0,4911% 0 E
+* 4.740 96,427 5,3507% 0,4417% 0,4508% 2.000
+Moneda Nacional
+Monto Ofertado 20.000 Plazo 1456 días 8,4817% 8,4817%
+8,4817%
+Serie BTNC2080711 TRN 7,50 %
+8.000 C 96,700 8,4817% 0,8159% 0,8332% 8.000
+* 8.000 96,700 8,4817% 0,8159% 0,8332% 8.000
+Monto Ofertado 10.000 Plazo 2184 días 9,8793% 9,8793%
+9,8793%
+Serie BTNC3120711 TRN 7,80 %
+3.000 C 90,677 9,8793% 1,5368% 1,6263% 3.000
+* 3.000 90,677 9,8793% 1,5368% 1,6263% 3.000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

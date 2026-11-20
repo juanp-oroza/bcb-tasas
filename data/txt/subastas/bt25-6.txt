@@ -1,0 +1,59 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+17/6/2009
+RESULTADO DE SUBASTA BONOS DEL TESORO 25 / 2009 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado 10.000 Plazo 728 días 3,6368% 0,0000%
+0,0000%
+Serie BTNC1040925 TRN 7,00 %
+10.000 106,500 3,6368% -3,2143% -3,0661% 0 PI
+10.000 106,173 3,7997% -3,0526% -2,9186% 0 PI
+10.000 105,782 3,9952% -2,8592% -2,7413% 0 PI
+* 30.000 0
+Monto Ofertado 30.000 Plazo 1456 días 4,8495% 0,0000%
+0,0000%
+Serie BTNC2080925 TRN 7,50 %
+30.000 109,630 4,8495% -2,3810% -2,2476% 0 PI
+30.000 105,407 5,9757% -1,3369% -1,2936% 0 PI
+1.234 105,355 5,9899% -1,3240% -1,2815% 0 PI
+22.750 105,335 5,9954% -1,3191% -1,2769% 0 PI
+7.250 105,335 5,9954% -1,3191% -1,2769% 0 PI
+30.000 105,301 6,0047% -1,3107% -1,2690% 0 PI
+30.000 105,106 6,0581% -1,2625% -1,2237% 0 PI
+5.000 102,474 6,7907% -0,6117% -0,6024% 0 PI
+1.000 100,200 7,4425% -0,0495% -0,0494% 0 PI
+* 157.234 0
+Monto Ofertado 50.000 Plazo 2184 días 6,9998% 0,0000%
+0,0000%
+Serie BTNC3120925 TRN 7,80 %
+50.000 103,897 6,9998% -0,6424% -0,6282% 0 PI
+25.000 102,171 7,3493% -0,3579% -0,3534% 0 PI
+* 75.000 0
+Monto Ofertado 50.000 Plazo 2912 días 7,4997% 0,0000%
+0,0000%
+Serie BTNC4160925 TRN 8,00 %
+18.000 102,988 7,4997% -0,3694% -0,3633% 0 PI
+50.000 98,947 8,1797% 0,1302% 0,1310% 0 PI
+1.000 95,490 8,7900% 0,5576% 0,5721% 0 PI
+4.000 95,490 8,7900% 0,5576% 0,5721% 0 PI
+1.000 95,490 8,7900% 0,5576% 0,5721% 0 PI
+5.000 94,341 8,9991% 0,6996% 0,7228% 0 PI
+* 79.000 0
+Monto Ofertado 60.000 Plazo 3640 días 7,9950% 7,9950%
+7,9950%
+Serie BTNC5200925 TRN 8,20 %
+60.000 C 101,409 7,9950% -0,1394% -0,1383% 60.000
+60.000 98,003 8,4992% 0,1975% 0,1997% 0 E
+60.000 97,999 8,4998% 0,1979% 0,2001% 0 E
+5.000 88,834 9,9800% 1,1043% 1,1779% 0 E
+* 185.000 101,409 7,9950% -0,1394% -0,1383% 60.000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

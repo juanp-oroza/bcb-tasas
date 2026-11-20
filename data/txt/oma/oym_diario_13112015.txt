@@ -1,0 +1,135 @@
+Información del 12-11-2015 al 13-11-2015
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us. 12-nov-2015 Venta Efectiva $us. 13-nov-2015 UFV
+13-nov-2015 6,86 6,96 300.000 300.000 2,08803
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+No existe oferta
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN - - - - -
+Total Vigente Bs 0,00
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0,00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 12/11/2015 al 18/11/2015
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible desde 23-10-14 Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 600.000.000 2,50% 2,53% 3,00% 3,04% 15 7,50%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa premio más alta adjudicada en subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME. Para colaterales en UFV la tasa es 5,50%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 12/11/2015 al 18/11/2015
+Moneda Saldo Disponible Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 3.000.000.000 2,50% 2,53% 3,00% 3,04% 15
+ME 25.000.000 4,00% 4,08% 4,50% 4,60% 15
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía del Fondo RAL (1)
+Tramos MN TEA a) ME TEA a)
+1er 4,00% 4,08% 5,50% 5,65%
+2do 4,50% 4,60% 6,00% 6,18%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+c C. DEPÓSITO ESPECIAL DE REGULACIÓN MONETARIA
+i. Operaciones de DERM vigentes
+No existe oferta
+D. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 47/2015
+miércoles 18/11/15 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo (En días) Modalidad Cantidad
+LB-MN BCB 09:10 MN 91 Competitiva 30.000
+LB-MN BCB 09:20 MN 182 Competitiva 120.000
+LB-MN BCB 09:30 MN 273 Competitiva 150.000
+LB-MN BCB 09:40 MN 364 Competitiva 270.000
+BB-MN 2,00% BCB 09:50 MN 728 Competitiva 30.000
+BT-MN 2,50% TGN 09:10 MN 1.456 Competitiva 1.000
+BT-MN 2,80% TGN 09:20 MN 2.184 Competitiva 1.000
+BT-MN 3,00% TGN 09:30 MN 2.912 Competitiva 1.000
+BT-MN 3,20% TGN 09:40 MN 3.640 Competitiva 1.000
+BT-MN 3,60% TGN 09:50 MN 5.460 Competitiva 1.000
+BT-MN 3,80% TGN 10:00 MN 7.280 Competitiva 1.000
+BT-MN 4,00% TGN 10:10 MN 10.920 Competitiva 1.000
+BT-MN 4,10% TGN 10:20 MN 18.200 Competitiva 10.000
+BT-MN 4,30% TGN 10:30 MN 36.400 Competitiva 20.000
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+06-nov 0,60% 0,60% 0,60% 27 70.000 - - - - -
+09-nov 0,60% 0,60% 0,60% 21 40.000 0,65% 0,65% 0,65% 12 7.000
+10-nov 0,60% 0,60% 0,60% 21 35.000 - - - - -
+11-nov - - - - - - - - - -
+12-nov - - - - - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidades Financieras de Vivienda.
+III.INDICADORES MACROECONOMICOS (En Millones)
+Depósitos del Sistema Financiero ($us)
+Fecha al: Emisión Bs Reservas $us
+Bancos Múltiples Bancos Pymes No Bancos
+06-nov 38.825,72 13.855,93 17.798,56 985,08 1.167,69
+09-nov 38.878,17 13.924,83 17.756,02 983,93 1.166,23
+10-nov 38.943,54 13.913,52 17.742,91 984,07 1.165,50
+11-nov 39.033,23 13.900,50 17.726,46 979,47 1.167,28
+12-nov 38.893,99 13.898,01 (p) n.d. n.d. n.d.
+(
+(
+n
+p)
+.d .
+D
+)
+a
+N
+to
+o
+p
+d
+r
+i
+e
+s
+l
+p
+im
+on
+in
+ib
+a
+l
+r
+e
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+Fecha al: EFECTIVO TITULOS EFECTIVO TITULOS
+MN (*) ME MN (*) ME MN (*) ME MN (*) ME
+06-nov 10.807,40 330,94 0,25 -7,01 11.170,01 319,81 20,63 -5,19
+09-nov 10.884,71 328,20 -41,34 9,07 11.112,95 321,49 8,23 -2,34
+10-nov 10.745,05 316,36 15,63 7,27 11.051,63 320,63 9,46 -0,73
+11-nov 10.589,59 332,43 9,18 5,03 10.985,63 322,32 9,42 0,09
+12-nov 10.599,70 347,03 -21,49 -1,61 10.937,39 325,41 5,56 -0,12
+(n.d.) No disponible
+(p) datos preliminares. ##
+A partir de fecha 21-01-2015 los datos del enceje diario y promedio, corresponden al Sistema Financiero. 0
+(*) Incluye cifras de MN-UFV.
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 12-n E o E v U -2 U 015 10 A -n rg o v $ - 2 ( 0 *) 15 10- C n h o i v le -2 $ 0 15 1 M 2- é n x o M v-2 N 0 (m 15 ) 12-n L o ib v o -2 r 015 TIPO DE CAMBIO (e) al12-nov-15
+4 0,06 - - 3,05 0,196 Argentina 9,615 Japón 122,670
+13 0,13 29,04 - 3,22 0,359 Reino Unido 0,657 México 16,730
+26 0,33 30,52 - 3,45 0,595 Brasil 3,770 Perú 3,324
+36 - 31,25 - - -
+52 - - - 3,65 0,928 Chile 701,810 Unión Europea 0,9276
+104 - - - - -
+Prime Rate 3 ,25
+Fed Funds 0 ,12
+(m) Mercado Secundario (e) Respecto al dólar
+(*) En Argentina, las TR corresponden: a 14, 29 y 36 semanas.
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

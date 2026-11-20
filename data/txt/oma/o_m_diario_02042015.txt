@@ -1,0 +1,116 @@
+Información del 1-04-2015 al 02-04-2015
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us. 1-abr-2015 Venta Efectiva $us. 2-abr-2015 UFV
+2-abr-2015 6,86 6,96 5.200.000 5.200.000 2,04046
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 06/04/215 al 07/04/2015
+Título Moneda Plazo (En días) Cantidad de Valores (3) TD TR TEA P U % (2)
+CD (1) MN 179 621.275 2,4536% 2,4839% 2,4994% 98,780
+(1) En cumplimiento a las determinaciones del Acta de Directorio N° 02/2015, la oferta está dirigida exclusivamente a las Entidades que Administran los fondos del Sistema Integral de Pensiones y a las Entidades Aseguradoras o Reaseguradoras.
+(2) Precio Unitario calculado para el día lunes 06-04-2015.
+(3) Los horarios admitidos para el registro de la demanda son: a) viernes, lunes y martes de Hrs. 09:00 a Hrs. 15:00.
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN - - - - -
+Total Vigente Bs 0,00
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0,00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 02/04/2015 al 08/04/2015
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible desde 23-10-14 Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 600.000.000 3,30% 3,35% 3,80% 3,87% 15 8,30%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME, para colaterales en UFV es 6,30%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 02/04/2015 al 08/04/2015
+Moneda Saldo Disponible Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 3.000.000.000 3,30% 3,35% 3,80% 3,87% 15
+ME 25.000.000 4,00% 4,08% 4,50% 4,60% 15
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía del Fondo RAL (1)
+Tramos MN TEA a) ME TEA a)
+1er 4,80% 4,91% 5,50% 5,65%
+2do 5,30% 5,44% 6,00% 6,18%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+c C. DEPÓSITO ESPECIAL DE REGULACIÓN MONETARIA
+i. Operaciones de DERM vigentes
+Moneda Pla ( z E o n r d e í s a t s a ) nte Pla ( z E o n d e d í O as fe ) rta Saldo a) TR TEA
+DERM-2 ** MN 69 90 913.000.000 1,9852% 2,0000%
+a) Saldo remanente a fecha 02/04/2015
+** Vigente para constitución del 12/03/215 al 3/04/2015
+D. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 15/2015
+miércoles 08/04/15 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo (En días) Modalidad Cantidad
+LB-MN BCB 09:10 MN 91 Competitiva 150.000
+LB-MN BCB 09:20 MN 182 Competitiva 950.000
+LB-MN BCB 09:30 MN 273 Competitiva 900.000
+LB-MN BCB 09:40 MN 364 Competitiva 470.000
+BB-MN 2,00% BCB 09:50 MN 728 Competitiva 30.000
+BT-MN 2,50% TGN 09:10 MN 1.456 Competitiva 1.000
+BT-MN 2,80% TGN 09:20 MN 2.184 Competitiva 1.000
+BT-MN 3,00% TGN 09:30 MN 2.912 Competitiva 1.000
+BT-MN 3,20% TGN 09:40 MN 3.640 Competitiva 1.000
+BT-MN 3,60% TGN 09:50 MN 5.460 Competitiva 1.000
+BT-MN 3,80% TGN 10:00 MN 7.280 Competitiva 1.000
+BT-MN 4,00% TGN 10:10 MN 10.920 Competitiva 1.000
+BT-MN 4,10% TGN 10:20 MN 18.200 Competitiva 30.000
+BT-MN 4,50% TGN 10:30 MN 36.400 Competitiva 70.000
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+26-mar 1,65% 2,00% 1,79% 6 150.000 - - - - - -
+27-mar 1,68% 1,68% 1,68% 6 30.000 - - - - - -
+30-mar 1,75% 2,50% 1,95% 2 197.000 - - - - - -
+31-mar 2,00% 2,70% 2,27% 5 190.000 - - - - - -
+01-abr 2,00% 2,00% 2,00% 14 30.000 - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidad Financieras de Vivienda.
+III.INDICADORES MACROECONOMICOS (En Millones)
+1128,2 Sistema Financiero ($us)
+Fecha al: Emisión Bs Reservas $us
+Bancos Múltiples Bancos Pymes No Bancos
+26-mar 38.516,74 15.055,44 15.724,74 968,06 1.122,23
+27-mar 38.397,84 15.048,98 15.698,96 970,38 1.123,63
+30-mar 38.297,68 15.006,85 15.671,59 971,64 1.125,92
+31-mar 38.283,97 14.967,53 n.d n.d n.d.
+01-abr 38.356,08 14953,24 (p) n.d n.d n.d.
+(n.d.) No disponible
+(p) Dato preliminar
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+Fecha al: EFECTIVO TITULOS EFECTIVO TITULOS
+MN ME MUFV MN ME MUFV MN ME MUFV MN ME MUFV
+26-mar 1.720,83 447,06 -2,29 25,64 0,15 0,00 1.727,68 440,76 -2,28 -3,26 4,02 0,00
+27-mar 1.430,39 456,65 -2,33 23,99 -3,57 0,00 1.653,36 444,73 -2,30 3,55 2,12 0,00
+30-mar 1.006,24 616,58 -1,64 -3,66 -2,58 0,00 1.497,21 472,69 -2,21 8,36 -0,18 0,00
+31-mar 1.365,14 467,53 -1,62 5,47 2,45 -0,01 1.480,70 472,04 -2,14 8,00 0,15 0,00
+01-abr 1.854,23 480,73 -1,54 -0,49 5,33 -0,01 1.522,20 473,01 -2,07 7,05 0,73 0,00
+(p) datos preliminares.
+A partir de fecha 21-01-2015 los datos del enceje diario y promedio, corresponden al Sistema Financiero. 0
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 1-a E b E r U -2 U 015 31 A -m rg a $ r- 2 ( 0 *) 15 3 C 1 h -m ile a r $ - 2 ( 0 ** 1 ) 5 1 M -a é b x r M -2 N 0 ( 1 m 5 ) 1-a L b i r b - o 2 r 015 TIPO DE CAMBIO (e) al1-abr-15
+4 - - - 3,03 0,176 Argentina 8,826 Japón 119,750
+13 0,02 26,22 - 3,15 0,271 Reino Unido 0,675 México 15,153
+26 0,10 28,10 - 3,36 0,401 Brasil 3,169 Perú 3,098
+36 - 28,75 - - -
+52 - - - 3,58 0,694 Chile 617,740 Unión Europea 0,9295
+104 - - - - -
+Prime Rate 3 ,25
+Fed Funds 0,06
+(m) Mercado Secundario (e) Respecto al dólar
+(*) En Argentina, la TR corresponden: a 13, 28 y 36 semanas.
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

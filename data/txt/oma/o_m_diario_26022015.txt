@@ -1,0 +1,111 @@
+Información del 25-02-2015 al 26-02-2015
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us.25-feb-2015 Venta Efectiva $us.26-feb-2015 UFV
+26-feb-2015 6,86 6,96 900.000 900.000 2,02996
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 27/02/215 al 03/03/2015
+Título Moneda Plazo (En días) Cantidad de Valores (3) TD TR TEA P U % (2)
+CD (1) MN 182 1.346.961 1,9701% 1,9899% 1,9997% 99,004
+(1) En cumplimiento a las determinaciones del Acta de Directorio N° 02/2015, la oferta está dirigida exclusivamente a las Entidades que Administran los fondos del Sistema Integral de Pensiones y a las Entidades Aseguradoras o Reaseguradoras.
+(2) Precio Unitario calculado para el día viernes 27-02-2015.
+(3) Los horarios admitidos para el registro de la demanda son: a) viernes, lunes y martes de Hrs. 09:00 a Hrs. 15:00.
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN - - - - -
+Total Vigente Bs 0,00
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0,00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 26/02/2015 al 04/03/2015
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible desde 23-10-14 Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 600.000.000 3,30% 3,35% 3,80% 3,87% 15 8,30%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME, para colaterales en UFV es 6,30%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 26/02/2015 al 04/03/2015
+Moneda Saldo Disponible Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 3.000.000.000 3,30% 3,35% 3,80% 3,87% 15
+ME 25.000.000 4,00% 4,08% 4,50% 4,60% 15
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía del Fondo RAL (1)
+Tramos MN TEA a) ME TEA a)
+1er 4,80% 4,91% 5,50% 5,65%
+2do 5,30% 5,44% 6,00% 6,18%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+C. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 10/2015
+miércoles 04/03/15 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo (En días) Modalidad Cantidad
+LB-MN BCB 09:10 MN 91 Competitiva 150.000
+LB-MN BCB 09:20 MN 182 Competitiva 950.000
+LB-MN BCB 09:30 MN 273 Competitiva 900.000
+LB-MN BCB 09:40 MN 364 Competitiva 470.000
+BB-MN 2,00% BCB 09:50 MN 728 Competitiva 30.000
+BT-MN 2,50% TGN 09:10 MN 1.456 Competitiva 1.000
+BT-MN 2,80% TGN 09:20 MN 2.184 Competitiva 1.000
+BT-MN 3,00% TGN 09:30 MN 2.912 Competitiva 1.000
+BT-MN 3,20% TGN 09:40 MN 3.640 Competitiva 1.000
+BT-MN 3,60% TGN 09:50 MN 5.460 Competitiva 1.000
+BT-MN 3,80% TGN 10:00 MN 7.280 Competitiva 1.000
+BT-MN 4,00% TGN 10:10 MN 10.920 Competitiva 1.000
+BT-MN 4,10% TGN 10:20 MN 18.200 Competitiva 50.000
+BT-MN 4,50% TGN 10:30 MN 36.400 Competitiva 100.000
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+19-feb - - - - - - - - - -
+20-feb 1,80% 1,80% 1,80% 9 60.000 - - - - -
+23-feb 1,70% 1,80% 1,72% 4 300.000 - - - - -
+24-feb - - - - - - - - - -
+25-feb 1,75% 1,75% 1,75% 5 100.000 - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidad Financieras de Vivienda.
+III.INDICADORES MACROECONOMICOS (En Millones)
+1128,2 Sistema Financiero ($us)
+Fecha al: Emisión Bs Reservas $us
+Bancos Múltiples Bancos Pymes No Bancos
+19-feb 40.091,17 15.205,22 15.676,75 1.121,59 986,73
+20-feb 39.955,88 15.174,90 15.679,40 1.120,78 991,05
+23-feb 39.844,18 15.149,28 15.625,41 1.120,09 992,12
+24-feb 39.749,67 15.132,26 15.514,21 1.121,73 990,54
+25-feb 39.593,49 15.133,56 (p) n.d n.d n.d.
+(n.d.) No disponible
+(p) Dato preliminar
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+EFECTIVO TITULOS EFECTIVO TITULOS
+Fecha al: MN ME MUFV MN ME MUFV MN ME MUFV MN ME MUFV
+19-feb 4.752,48 356,10 -3,99 -31,14 -2,31 0,00 5.730,85 355,99 -4,26 11,12 -2,94 0,00
+20-feb 3.993,69 363,67 -3,89 -33,14 -6,91 0,00 5.572,92 356,69 -4,22 7,09 -3,30 0,00 -9
+23-feb 3.815,53 375,25 -4,19 46,33 -0,20 0,01 5.221,79 359,01 -4,17 4,15 -3,59 0,00
+24-feb 3.187,73 381,51 -4,18 -49,48 -3,92 -0,01 3.187,73 381,51 -4,18 -49,48 -3,92 -0,01
+25-feb 2.776,31 396,54 -4,18 -49,37 -3,85 -0,01 2.982,02 389,02 -4,18 -49,42 -3,88 -0,01
+(p) datos preliminares.
+A partir de fecha 21-01-2015 los datos del enceje diario y promedio, corresponden al Sistema Financiero. 0
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 25- E fe E b U -2 U 015 24 A - r f g e b $ - 2 ( 0 *) 15 2 C 4 h - i f l e e b $ -2 ( 0 ** 1 ) 5 2 M 5- é f x e b M -2 N 0 (m 15 ) 25-f L e i b b - o 2 r 015 TIPO DE CAMBIO (e) al 25-febrero-2015
+4 - - 3,00 - 0,172 Argentina 8,722 Japón 118,841
+13 0,02 - - - 0,261 Reino Unido 0,644 México 14,919
+26 0,07 28,42 - - 0,385 Brasil 2,871 Perú 3,093
+36 - 28,65 - - -
+52 - 28,94 - - 0,677 Chile 618,795 Unión Europea 0,8805
+104 - - - - -
+Prime Rate 3,25
+Fed Funds 0,11
+(m) Mercado Secundario (e) Respecto al dólar
+(*) En Argentina, la TR corresponden: a 28, 36 y 51 semanas.
+(*) En Chile, la TR corresponde a 4 semanas.
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

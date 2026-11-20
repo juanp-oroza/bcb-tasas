@@ -1,0 +1,56 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+30/5/2007
+RESULTADO DE SUBASTA BONOS DEL TESORO 22 / 2007 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV
+Monto Ofertado 30.000 Plazo 728 días 2,5490% 2,5490%
+2,5490%
+Serie BTU01040722 TRN 3,50 %
+30.000 D 101,861 2,5490% -0,9203% -0,9077% 30.000
+500 101,564 2,6992% -0,7734% -0,7645% 0 E
+500 101,564 2,6992% -0,7734% -0,7645% 0 E
+15.000 101,371 2,7970% -0,6780% -0,6711% 0 E
+* 46.000 101,861 2,5490% -0,9203% -0,9077% 30.000
+Monto Ofertado 2.000 Plazo 1456 días 3,2396% 3,2396%
+3,2396%
+Serie BTUC2080722 TRN 4,00 %
+2.000 C 102,859 3,2396% -0,7069% -0,6946% 2.000
+2.000 100,000 4,0000% 0,0000% 0,0000% 0 E
+* 4.000 102,859 3,2396% -0,7069% -0,6946% 2.000
+Monto Ofertado 4.000 Plazo 2184 días 3,7100% 3,7100%
+3,7100%
+Serie BTUC3120722 TRN 4,50 %
+2.000 C 104,256 3,7100% -0,7015% -0,6847% 2.000
+2.000 100,000 4,5000% 0,0000% 0,0000% 0 PI
+* 4.000 104,256 3,7100% -0,7015% -0,6847% 2.000
+Monto Ofertado 2.000 Plazo 2912 días 4,0906% 4,0906%
+4,0906%
+Serie BTUC4160722 TRN 4,80 %
+2.000 C 104,848 4,0906% -0,5993% -0,5836% 2.000
+* 2.000 104,848 4,0906% -0,5993% -0,5836% 2.000
+Moneda Nacional
+Monto Ofertado 30.000 Plazo 728 días 9,5001% 0,0000%
+0,0000%
+Serie BTN01040722 TRN 7,00 %
+10.000 95,498 9,5001% 2,2263% 2,3041% 0 PI
+* 10.000 0
+Monto Ofertado 30.000 Plazo 1456 días 10,5002% 0,0000%
+0,0000%
+Serie BTNC2080722 TRN 7,50 %
+10.000 90,320 10,5002% 2,3934% 2,5493% 0 PI
+* 10.000 0
+Monto Ofertado 10.000 Plazo 2184 días 11,5001% 0,0000%
+0,0000%
+Serie BTNC3120722 TRN 7,80 %
+10.000 84,153 11,5001% 2,6121% 2,8848% 0 PI
+* 10.000 0
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

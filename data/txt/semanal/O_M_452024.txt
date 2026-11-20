@@ -1,0 +1,159 @@
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 45/2024
+Pág. 1 de 5
+A. SUBASTA DEL: mié 6/11/2024
+1. ADJUDICACIÓN DE VALORES
+Tipo Emisor Plazo (Días) Posturas
+LRMND BCB 273 1
+LRMND BCB 364 1
+BBMUD BCB 364 2
+BBMUD BCB 728 1
+2. TASA MÁXIMA ADJUDICADA EN SUBASTA
+Tipo Emisor Plazo (Días) TR máx (%)
+LRMND BCB 273 3,8500
+LRMND BCB 364 4,1600
+BBMUD BCB 364 0,9200
+BBMUD BCB 728 1,4000
+3. ADJUDICACIONES DE LETRAS MN A 91 DÍAS
+Fecha Cantidad TR (%) TD (%) TEA (%)
+9/10/2024 - - - -
+16/10/2024 - - - -
+23/10/2024 - - - -
+30/10/2024 - - - -
+6/11/2024 - - - -
+B. MESA DE DINERO:
+1. OFERTA DE VALORES DEL: vie 8/11/2024 AL mar 12/11/2024
+Periodo de
+Valor Emisor Plazo (Días) Protección Cantidad TR (%)
+(Días)
+LR-MN BCB 273 91 250.000 3,8500
+LR-MN BCB 364 91 500.000 4,2000
+BB-MU 0,92% BCB 364 - 60.000 0,9200
+BB-MU 0,97% BCB 546 - 60.000 0,9700
+BB-MU 1,40% BCB 728 - 60.000 1,4000
+BT-MN 4,50% TGN 2.184 - 50.000 4,5000
+BT-MN 4,67% TGN 2.912 - 50.000 4,6700
+2. OFERTA DE REPORTOS DEL: jue 7/11/2024 AL mié 13/11/2024
+Tasa Premio Tasa Premio Base Actual Monto Máximo Tasa de
+Moneda Base (%) (%) Plazo Máximo (Días) Disponible Valoración
+Anterior Subasta Mesa (1) Semanal Diario (%) (2)
+MN 5,50 5,50 6,00 45 1.000.000.000 200.000.000 10,50
+1) 50 puntos básicos sobre la tasa máxima adjudicada de subasta.
+2) Tasa utilizada para determinar el Valor de Ida en una operación de reporto:
+Instrumentos Aceptados en Reporto Calificación Recorte (Haircut %) Tasa de Valoración (%)
+(Tasa Premio Base + Haircut)
+Bonos Verdes, Sociales y/o Sostenibles AAA 4,75 10,25
+Valores Públicos en MN, UFV y MVDOL AAA 5,00 10,50
+Depósitos a Plazo Fijo AAA 7,00 12,50
+AA1 8,00 13,50
+AA2 8,30 13,80
+AA3 9,00 14,50
+A1 9,70 15,20
+A2 10,30 15,80
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 45/2024
+Pág. 2 de 5
+3. OPERACIONES DE REPORTOS REGULARES
+3.1. SALDOS VIGENTES
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+Vigente al: 7/11/2024 185.616.000,00 43 5,50
+3.2. ADJUDICACIONES DE LAS ÚLTIMAS 4 SEMANAS
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+Del 11/10/2024 al 17/10/2024 0,00 0 0,00
+Del 18/10/2024 al 24/10/2024 17.871.000,00 43 5,50
+Del 25/10/2024 al 31/10/2024 32.280.000,00 45 5,50
+Del 1/11/2024 al 7/11/2024 3.906.000,00 43 5,50
+4. OPERACIONES DE REPORTOS EXCEPCIONALES
+4.1. SALDOS VIGENTES
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+No existen reportos vigentes
+4.2. ADJUDICACIONES DE LAS ÚLTIMAS 4 SEMANAS
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+No existen reportos vigentes
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 45/2024
+Pág. 3 de 5
+5. CRÉDITOS DE LIQUIDEZ CON GARANTÍA DEL FONDO RAL
+Semana Anterior: jue 31/10/2024 Semana Actual: jue 7/11/2024
+Moneda Extranjera Moneda Nacional Moneda Extranjera Moneda Nacional
+Tramo 1 (%) Tramo 2 (%) Tramo 1 (%) Tramo 2 (%) Tramo 1 (%) Tramo 2 (%) Tramo 1 (%) Tramo 2 (%)
+Tasa 8,00 8,50 5,70 6,00 Tasa 8,00 8,50 5,70 6,00
+TEA (7 días) 8,32 8,86 5,86 6,18 TEA (7 días) 8,32 8,86 5,86 6,18
+6. CONDICIONES DE RESCATE ANTICIPADO DE VALORES
+Los valores públicos colocados por el BCB con fines de regulación monetaria hasta la semana 18/2024, podrán ser redimidos anticipadamente sin
+castigo, es decir, a precio de curva. A partir de la semana 19/2024, los valores colocados por el BCB no podrán ser redimidos anticipadamente por
+decisión del inversionista, según lo establecido en el Comunicado Nro. 04/2024 de 7 de mayo de 2024.
+C. SUBASTA DE LA SEMANA N° 46/2024 DE FECHA: mié 13/11/2024
+1. OFERTA DE VALORES PÚBLICOS
+Periodo de Plazo
+Valor Emisor Cierre Protección (Días) Moneda Modalidad Cantidad (2)
+(1) (Días)
+LB-MN BCB 09:10 - MN 28 Competitiva 20.000
+LB-MN BCB 09:20 - MN 63 Competitiva 50.000
+LB-MN BCB 09:30 - MN 91 Competitiva 50.000
+LB-MN BCB 09:40 - MN 182 Competitiva 100.000
+LR-MN BCB 09:50 91 MN 273 Competitiva 250.000
+LR-MN BCB 10:00 91 MN 364 Competitiva 300.000
+BB-MU 0,92% BCB 09:10 - UFV 364 Competitiva 60.000
+BB-MU 0,97% BCB 09:20 - UFV 546 Competitiva 60.000
+BB-MU 1,40% BCB 09:30 - UFV 728 Competitiva 60.000
+BT-MN 4,25% TGN 09:10 - MN 1.092 Competitiva 100.000
+BT-MN 4,32% TGN 09:20 - MN 1.456 Competitiva 100.000
+BT-MN 4,39% TGN 09:30 - MN 1.820 Competitiva 100.000
+BT-MN 4,50% TGN 09:40 - MN 2.184 Competitiva 150.000
+BT-MN 4,67% TGN 09:50 - MN 2.912 Competitiva 150.000
+BT-MN 4,80% TGN 10:00 - MN 3.640 Competitiva 50.000
+BT-MN 5,00% TGN 10:10 - MN 5.460 Competitiva 50.000
+1)Elperiododeprotecciónsecontabilizaapartirdelafechadeemisióndelosvaloresrescatables.Cuandolacolocacióndeestosvaloresserealiceendíasposterioresalafecha
+de emisión, a través de Mesa de Dinero, el periodo de protección se ajustará según el plazo restante que corresponda.
+2) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+2. VENCIMIENTOS SEMANALES DE VALORES EN VALOR NOMINAL (en millones)
+Moneda 8/11/2024 15/11/2024 22/11/2024 29/11/2024 6/12/2024
+MN 226,97 383,19 392,12 377,94 438,83
+ME 0,27 0,10 0,28 0,19 0,47
+UFV 0,00 0,00 0,00 0,00 0,00
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 45/2024
+Pág. 4 de 5
+3. VALORES EMITIDOS POR INTERMEDIO DEL BCB (en millones)
+Colocación Cancelación Subasta Vencimientos
+Saldo al: Venta Directa Venta Directa Saldo al: mié 6/11/2024 vie 8/11/2024
+vie 1/11/2024 sáb 2/11/2024 sáb 2/11/2024 jue 7/11/2024 Emisión Venta Directa
+jue 7/11/2024 jue 7/11/2024 vie 8/11/2024 Del 4/11/2024 al 10/11/2024
+Moneda Nacional
+BCB 13.960,57 15,01 2,32 13.963,90 70,00 226,97
+TGN 56.671,36 0,00 0,00 56.671,36 0,00 0,00
+Total 70.631,93 15,01 2,32 70.635,26 70,00 226,97
+Moneda Extranjera
+BCB 258,71 0,11 0,00 258,56 0,00 0,27
+TGN 0,00 0,00 0,00 0,00 0,00 0,00
+Total 258,71 0,11 0,00 258,56 0,00 0,27
+Unidad de Fomento a la Vivienda
+BCB 1.039,53 0,75 0,10 1.040,18 11,77 0,00
+TGN 0,00 0,00 0,00 0,00 0,00 0,00
+Total 1.039,53 0,75 0,10 1.040,18 11,77 0,00
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 45/2024
+Pág. 5 de 5
+D. OPERACIONES DE REPORTO EN LA BOLSA BOLIVIANA DE VALORES: Del vie 1/11/2024 al jue 7/11/2024
+Monto negociado
+Valores
+(en dólares americanos)
+Bonos Bancarios Bursátiles 330.375,76
+Bonos del Banco Central de Bolivia 0,00
+Bonos de Largo Plazo 4.421.144,34
+Bonos BCB Prepagables 0,00
+Bonos Verdes, Sociales y/o Sostenibles 0,00
+Bonos del Tesoro 0,00
+Cupones de Bonos 1.907.599,83
+Letras del Tesoro 0,00
+Depósitos a Plazo Fijo 40.464.949,04
+Letras del Banco Central de Bolivia 12.190.804,99
+Letras BCB Prepagables 2.886.005,83
+Pagarés Bursátiles 45.132,07
+Valores de Contenido Crediticio 0,00
+Fuente: BBV 62.246.011,86
+E. UNIDAD DE FOMENTO DE VIVIENDA (UFV)
+8/11/2024 9/11/2024 10/11/2024 11/11/2024 12/11/2024 13/11/2024 14/11/2024 15/11/2024
+Índice UFV
+2,54816 2,54858 2,54900 2,54954 2,55008 2,55062 2,55116 2,55170

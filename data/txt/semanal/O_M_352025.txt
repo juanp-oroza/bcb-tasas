@@ -1,0 +1,174 @@
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 35/2025
+Pág. 1 de 5
+A. SUBASTA DEL: mié 27/8/2025
+1. ADJUDICACIÓN DE VALORES
+Tipo Emisor Plazo (Días) Posturas
+LBMND BCB 182 1
+LRMND BCB 364 2
+BRMUD BCB 546 5
+BRMUD BCB 728 3
+LRMUD BCB 182 2
+LRMUD BCB 364 1
+2. TASA MÁXIMA ADJUDICADA EN SUBASTA
+Tipo Emisor Plazo (Días) TR máx (%)
+LBMND BCB 182 8,4000
+LRMND BCB 364 9,1500
+BRMUD BCB 546 -10,0600
+BRMUD BCB 728 -6,9102
+LRMUD BCB 182 -12,0000
+LRMUD BCB 364 -11,0000
+3. ADJUDICACIONES DE LETRAS MN A 91 DÍAS
+Fecha Cantidad TR (%) TD (%) TEA (%)
+30/7/2025 - - - -
+5/8/2025 - - - -
+13/8/2025 - - - -
+20/8/2025 - - - -
+27/8/2025 - - - -
+B. MESA DE DINERO:
+1. OFERTA DE VALORES DEL: vie 29/8/2025 AL mar 2/9/2025
+Valor Emisor Plazo (Días) Periodo de Cantidad TR (%)
+Protección (Días)
+LB-MN BCB 182 - 75.000 8,4000
+LR-MN BCB 273 91 100.000 8,8000
+LR-MN BCB 364 91 150.000 9,1500
+BT-MN 10,33% TGN 1.092 - 100.000 10,3300
+BT-MN 7,90% TGN 2.912 - 50.000 7,9000
+BT-MN 9,50% TGN 546 300.000 9,5000
+2. OFERTA DE REPORTOS DEL: jue 28/8/2025 AL mié 3/9/2025
+Tasa Premio Tasa Premio Base Actual Tasa de
+Monto Máximo Disponible
+Moneda Base (%) (%) Plazo Máximo (Días) Valoración
+(%) (2)
+Anterior Subasta Mesa (1) Semanal Diario
+MN 6,25 6,25 6,75 45 3.750.000.000 750.000.000 7,75
+1) 50 puntos básicos sobre la tasa máxima adjudicada de subasta.
+2) Tasa utilizada para determinar el Valor de Ida en una operación de reporto:
+Instrumentos Aceptados en Reporto Calificación Recorte (Haircut %) Tasa de Valoración (%)
+(Tasa Premio Base + Haircut)
+AAA 3,25 9,50
+AA1 3,50 9,75
+AA2 3,75 10,00
+Bonos Verdes, Sociales y/o Sostenibles
+AA3 4,00 10,25
+A1 4,25 10,50
+A2 4,50 10,75
+Valores Públicos del BCB en MN, UFV y
+AAA 1,50 7,75
+MVDOL
+Valores Públicos del TGN en MN, UFV y
+AAA 5,00 11,25
+MVDOL
+AAA 7,00 13,25
+AA1 8,00 14,25
+AA2 8,30 14,55
+Depósitos a Plazo Fijo
+AA3 9,00 15,25
+A1 9,70 15,95
+A2 10,30 16,55
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 35/2025
+Pág. 2 de 5
+3. OPERACIONES DE REPORTOS REGULARES
+3.1. SALDOS VIGENTES
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+Vigente al: 28/8/2025 2.547.906.838,54 39 6,26%
+3.2. ADJUDICACIONES DE LAS ÚLTIMAS 4 SEMANAS
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+Del 1/8/2025 al 7/8/2025 425.978.372,15 34 6,32
+Del 8/8/2025 al 14/8/2025 2.081.048.934,27 39 6,30
+Del 15/8/2025 al 21/8/2025 332.344.734,82 43 6,25
+Del 22/8/2025 al 28/8/2025 511.886.162,00 40 6,28
+4. OPERACIONES DE REPORTOS EXCEPCIONALES
+4.1. SALDOS VIGENTES
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+No existen reportos vigentes
+4.2. ADJUDICACIONES DE LAS ÚLTIMAS 4 SEMANAS
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+No existen reportos vigentes
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 35/2025
+Pág. 3 de 5
+5. CRÉDITOS DE LIQUIDEZ CON GARANTÍA DEL FONDO RAL
+Semana Anterior: jue 21/8/2025 Semana Actual: jue 28/8/2025
+Moneda Extranjera Moneda Nacional Moneda Extranjera Moneda Nacional
+Tramo 1 (%) Tramo 2 (%) Tramo 1 (%) Tramo 2 (%) Tramo 1 (%) Tramo 2 (%) Tramo 1 (%) Tramo 2 (%)
+Tasa 8,00 8,50 6,45 6,75 Tasa 8,00 8,50 6,45 6,75
+TEA (7 días) 8,32 8,86 6,66 6,98 TEA (7 días) 8,32 8,86 6,66 6,98
+6. CONDICIONES DE RESCATE ANTICIPADO DE VALORES
+LosvalorespúblicoscolocadosporelBCBconfinesderegulaciónmonetariahastalasemana18/2024,podránserredimidosanticipadamentesincastigo,
+esdecir,apreciodecurva.Apartirdelasemana19/2024,losvalorescolocadosporelBCBnopodránserredimidosanticipadamentepordecisióndel
+inversionista, según lo establecido en el Comunicado Nro. 04/2024 de 7 de mayo de 2024.
+C. SUBASTA DE LA SEMANA N° 36/2025 DE FECHA: mié 3/9/2025
+1. OFERTA DE VALORES PÚBLICOS
+Periodo de Plazo
+Valor Emisor Cierre Protección Moneda Modalidad Cantidad (2)
+(Días) (1) (Días)
+LR-MU BCB 09:10 91 UFV 182 Competitiva 5.000
+LR-MU BCB 09:20 91 UFV 273 Competitiva 5.000
+LR-MU BCB 09:30 91 UFV 364 Competitiva 7.000
+BR-MU 0,10% BCB 09:40 91 UFV 546 Competitiva 7.000
+BR-MU 0,20% BCB 09:50 91 UFV 728 Competitiva 10.000
+LB-MN BCB 09:30 - MN 28 Competitiva 20.000
+LB-MN BCB 09:40 - MN 63 Competitiva 30.000
+LB-MN BCB 09:50 - MN 91 Competitiva 40.000
+LB-MN BCB 10:00 - MN 182 Competitiva 250.000
+LR-MN BCB 10:10 91 MN 273 Competitiva 400.000
+LR-MN BCB 10:20 91 MN 364 Competitiva 450.000
+BT-MN 7,90% TGN 10:00 - MN 2.912 Competitiva 300.000
+BT-MN 8,00% TGN 10:10 - MN 3.276 Competitiva 300.000
+BT-MN 8,10% TGN 10:20 - MN 3.640 Competitiva 250.000
+BT-MN 8,30% TGN 10:30 - MN 5.460 Competitiva 50.000
+1)Elperiododeprotecciónsecontabilizaapartirdelafechadeemisióndelosvaloresrescatables.Cuandolacolocacióndeestosvaloresserealiceendíasposterioresalafecha
+de emisión, a través de Mesa de Dinero, el periodo de protección se ajustará según el plazo restante que corresponda.
+2) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+2. VENCIMIENTOS SEMANALES DE VALORES EN VALOR NOMINAL (en millones)
+Moneda 29/8/2025 5/9/2025 12/9/2025 19/9/2025 26/9/2025
+MN 562,48 227,60 183,05 111,39 358,94
+ME 0,27 0,25 0,34 0,24 0,09
+UFV 3,86 10,06 0,00 119,35 0,00
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 35/2025
+Pág. 4 de 5
+3. VALORES EMITIDOS POR INTERMEDIO DEL BCB (en millones)
+Colocación Cancelación Subasta Vencimientos
+Saldo al: Venta Directa Venta Directa Saldo al: mié 27/8/2025 vie 29/8/2025
+vie 22/8/2025 sáb 23/8/2025 sáb 23/8/2025 jue 28/8/2025 Emisión Venta Directa
+jue 28/8/2025 jue 28/8/2025 vie 29/8/2025 Del 25/8/2025 al 31/8/2025
+Moneda Nacional
+BCB 9.340,79 58,68 12,07 9.381,71 41,00 288,08
+TGN 66.073,07 0,00 0,00 66.073,07 0,00 274,40
+Total 75.413,86 58,68 12,07 75.454,78 41,00 562,48
+Moneda Extranjera
+BCB 255,13 0,30 0,00 255,28 0,00 0,27
+TGN 50,00 0,00 0,00 50,00 0,00 0,00
+Total 305,13 0,30 0,00 305,28 0,00 0,27
+Unidad de Fomento de Vivienda
+BCB 2.579,35 0,49 0,17 2.579,02 23,23 3,86
+TGN 146,39 0,00 0,00 146,39 0,00 0,00
+Total 2.725,75 0,49 0,17 2.725,41 23,23 3,86
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 35/2025
+Pág. 5 de 5
+D. OPERACIONES DE REPORTO EN LA BOLSA BOLIVIANA DE VALORES: Del vie 22/8/2025 al jue 28/8/2025
+Monto negociado
+Valores
+(en dólares americanos)
+Bonos Bancarios Bursátiles 735.909,53
+Bonos del Banco Central de Bolivia 617.606,39
+Bonos de Largo Plazo 1.826.740,44
+Bonos BCB Prepagables 3.637.220,27
+Bonos Verdes, Sociales y/o Sostenibles 0,00
+Bonos del Tesoro 0,00
+Cupones de Bonos 0,00
+Letras del Tesoro 0,00
+Depósitos a Plazo Fijo 39.567.621,15
+Letras del Banco Central de Bolivia 2.414.716,06
+Letras BCB Prepagables 103.840,08
+Pagarés Bursátiles 1.874.045,82
+Valores de Contenido Crediticio 0,00
+Fuente: BBV 50.777.699,74
+E. UNIDAD DE FOMENTO DE VIVIENDA (UFV)
+29/8/2025 30/8/2025 31/8/2025 1/9/2025 2/9/2025 3/9/2025 4/9/2025 5/9/2025
+Índice UFV
+2,83932 2,84102 2,84272 2,84447 2,84622 2,84798 2,84974 2,85150

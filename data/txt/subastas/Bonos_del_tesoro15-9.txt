@@ -1,0 +1,52 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+15/9/2004
+RESULTADO DE SUBASTA BONOS DEL TESORO 38 / 2004 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitva
+Moneda Nacional Indexada a la UFV
+Monto Ofertado 25.000 Plazo 728 días 8,0907% 8,1526%
+8,1526%
+Serie BTU01040438 TRN 5,00 %
+5.000 C 94,3410 8,0907% 2,7984% 2,9226% 5.000
+5.000 C 94,2890 8,1202% 2,8241% 2,9507% 5.000
+10.000 C 94,1490 8,1997% 2,8934% 3,0263% 10.000
+5.000 93,5170 8,5605% 3,2059% 3,3701% 0 PI
+* 25.000 94,2320 8,1526% 2,8523% 2,9815% 20.000
+Monto Ofertado 5.000 Plazo 1456 días 9,3011% 9,3011%
+9,3011%
+Serie BTU02080438 TRN 5,50 %
+5.000 C 87,4320 9,3011% 3,1075% 3,3766% 5.000
+5.000 87,1310 9,4000% 3,1819% 3,4648% 0 E
+* 10.000 87,4320 9,3011% 3,1075% 3,3766% 5.000
+Moneda Extranjera
+Monto Ofertado 10.000 Plazo 728 días 6,7305% 6,9297%
+6,9297%
+Serie BTE01040438 TRN 5,00 %
+10 C 96,7800 6,7305% 1,5923% 1,6317% 10
+10 C 96,7800 6,7305% 1,5923% 1,6317% 10
+10 C 96,7800 6,7305% 1,5923% 1,6317% 10
+10 C 96,7800 6,7305% 1,5923% 1,6317% 10
+10 C 96,7800 6,7305% 1,5923% 1,6317% 10
+1.000 C 96,7450 6,7497% 1,6096% 1,6499% 1.000
+300 C 96,5630 6,8497% 1,6996% 1,7446% 300
+400 C 96,4710 6,9004% 1,7451% 1,7925% 400
+1.000 C 96,4710 6,9004% 1,7451% 1,7925% 1.000
+400 C 96,4360 6,9196% 1,7624% 1,8108% 400
+300 C 96,3090 6,9897% 1,8252% 1,8772% 300
+1.000 C 96,2900 7,0002% 1,8346% 1,8871% 1.000
+1.000 C 96,1090 7,1003% 1,9241% 1,9819% 1.000
+* 5.450 96,4181 6,9297% 1,7713% 1,8201% 5.450
+Monto Ofertado 1.000 Plazo 1456 días 8,0010% 8,0010%
+8,0010%
+Serie BTE02080438 TRN 5,50 %
+1.000 C 91,5060 8,0010% 2,1002% 2,2190% 1.000
+500 91,0250 8,1508% 2,2191% 2,3523% 0 E
+* 1.500 91,5060 8,0010% 2,1002% 2,2190% 1.000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente

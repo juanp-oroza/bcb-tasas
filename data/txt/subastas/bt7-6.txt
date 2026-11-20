@@ -1,0 +1,51 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+7/6/2006
+RESULTADO DE SUBASTA BONOS DEL TESORO 23 / 2006 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV
+Monto Ofertado 5.000 Plazo 728 días 4,2600% 4,2600%
+4,2600%
+Serie BTUC1040623 TRN 5,00%
+5.000 C 101,4200 4,2600% -0,7022% -0,6948% 5.000
+5.000 101,3710 4,2854% -0,6780% -0,6711% 0 E
+5.000 101,3690 4,2864% -0,6770% -0,6701% 0 E
+* 15.000 101,4200 4,2600% -0,7022% -0,6948% 5.000
+Monto Ofertado 20.000 Plazo 1456 días 5,5037% 0,0000%
+0,0000%
+Serie BTUC2080623 TRN 5,50%
+10.000 99,9900 5,5037% 0,0025% 0,0025% 0 PI
+15.000 99,9860 5,5048% 0,0035% 0,0035% 0 PI
+* 25.000 0
+Monto Ofertado 25.000 Plazo 2184 días 5,9467% 5,9484%
+5,9484%
+Serie BTUC3120623 TRN 5,80%
+11.600 C 99,2600 5,9467% 0,1220% 0,1225% 11.600
+7.000 C 99,2450 5,9497% 0,1245% 0,1250% 7.000
+25.000 C 99,2430 5,9501% 0,1248% 0,1253% 6.400
+12.000 99,2180 5,9551% 0,1289% 0,1295% 0 E
+4.300 99,2000 5,9587% 0,1319% 0,1325% 0 E
+5.000 99,1930 5,9601% 0,1330% 0,1337% 0 E
+11.000 99,1430 5,9700% 0,1413% 0,1420% 0 E
+5.000 99,0660 5,9854% 0,1540% 0,1548% 0 E
+* 80.900 99,2514 5,9484% 0,1234% 0,1239% 25.000
+Moneda Nacional
+Monto Ofertado 15.000 Plazo 728 días 6,9464% 6,9464%
+6,9464%
+Serie BTNC1040623 TRN 7,00%
+15.000 C 100,1000 6,9464% -0,0495% -0,0494% 15.000
+15.000 100,0660 6,9647% -0,0326% -0,0326% 0 E
+7.000 99,2820 7,3890% 0,3551% 0,3570% 0 E
+15.000 99,2810 7,3896% 0,3555% 0,3575% 0 E
+15.000 99,1970 7,4353% 0,3971% 0,3995% 0 E
+15.000 93,3100 10,7707% 3,3082% 3,4834% 0 E
+* 82.000 100,1000 6,9464% -0,0495% -0,0494% 15.000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

@@ -1,0 +1,146 @@
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N°10/2024 Pág. 1 de 5
+A. SUBASTA DEL: mié 6/3/2024
+1. ADJUDICACIÓN DE VALORES
+Tipo Emisor Plazo (Días) Posturas
+LBMND BCB 28 1
+LRMND BCB 273 2
+LRMND BCB 364 4
+2. TASA MÁXIMA ADJUDICADA EN SUBASTA
+Tipo Emisor Plazo (Días) TR máx (%)
+LBMND BCB 28 0,2500
+LRMND BCB 273 3,8800
+LRMND BCB 364 4,2000
+3. ADJUDICACIONES DE LETRAS MN A 91 DÍAS
+Fecha Cantidad TR (%) TD (%) TEA (%)
+7/2/2024 - - - -
+14/2/2024 - - - -
+21/2/2024 - - - -
+28/2/2024 - - - -
+6/3/2024 - - - -
+B. MESA DE DINERO:
+1. OFERTA DE VALORES DEL: vie 8/3/2024 AL mar 12/3/2024
+Plazo Periodo de
+Valor Emisor Cantidad TR (%)
+(Días) Protección (Días)
+LB-MN BCB 28 - 50.000 0,2500
+LB-MN BCB 63 - 100.000 0,7500
+LB-MN BCB 91 - 100.000 1,0000
+LB-MN BCB 182 - 100.000 2,7500
+LR-MN BCB 273 91 500.000 3,8800
+LR-MN BCB 364 91 500.000 4,2000
+BR-MU 0,85% BCB 546 91 20.000 0,8500
+BR-MU 1,40% BCB 728 91 40.000 1,4000
+BT-MN 4,80% TGN 3640 - 100.000 4,8000
+2. OFERTA DE REPORTOS DEL: jue 7/3/2024 AL mié 13/3/2024
+Moneda Tasa Premio Base (%) Tasa Premio Base Actual (%) Plazo Monto Máximo Disponible Tasa de
+Anterior Subasta Mesa (1) Máximo (Días) Semanal Diario Valoración (%) (2)
+MN 5 ,50 5 ,50 6,00 45 1.000.000.000 200.000.000 10,50
+ME 6 ,00 6 ,00 6,50 15 10.000.000 2.000.000 14,50
+1) 50 puntos básicos sobre la tasa máxima adjudicada de subasta.
+2) Tasa utilizada para determinar el Valor de Ida en una operación de reporto en moneda nacional:
+Tasa de Valoración
+(%)
+Instrumentos Aceptados en Reporto Calificación Recorte (Haircut %)
+(Tasa Premio Base +
+Haircut)
+BONOS VERDES (BVS) AAA 4,75 10,25
+VALORES PÚBLICOS (BT, LB y LR) AAA 5,00 10,50
+DEPÓSITOS A PLAZO FIJO AAA 6,50 12,00
+AA1 7,00 12,50
+AA2 7,70 13,20
+AA3 8,60 14,10
+A1 9,70 15,20
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 10/2024 Pág. 2 de 5
+3. OPERACIONES DE REPORTOS REGULARES
+3.1. SALDOS VIGENTES
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+Vigente al:07/03/2024 129.014.000,00 37 5,50
+3.2. ADJUDICACIONES DE LAS ÚLTIMAS 4 SEMANAS
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+Del 09/02/2024 al 15/02/2024 30.180.000,00 45 5,50
+Del 16/02/2024 al 22/02/2024 10.110.000,00 39 5,50
+Del 23/02/2024 al 29/02/2024 62.041.000,00 30 5,50
+Del 01/03/2024 al 07/03/2024 1.000.000,00 43 5,50
+4. OPERACIONES DE REPORTOS EXCEPCIONALES
+4.1. SALDOS VIGENTES
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+No existen reportos vigentes
+4.2. ADJUDICACIONES DE LAS ÚLTIMAS 4 SEMANAS
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+No existen reportos vigentes
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N°10/2024 Pág. 3 de 5
+5. CRÉDITOS DE LIQUIDEZ CON GARANTÍA DEL FONDO RAL
+Semana Anterior: jue 29/2/2024 Semana Actual: jue 7/3/2024
+Moneda Extranjera Moneda Nacional Moneda Extranjera Moneda Nacional
+Tramo 1 (%) Tramo 2 (%) Tramo 1 (%) Tramo 2 (%) Tramo 1 (%) Tramo 2 (%) Tramo 1 (%) Tramo 2 (%)
+Tasa 8,00 8,50 5 ,70 6 ,00 Tasa 8,00 8,50 5,70 6,00
+TEA (7 días) 8,32 8,86 5,86 6,18 TEA (7 días) 8,32 8,86 5,86 6,18
+6. CONDICIONES DE RESCATE ANTICIPADO DE VALORES
+Los valores públicos colocados por el BCB con fines de regulación monetaria, serán redimidos anticipadamente sin castigo, es decir a precio de curva.
+C. SUBASTA DE LA SEMANA N° 11/2024 DE FECHA: mié 13/3/2024
+1. OFERTA DE VALORES PÚBLICOS.
+Valor Emisor Cierre Periodo de Moneda Plazo Modalidad Cantidad (2)
+Protección (Días) (1) (Días)
+LB-MN BCB 09:10 - MN 28 Competitiva 50.000
+LB-MN BCB 09:20 - MN 63 Competitiva 100.000
+LB-MN BCB 09:30 - MN 91 Competitiva 100.000
+LB-MN BCB 09:40 - MN 182 Competitiva 100.000
+LR-MN BCB 09:50 91 MN 273 Competitiva 500.000
+LR-MN BCB 10:00 91 MN 364 Competitiva 500.000
+BR-MU 0,85% BCB 09:10 91 UFV 546 Competitiva 20.000
+BR-MU 1,40% BCB 09:20 91 UFV 728 Competitiva 40.000
+BT-MN 4,80% TGN 09:10 - MN 3640 Competitiva 150.000
+BT-MN 5,00% TGN 09:20 - MN 5460 Competitiva 300.000
+BT-MN 5,23% TGN 09:30 - MN 7280 Competitiva 150.000
+BT-MN 5,44% TGN 09:40 - MN 10920 Competitiva 50.000
+BT-MN 5,55% TGN 09:50 - MN 18200 Competitiva 50.000
+1) El periodo de protección se contabiliza a partir de la fecha de emisión de los valores rescatables. Cuando la colocación de estos valores se realice en días
+2) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+2. VENCIMIENTOS SEMANALES DE VALORES EN VALOR NOMINAL (en millones)
+Moneda 08/03/2024 15/03/2024 22/03/2024 29/03/2024 05/04/2024
+MN 8 9,37 1 67,42 60,37 8 4,04 5 3,15
+ME - - - - 0,02
+UFV - - - - -
+Pág. 4 de 5
+3. VALORES EMITIDOS POR INTERMEDIO DEL BCB (en millones)
+Colocación Cancelación Subasta Vencimientos
+Saldo al: Venta Directa Venta Directa Saldo al:
+vie 1/3/2024 sáb 2/3/2024 sáb 2/3/2024 jue 7/3/2024 mié 6/3/2024 vie 8/3/2024
+jue 7/3/2024 jue 7/3/2024 Emisión: vie 8/3/2024
+Moneda Nacional
+BCB 11.567,71 3,87 2,63 11.568,96 171,50 89,37
+TGN 52.286,36 - - 52.286,36 -
+Total 63.854,07 3,87 2,63 63.855,31 171,50 89,37
+Moneda Extranjera
+BCB 1,76 19,88 - 21,64 - -
+TGN - - - - - -
+Total 1,76 19,88 - 21,64 - -
+Unidad de Fomento a la Vivienda
+BCB 238,79 - 0,01 2 38,79 - -
+TGN - - - - - -
+Total 238,79 - 0,01 2 38,79 - -
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N°10/2024 Pág. 5 de 5
+E. OPERACIONES DE REPORTO EN LA BOLSA BOLIVANA DE VALORES: Del vie 1/3/2024 al jue 7/3/2024
+Monto negociado
+Valores (en dólares americanos)
+Bonos Bancarios Bursátiles 2.154.601,65
+Bonos del Banco Central de Bolivia -
+Bonos de Largo Plazo 2.385.041,38
+Bonos BCB Prepagables -
+Bonos Municipales -
+Bonos del Tesoro -
+Cupones de Bonos 2 78.769,10
+Letras del Tesoro -
+Depósitos a Plazo Fijo 43.989.064,18
+Letras del Banco Central de Bolivia -
+Letras BCB Prepagables -
+Pagarés Bursátiles 72.886,30
+Valores de Contenido Crediticio -
+Fuente: BBV 48.880.362,60
+F. UNIDAD DE FOMENTO A LA VIVIENDA (UFV)
+Factor UFV 8/3/2024 9/3/2024 10/3/2024 11/3/2024 12/3/2024 13/3/2024 14/3/2024 15/3/2024
+2,48341 2,48353 2,48365 2,48382 2,48399 2,48416 2,48433 2,48450

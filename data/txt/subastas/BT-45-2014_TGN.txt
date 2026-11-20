@@ -1,0 +1,26 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+5/11/2014
+RESULTADO DE SUBASTA BONOS DEL TESORO 45 / 2014 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 10,000 Plazo 18200días / 50 años 3.9497%3.9497%
+3.9497%
+Serie BTNC26001445 TRN 4.10 %
+990 C 103.288 3.9497% -0.0650% -0.0640% 990
+10,000 100.648 4.0701% -0.0128% -0.0128% 0 PI
+* 10,990 103.288 3.9497% -0.0650% -0.0640% 990
+Monto Ofertado: 20,000 Plazo 36400días / 100 años 4.5000%5.0000%
+4.5000%
+Serie BTNC52001445 TRN 4.50 %
+20,000 C 100.000 4.5000% 0.0000% 0.0000% 20,000
+* 20,000 100.000 4.5000% 0.0000% 0.0000% 20,000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV

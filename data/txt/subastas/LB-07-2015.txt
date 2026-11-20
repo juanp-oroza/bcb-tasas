@@ -1,0 +1,41 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+11/2/2015
+RESULTADO DE SUBASTA LETRAS DEL BCB 07 / 2015 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 150,000 Plazo 91 días
+Serie LBN000131507
+150,000 D 99.836 0.6499% 0.6488% 0.6514% 150,000
+2,000 99.828 0.6816% 0.6804% 0.6833% 0 E
+* 152,000 99.836 0.6499% 0.6488% 0.6514% 150,000
+Monto Ofertado: 950,000 Plazo 182 días
+Serie LBN000261507
+3,000 D 99.592 0.8103% 0.8070% 0.8120% 3,000
+30,000 D 99.572 0.8502% 0.8466% 0.8520% 30,000
+80,000 D 99.547 0.9001% 0.8960% 0.9021% 80,000
+* 113,000 99.555 0.8842% 0.8802% 0.8861% 113,000
+Monto Ofertado: 900,000 Plazo 273 días
+Serie LBN000391507
+3,500 D 99.315 0.9095% 0.9033% 0.9105% 3,500
+30,000 D 99.250 0.9965% 0.9890% 0.9977% 30,000
+20,000 D 99.248 0.9992% 0.9916% 1.0004% 20,000
+50,000 D 99.247 1.0005% 0.9930% 1.0017% 50,000
+* 103,500 99.250 0.9965% 0.9890% 0.9977% 103,500
+Monto Ofertado: 470,000 Plazo 364 días
+Serie LBN000521507
+4,500 D 98.851 1.1496% 1.1364% 1.1495% 4,500
+15,000 D 98.700 1.3026% 1.2857% 1.3026% 15,000
+50,000 D 98.700 1.3026% 1.2857% 1.3026% 50,000
+50,000 D 98.600 1.4043% 1.3846% 1.4042% 50,000
+120,000 98.506 1.5000% 1.4776% 1.4999% 0 PI
+* 239,500 98.664 1.3392% 1.3213% 1.3391% 119,500
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV

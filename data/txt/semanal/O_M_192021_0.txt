@@ -1,0 +1,158 @@
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL Pag 1 de 6
+SEMANA N° 19/2021
+A. SUBASTA DEL: mié 12/5/2021
+1. ADJUDICACIÓN DE VALORES.
+Tipo Emisor Plazo (días) Posturas Cantidad TR a) TD TEA
+LBMND BCB 91 1 20.000 0,0200% 0,0200% 0,0200%
+BTMNC TGN 7.280 1 15.000 4,8000%
+BTMNC TGN 10.920 2 70.000 5,0000%
+BTMNC TGN 18.200 2 115.000 5,1000%
+a) TR promedio ponderado por el monto adjudicado
+2. TASA MÁXIMA ADJUDICADA EN SUBASTA
+Tipo Emisor Plazo (días) TR TD TEA
+LBMND BCB 91 0,0200% 0,0200% 0,0200%
+BTMNC TGN 7.280 4,8000%
+BTMNC TGN 10.920 5,0000%
+BTMNC TGN 18.200 5,1000%
+3. ADJUDICACIONES DE LETRAS MN A 91 DÍAS
+Fecha Cantidad TD TR TEA
+21/04/2021 850 0,0400% 0,0400% 0,0400%
+28/04/2021
+05/05/2021
+12/05/2021 20.000 0,0200% 0,0200% 0,0200%
+B. MESA DE DINERO
+1. OFERTA DE VALORES DEL: vie 14/5/2021 Al mar 18/5/2021
+No existe oferta
+2. OFERTA DE REPORTOS DEL: jue 13/5/2021 Al mié 19/5/2021
+Moneda Tasa Premio Base Tasa Premio Base Actual Plazo Monto Máximo Disponible Tasa de
+Anterior Base Mesa a) Máximo Semanal Diario Valoración b)
+MN 6,00% 6,00% 6,50% 60 1.250.000.000 250.000.000 11.00 %
+ME 6,50% 6,50% 7,00% 15 25.000.000 5.000.000 15.00 %
+Nota. Consultar saldos disponibles en mesa de dinero.
+a) ó 50 puntos sobre la tasa máxima adjudicada en la subasta
+b)Tasa utilizada para determinar el Valor de Ida en una operación de reporto. Para MN con valores emisores privados: DPF AAA 12,50% , DPF AA1 13,00%,DPF AA2 13,70%, DPFAA3 14,60% y DPF A1
+15,70%. Para MN-UFV la tasa es 9,00%
+Pag 2 de 6
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 19/2021
+3. OPERACIONES DE REPORTO VIGENTES AL : Jueves 13/05/2021
+MONEDA NACIONAL
+Fecha Reporto Monto Plazo (en días) T.Premio TEA Fecha
+Vencim.
+15-mar-21 12.387.000,00 60 4,00% 4,07% 14-may-21
+22-mar-21 10.499.000,00 60 4,00% 4,07% 21-may-21
+30-mar-21 9.847.600,00 58 4,00% 4,07% 27-may-21
+13-abr-21 8.090.200,00 59 6,00% 6,15% 11-jun-21
+19-abr-21 40.772.920,00 60 6,00% 6,15% 18-jun-21
+20-abr-21 20.335.700,00 58 6,00% 6,15% 17-jun-21
+23-abr-21 32.775.900,00 60 6,00% 6,15% 22-jun-21
+134.708.320,00
+4. REPORTOS EXCEPCIONALES VIGENTES
+MONEDA NACIONAL
+No existen reportos excepcionales vigentes
+MONEDA EXTRANJERA
+No existen reportos vigentes
+5. ADJUDICACIONES DE OPERACIONES DE REPORTO DE LAS ULTIMAS 4 SEMANAS
+MONEDA NACIONAL MONEDA EXTRANJERA
+No existen adjudicaciones
+Fecha Monto Plaz Prom T.P. base T.P. Prom. TEA
+Del 16/04/2021 al 22/04/2022 61.108.620,00 59 6,00% 6,00% 6,15%
+Del 23/04/2021 al 29/04/2022 32.775.900,00 60 6,00% 6,00% 6,15%
+Del 30/04/2021 al 06/05/2022 0,00 - 6,00% - -
+Del 07/05/2021 al 13/05/2022 0,00 - 6,00% - -
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL Pag 3 de 6
+SEMANA N° 19/2021
+6. CRÉDITOS DE LIQUIDEZ CON GARANTÍA DEL FONDO RAL.
+Semana Anterior Semana Actual
+Moneda Extranjera Moneda Nacional Moneda Extranjera Moneda Nacional
+Tramo1 Tramo 2 Tramo 1 Tramo 2 Tramo 1 Tramo 2 Tramo 1 Tramo 2
+Tasa 8,50 % 9,00 % 8,00% 8,50 % Tasa 8,50% 9,00 % 8,00% 8,50 %
+TEA (7 días) 8,86% 9,41% 8,32% 8,86% TEA (7 días) 8,86% 9,41% 8,32% 8,86%
+7. CONDICIONES DE CANCELACIÓN DE VALORES
+Los valores públicos colocados por el BCB con fines de regulación monetaria, serán redimidos anticipadamente sin castigo, es decir a precio de
+curva.
+C. SUBASTA - SEMANA N° 20/2021 DE FECHA: mié 19/5/2021
+1. OFERTA DE VALORES PÚBLICOS.
+Periodo de
+Tipo Emisor Cierre Protección (días) Moneda Plazo (días) Modalidad Valor Nominal
+LB BCB 09:10 MN 91 Competitiva 20.000.000
+BT 4,8% TGN 09:30 MN 7.280 Competitiva 200.000.000
+BT 5% TGN 09:40 MN 10.920 Competitiva 200.000.000
+BT 5,1% TGN 09:50 MN 18.200 Competitiva 200.000.000
+2. VENCIMIENTOS SEMANALES DE VALORES EN VALOR NOMINAL (en millones)
+Vencimientos al vie 14/5/2021 vie 21/5/2021 vie 28/5/2021 vie 4/6/2021 vie 11/6/2021
+MN 13 5 8 7 5
+3. VALORES EMITIDOS POR INTERMEDIO DEL BCB (en millones)
+SALDO COLOCACION-V.D. CANCELACIONES-ANT.V.D. SALDO SUBASTA VENCIMIENTOS SALDO
+Al: vie/07/05/2021 Del: sáb/08/05/2021 Del: sáb/08/05/2021 Al: jue/13/05/2021 Del: mié/12/05/2021 Del: vie/14/05/2021 Al:vie/14/05/2021
+Al: jue/13/05/2021 Al: jue/13/05/2021
+Moneda Nacional
+BCB 139 1 0,189 139 20 13 146
+TGN 28.689 0 0 28.689 200 0 28.889
+Total: 28.827 1 0,189 28.828 220 13 29.035
+Moneda Extranjera
+BCB 0 0 0 0 0 0 0
+TGN 0 0 0 0 0 0 0
+Total: 0 0 0 0 0 0 0
+Unidad de Fomento a la Vivienda
+BCB 0 0 0 0 0 0 0
+TGN 0 0 0 0 0 0 0
+Total: 0 0
+0 0 0 0 0
+1. Incluye Venta Directa (BCB)
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL Pag 5 de 6
+SEMANA N° 19/2021
+D. OTRAS EMISIONES.
+1. EMISIÓN DE BONOS DEL TESORO (BTs) (en millones) a)
+Clave de Fecha Fecha Plazo Saldo Saldo Saldo Saldo Total Valor TRN Pago Tenedor
+Pizarra de de (años) UFV MN MVDOL ME ME Nominal Cupones
+Emisión Venc. (Miles)
+TGN-U1Q-06 01/09/2006 14/06/2021 15 50,0 17,2 5.000 5,00 % Anual AFP
+TGN-U1S-06 02/10/2006 15/07/2021 15 50,0 17,2 5.000 5,00 % Anual AFP
+TGN-U1U-06 01/11/2006 14/08/2021 15 50,0 17,2 5.000 5,00 % Anual AFP
+TGN-U1W-06 01/12/2006 13/09/2021 15 45,0 15,5 5.000 5,00 % Anual AFP
+Emisión: 2006 195,0 67,3
+TGN-U1A-07 02/01/2007 15/10/2021 15 75,0 25,9 5.000 4,00 % Anual AFP
+TGN-U1B-07 01/02/2007 14/11/2021 15 75,0 25,9 5.000 4,00 % Anual AFP
+TGN-U1C-07 01/03/2007 12/12/2021 15 75,0 25,9 5.000 4,00 % Anual AFP
+TGN-U1D-07 02/04/2007 13/01/2022 15 75,0 25,9 5.000 4,00 % Anual AFP
+TGN-U1E-07 02/05/2007 12/02/2022 15 80,0 27,6 5.000 4,00 % Anual AFP
+TGN-U1F-07 01/06/2007 14/03/2022 15 75,0 25,9 5.000 4,00 % Anual AFP
+TGN-U1G-07 02/07/2007 14/04/2022 15 75,0 25,9 5.000 4,00 % Anual AFP
+TGN-U1H-07 01/08/2007 14/05/2022 15 80,0 27,6 5.000 4,00 % Anual AFP
+Emisión: 2007 610,0 210,4
+TOTAL 805,0 277,7
+a) Esta información es elaborada en función a datos suministrados por el Tesoro General de la Nación
+2. NOTAS DE CRÉDITO FISCAL ENDOSABLES.
+Sub Total: 228.406.788,90*
+3. NOTAS DE CRÉDITO FISCAL NO ENDOSABLES.
+Sub Total: 377.828.934,21*
+Total : 606.235.723,11
+* Información de saldos en MN al 14/05/2021
+Pag 6 de 6
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 19/2021
+E. OPERACIONES DE REPORTO EN LA BOLSA BOLIVANA DE VALORES - Semana del 07/05/2021 al 13/05/2021
+Monto
+negociado
+Valores
+(en dólares
+americanos)
+Bonos Bancarios Bursátiles 3.346.499,59
+Bonos del Banco Central de Bolivia 0,00
+Bonos de Largo Plazo 2.524.497,43
+Bonos Municipales 0,00
+Bonos del Tesoro 10.905.842,56
+Cupones de Bonos 2.836.672,01
+Letras del Tesoro 0,00
+Depósitos a Plazo Fijo 118.880.072,32
+Letras del Banco Central de Bolivia 0,00
+Letras BCB Prepagables 0,00
+Pagarés Bursátiles 0,00
+Valores de Contenido Crediticio 5.151.083,54
+Total 143.644.667,45
+Fuente: BBV
+F. UNIDAD DE FOMENTO A LA VIVIENDA (UFV)
+14/05/2021 15/05/2021 16/05/2021 17/05/2021 18/05/2021 19/05/2021 20/05/2021 21/05/2021
+UFV
+2,36654 2,36658 2,36662 2,36666 2,36670 2,36674 2,36678 2,36682

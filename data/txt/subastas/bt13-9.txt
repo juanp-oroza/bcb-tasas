@@ -1,0 +1,50 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+13/9/2006
+RESULTADO DE SUBASTA BONOS DEL TESORO 37 / 2006 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV
+Monto Ofertado 1.000 Plazo 728 días 4,1903% 0,0000% 0,0000%
+Serie BTUC1040637 TRN 5,00 %
+1.000 101,5550 4,1903% -0,7690% -0,7601% 0 PI
+* 1.000 0
+Monto Ofertado 10.000 Plazo 1456 días 5,1396% 5,1396% 5,1396%
+Serie BTUC2080637 TRN 5,50 %
+5.000 C 101,3040 5,1396% -0,3224% -0,3198% 5.000
+5.000 100,6870 5,3099% -0,1699% -0,1691% 0 PI
+* 10.000 101,3040 5,1396% -0,3224% -0,3198% 5.000
+Monto Ofertado 15.000 Plazo 2184 días 5,8299% 5,8299% 5,8299%
+Serie BTUC3120637 TRN 5,80 %
+5.000 C 99,8470 5,8299% 0,0252% 0,0252% 5.000
+5.000 99,4950 5,8998% 0,0832% 0,0835% 0 PI
+5.000 99,3940 5,9199% 0,0999% 0,1002% 0 PI
+5.000 99,2930 5,9401% 0,1165% 0,1170% 0 PI
+15.000 99,2440 5,9499% 0,1246% 0,1252% 0 PI
+15.000 99,0430 5,9901% 0,1577% 0,1586% 0 PI
+* 50.000 99,8470 5,8299% 0,0252% 0,0252% 5.000
+Moneda Nacional
+Monto Ofertado 15.000 Plazo 728 días 7,3700% 7,4298% 7,4298%
+Serie BTNC1040637 TRN 7,00 %
+5.000 C 99,3170 7,3700% 0,3377% 0,3395% 5.000
+1.000 C 99,2070 7,4299% 0,3921% 0,3945% 1.000
+500 C 99,2000 7,4337% 0,3956% 0,3980% 500
+13.000 C 99,1430 7,4647% 0,4238% 0,4265% 8.500
+* 19.500 99,2072 7,4298% 0,3920% 0,3944% 15.000
+Monto Ofertado 15.000 Plazo 1456 días 10,0006% 0,0000% 0,0000%
+Serie BTNC2080637 TRN 7,50 %
+500 91,8500 10,0006% 2,0151% 2,1242% 0 PI
+15.000 91,2350 10,2002% 2,1672% 2,2940% 0 PI
+10.000 90,3520 10,4897% 2,3855% 2,5403% 0 PI
+10.000 80,1980 14,0918% 4,8961% 5,6078% 0 PI
+5.000 74,6710 16,2985% 6,2627% 7,4889% 0 PI
+500 74,6710 16,2985% 6,2627% 7,4889% 0 PI
+* 41.000 0
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

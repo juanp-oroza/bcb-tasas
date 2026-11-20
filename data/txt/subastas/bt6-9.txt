@@ -1,0 +1,48 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+6/9/2006
+RESULTADO DE SUBASTA BONOS DEL TESORO 36 / 2006 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV
+Monto Ofertado 1.000 Plazo 728 días 4,0220% 4,0220% 4,0220%
+Serie BTUC1040636 TRN 5,00 %
+1.000 C 101,8820 4,0220% -0,9307% -0,9178% 1.000
+* 1.000 101,8820 4,0220% -0,9307% -0,9178% 1.000
+Monto Ofertado 20.000 Plazo 1456 días 5,2501% 5,2501% 5,2501%
+Serie BTUC2080636 TRN 5,50 %
+20.000 C 100,9030 5,2501% -0,2233% -0,2220% 20.000
+5.350 100,7920 5,2808% -0,1958% -0,1949% 0 E
+* 25.350 100,9030 5,2501% -0,2233% -0,2220% 20.000
+Monto Ofertado 20.000 Plazo 2184 días 5,8996% 5,8997% 5,8997%
+Serie BTUC3120636 TRN 5,80 %
+5.450 C 99,4960 5,8996% 0,0831% 0,0833% 5.450
+20.000 C 99,4950 5,8998% 0,0832% 0,0835% 14.550
+20.000 99,2440 5,9499% 0,1246% 0,1252% 0 E
+5.000 99,2430 5,9501% 0,1248% 0,1253% 0 E
+5.000 99,2310 5,9525% 0,1268% 0,1273% 0 E
+5.000 99,2180 5,9551% 0,1289% 0,1295% 0 E
+* 60.450 99,4953 5,8997% 0,0832% 0,0834% 20.000
+Moneda Nacional
+Monto Ofertado 15.000 Plazo 728 días 7,4065% 7,4171% 7,4171%
+Serie BTNC1040636 TRN 7,00 %
+10.000 C 99,2500 7,4065% 0,3709% 0,3730% 10.000
+2.000 C 99,2070 7,4299% 0,3921% 0,3945% 2.000
+15.000 C 99,1810 7,4440% 0,4050% 0,4075% 3.000
+10.000 99,1800 7,4446% 0,4055% 0,4080% 0 E
+1.000 99,1720 7,4489% 0,4095% 0,4120% 0 E
+500 99,0050 7,5400% 0,4920% 0,4957% 0 E
+* 38.500 99,2305 7,4171% 0,3805% 0,3827% 15.000
+Moneda Extranjera
+Monto Ofertado 1.000 Plazo 728 días 5,9898% 5,9898% 5,9898%
+Serie BTEC1040636 TRN 5,00 %
+730 C 98,1420 5,9898% 0,9188% 0,9317% 730
+* 730 98,1420 5,9898% 0,9188% 0,9317% 730
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

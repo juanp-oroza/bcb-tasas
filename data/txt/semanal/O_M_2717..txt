@@ -1,0 +1,199 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+Pag 1 de 4
+SEMANA N° 27/2017
+A. SUBASTA DEL: mié 5/7/2017
+1. ADJUDICACIÓN DE VALORES.
+No hubo adjudicación
+2. TASA MÁXIMA ADJUDICADA EN SUBASTA
+No hubo adjudicación
+3. ADJUDICACIONES DE LETRAS MN A 91 DIAS
+Fecha Cantidad TD TR TEA
+14/06/2017
+22/06/2017
+28/06/2017
+05/07/2017
+B. MESA DE DINERO
+1. OFERTA DE VALORES DEL: vie 7/7/2017 Al mar 11/7/2017
+No existe oferta
+2. OFERTA DE REPORTOS DEL: jue 6/7/2017 Al mié 12/7/2017
+Moneda Tasa Premio Base Tasa Premio Base Actual Plazo Monto Máximo Disponible Tasa de
+Anterior Base Mesa a) Máximo Semanal Diario Valoración b)
+MN 2,50% 2,50% 3,00% 15 3.000.000.000 600.000.000 7,50 %
+ME 4,00% 4,00% 4,50% 15 25.000.000 5.000.000 12,50%
+Nota. Consultar saldos disponibles en mesa de dinero.
+a) ó 50 puntos sobre la tasa máxima adjudicada en la subasta
+b) Tasa utilizada para determinar el Valor de Ida en una operación de reporto. Para MN-UFV la tasa es 5,50%
+3. OPERACIONES DE REPORTO VIGENTES AL: jue 6/7/2017
+MONEDA NACIONAL MONEDA EXTRANJERA
+Fecha Reporto Monto Plazo T.Premio TEA Fecha Venc.
+26/06/2017 46.845.938,33 14 2,50% 2,53% 10/07/2017 No existen reportos vigentes
+04/07/2017 350.508.157,45 3 2,50% 2,53% 07/07/2017
+05/07/2017 12.361.840,05 8 2,50% 2,53% 13/07/2017
+06/07/2017 92.904.012,15 14 2,50 % 2,53% 20/07/2017
+Total 502.619.947,98
+4. ADJUDICACIONES DE OPERACIONES DE REPORTO DE LAS ULTIMAS 4 SEMANAS
+MONEDA NACIONAL MONEDA EXTRANJERA
+Fecha Monto Plazo Prom. T.P. Base T.P. Prom. TEA
+Del 09/06/2017 al 15/06/2017 304.612.590,23 13 2,50% 2,50% 2,53% No existen adjudicaciones
+Del 16/06/2017 al 22/06/2017 1.244.265.800,71 9 2,50% 2,63% 2,66%
+Del 23/06/2017 al 29/06/2017 626.399.059,68 4 2,50% 2,50% 2,53%
+Del 30/06/2017 al 06/07/2017 850.284.554,38 5 2,50% 2,50% 2,53%
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+Pag 2 de 4
+SEMANA N° 27/2017
+5. CRÉDITOS DE LIQUIDEZ CON GARANTÍA DEL FONDO RAL.
+Semana Anterior Semana Actual
+Moneda Extranjera Moneda Nacional Moneda Extranjera Moneda Nacional
+Tramo1 Tramo 2 Tramo 1 Tramo 2 Tramo 1 Tramo 2 Tramo 1 Tramo 2
+Tasa 5,50 % 6,00 % 4,00% 4,50 % Tasa 5,50% 6,00 % 4,00% 4,50 %
+TEA (7 días) 5,65% 6,18% 4,08% 4,60% TEA (7 días) 5,65% 6,18% 4,08% 4,60%
+6. CONDICIONES DE CANCELACIÓN DE VALORES
+a. El precio de compra anticipada para valores públicos TGN en ME, se calcula utilizando como tasa de referencia la tasa del segundo tramo de créditos de liquidez con garantía del Fondo RAL ME más 500 puntos básicos.
+b. Los valores públicos colocados por el BCB con fines de regulación monetaria, serán redimidos anticipadamente sin castigo, es decir a precio de curva.
+c. El precio de compra anticipada para valores públicos TGN en MN UFV, se calcula utilizando como tasa de referencia la tasa del segundo tramo de créditos de liquidez con garantía del Fondo RAL en MN más 200 puntos
+básicos.
+d. El precio de compra anticipada para valores públicos TGN en MN, se calcula utilizando como tasa de referencia la tasa del segundo tramo de créditos de liquidez con garantía del Fondo RAL MN más 400 puntos básicos.
+C. SUBASTA - SEMANA N° 28/2017 DE FECHA: mié 12/7/2017
+1. OFERTA DE VALORES PÚBLICOS.
+Periodo de
+Tipo Emisor Cierre Protección (días) Moneda Plazo (días) Modalidad Valor Nominal
+LB BCB 09:10 - MN 91 Competitiva 100.000.000
+LR BCB 09:20 91 MN 182 Competitiva 100.000.000
+LR BCB 09:30 91 MN 273 Competitiva 200.000.000
+LR BCB 09:40 91 MN 364 Competitiva 100.000.000
+BT 3,2% TGN 09:10 - MN 3640 Competitiva 15.000.000
+BT 3,6% TGN 09:20 - MN 5460 Competitiva 15.000.000
+BT 3,8% TGN 09:30 - MN 7280 Competitiva 25.000.000
+BT 4% TGN 09:40 - MN 10920 Competitiva 30.000.000
+BT 4,1% TGN 09:50 - MN 18200 Competitiva 10.000.000
+BT 4,3% TGN 10:00 - MN 36400 Competitiva 5.000.000
+2. VENCIMIENTOS SEMANALES DE VALORES EN VALOR NOMINAL (en millones)
+Vencimientos al vie 7/7/2017 vie 14/7/2017 vie 21/7/2017 vie 28/7/2017 vie 4/8/2017
+MN 194 207 166 17 223
+3. VALORES EMITIDOS POR INTERMEDIO DEL BCB (en millones)
+SALDO COLOCACION-V.D. CANCELACIONES-ANT. V.D. SALDO SUBASTA VENCIMIENTOS SALDO
+Al: vie/30/06/2017 Del: sáb/01/07/2017 Del: sáb/01/07/2017 Al: jue/06/07/2017 Del: mié/05/07/2017 Del: vie/07/07/2017 Al: Vie /07/07/2017
+Al: jue/06/07/2017 Al: jue/06/07/2017
+Moneda Nacional
+BCB 4.927 16 4 4.939 0 194 4.746
+TGN 12.645 0 0 12.645 0 0 12.645
+Total: 17.572 16 4 17.584 0 194 17.390
+Moneda Extranjera
+BCB 0 0 0 0 0 0 0
+TGN 0 0 0 0 0 0 0
+Total: 0 0
+0 0 0 0 0
+Unidad de Fomento a la Vivienda
+BCB 0 0 0 0 0 0 0
+TGN 104 0 0 104 0 0 104
+Total: 104 0
+0 0 104 0 104
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL Pag 3 de 4
+SEMANA N° 27/2017
+D. OTRAS EMISIONES.
+1. EMISIÓN DE BONOS DEL TESORO (BTs) (en millones) a)
+C P la iz v a e r d ra e E F m e d i c s e h i ó a n F V e d e c n e h c a . ( P a l ñ a o z s o ) S U al F d V o Sa M ld N o M S V a D ld O o L Sa M ld E o To M t E al N ( o V M m a il l i e o n s r a ) l TRN Cu P p a o g n o es Tenedor
+TGN-V1J-02 01/10/2002 14/07/2017 15 11,0 11,0 500 8,00 % Anual AFP
+TGN-V1K-02 01/11/2002 14/08/2017 15 11,5 11,5 500 8,00 % Anual AFP
+TGN-V1L-02 02/12/2002 14/09/2017 15 10,0 10,0 500 8,00 % Anual AFP
+Emisión: 2002 32,5 32,5
+TGN-U1A-03 02/01/2003 15/10/2017 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1C-03 03/02/2003 16/11/2017 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1E-03 05/03/2003 16/12/2017 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1G-03 01/04/2003 12/01/2018 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1I-03 02/05/2003 12/02/2018 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1K-03 02/06/2003 15/03/2018 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1M-03 01/07/2003 13/04/2018 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1O-03 01/08/2003 14/05/2018 15 45,0 14,5 5.000 5,00 % Anual AFP
+TGN-U1Q-03 01/09/2003 14/06/2018 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1S-03 01/10/2003 14/07/2018 15 45,0 14,5 5.000 5,00 % Anual AFP
+TGN-U1U-03 04/11/2003 17/08/2018 15 45,0 14,5 5.000 5,00 % Anual AFP
+TGN-U1W-03 01/12/2003 13/09/2018 15 50,0 16,1 5.000 5,00 % Anual AFP
+Emisión: 2003 585,0 188,2
+TGN-U1A-04 02/01/2004 15/10/2018 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1C-04 02/02/2004 15/11/2018 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1E-04 01/03/2004 13/12/2018 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1G-04 01/04/2004 13/01/2019 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1I-04 03/05/2004 14/02/2019 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1K-04 01/06/2004 15/03/2019 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1M-04 01/07/2004 14/04/2019 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1O-04 02/08/2004 16/05/2019 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1Q-04 01/09/2004 15/06/2019 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1S-04 01/10/2004 15/07/2019 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1U-04 01/11/2004 15/08/2019 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1W-04 01/12/2004 14/09/2019 15 50,0 16,1 5.000 5,00 % Anual AFP
+Emisión: 2004 600,0 193,1
+TGN-U1A-05 03/01/2005 17/10/2019 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1C-05 01/02/2005 15/11/2019 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1E-05 01/03/2005 13/12/2019 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1G-05 01/04/2005 13/01/2020 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1I-05 03/05/2005 14/02/2020 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1K-05 01/06/2005 14/03/2020 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1M-05 01/07/2005 13/04/2020 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1O-05 01/08/2005 14/05/2020 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1Q-05 01/09/2005 14/06/2020 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1S-05 03/10/2005 16/07/2020 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1U-05 01/11/2005 14/08/2020 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1W-05 01/12/2005 13/09/2020 15 50,0 16,1 5.000 5,00 % Anual AFP
+Emisión: 2005 600,0 193,1
+TGN-U1A-06 03/01/2006 16/10/2020 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1C-06 01/02/2006 14/11/2020 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1E-06 01/03/2006 12/12/2020 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1G-06 03/04/2006 14/01/2021 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1I-06 02/05/2006 12/02/2021 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1K-06 01/06/2006 14/03/2021 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1M-06 03/07/2006 15/04/2021 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1O-06 01/08/2006 14/05/2021 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1Q-06 01/09/2006 14/06/2021 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1S-06 02/10/2006 15/07/2021 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1U-06 01/11/2006 14/08/2021 15 50,0 16,1 5.000 5,00 % Anual AFP
+TGN-U1W-06 01/12/2006 13/09/2021 15 45,0 14,5 5.000 5,00 % Anual AFP
+Emisión: 2006 595,0 191,4
+TGN-U1A-07 02/01/2007 15/10/2021 15 75,0 24,1 5.000 4,00 % Anual AFP
+TGN-U1B-07 01/02/2007 14/11/2021 15 75,0 24,1 5.000 4,00 % Anual AFP
+TGN-U1C-07 01/03/2007 12/12/2021 15 75,0 24,1 5.000 4,00 % Anual AFP
+TGN-U1D-07 02/04/2007 13/01/2022 15 75,0 24,1 5.000 4,00 % Anual AFP
+TGN-U1E-07 02/05/2007 12/02/2022 15 80,0 25,7 5.000 4,00 % Anual AFP
+TGN-U1F-07 01/06/2007 14/03/2022 15 75,0 24,1 5.000 4,00 % Anual AFP
+TGN-U1G-07 02/07/2007 14/04/2022 15 75,0 24,1 5.000 4,00 % Anual AFP
+TGN-U1H-07 01/08/2007 14/05/2022 15 80,0 25,7 5.000 4,00 % Anual AFP
+D. OTRAS EMISIONES.
+1. EMISIÓN DE BONOS DEL TESORO (BTs) (en millones) a)
+C P la iz v a e r d ra e E F m e d i c s e h i ó a n F V e d e c n e h c a . ( P a l ñ a o z s o ) S U al F d V o Sa M ld N o M S V a D ld O o L Sa M ld E o To M t E al N ( o V M m a il l i e o n s r a ) l TRN Cu P p a o g n o es Tenedor
+Emisión: 2007 610,0 196,3
+TOTAL 2.990,0 32,5 994,5
+a) Esta información es elaborada en función a datos suministrados por el Tesoro General de la Nación
+2. NOTAS DE CRÉDITO FISCAL ENDOSABLES.
+Sub Total: 197.692.476,57*
+3. NOTAS DE CRÉDITO FISCAL NO ENDOSABLES.
+Sub Total: 518.201.591,57*
+Total : 715.894.068,14
+* Información de saldos en MN al 04/07/2017
+E. OPERACIONES DE REPORTO EN EL RUEDO DE LA BOLSA BOLIVANA DE VALORES - Semana del 30/06/2017 al 06/07/2017
+Valores Monto negociado (en
+dólares americanos)
+Bonos Bancarios Bursátiles 5.556.044,44
+Bonos del Banco Central de Bolivia -
+Bonos de Largo Plazo 8.678.237,91
+Bonos del Tesoro 5 .633.053,11
+Cupones de Bonos -
+Depósitos a Plazo Fijo 115.966.456,79
+Letras del Banco Central de Bolivia -
+Letras BCB Prepagables -
+Pagarés Bursátiles -
+Valores de Contenido Crediticio 1.397.158,63
+Total 1 37.230.950,88
+Fuente: BBV
+F. UNIDAD DE FOMENTO A LA VIVIENDA (UFV)
+07/07/2017 08/07/2017 09/07/2017 10/07/2017 11/07/2017 12/07/2017 13/07/2017 14/07/2017
+UFV 2,20730 2,20737 2,20744 2,20751 n.d. n.d. n.d. n.d.
+Fuente: BCB

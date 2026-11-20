@@ -1,0 +1,33 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+26/7/2006
+RESULTADO DE SUBASTA BONOS DEL TESORO 30 / 2006 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV
+Monto Ofertado 20.000 Plazo 1456 días 5,3110% 5,3110%
+5,3110%
+Serie BTUC2080630 TRN 5,50%
+3.130 C 100,6830 5,3110% -0,1689% -0,1682% 3.130
+* 3.130 100,6830 5,3110% -0,1689% -0,1682% 3.130
+Monto Ofertado 25.000 Plazo 2184 días 5,9507% 5,9521%
+5,9521%
+Serie BTUC3120630 TRN 5,80%
+11.000 C 99,2400 5,9507% 0,1253% 0,1258% 11.000
+5.000 C 99,2180 5,9551% 0,1289% 0,1295% 5.000
+* 16.000 99,2331 5,9521% 0,1264% 0,1270% 16.000
+Moneda Extranjera
+Monto Ofertado 1.000 Plazo 728 días 5,9995% 5,9995%
+5,9995%
+Serie BTEC1040630 TRN 5,00%
+150 C 98,1240 5,9995% 0,9277% 0,9409% 150
+100 96,2900 7,0002% 1,8346% 1,8871% 0 PI
+* 250 98,1240 5,9995% 0,9277% 0,9409% 150
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

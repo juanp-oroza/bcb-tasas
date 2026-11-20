@@ -1,0 +1,120 @@
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL Pag 1 de 5
+SEMANA N° 39/2022
+A. SUBASTA DEL: mié 28/9/2022
+1. ADJUDICACIÓN DE VALORES.
+Tipo Emisor Plazo (días) Posturas
+LBMND BCB 28 2
+a) TR promedio ponderado por el monto adjudicado
+2. TASA MÁXIMA ADJUDICADA EN SUBASTA
+Tipo Emisor Plazo (días) TR TD TEA
+LBMND BCB 28 0,0500% 0,0500% 0,0500%
+3. ADJUDICACIONES DE LETRAS MN A 91 DÍAS
+Fecha Cantidad TD TR TEA
+7/9/2022
+14/9/2022
+21/9/2022
+28/9/2022
+B. MESA DE DINERO
+1. OFERTA DE VALORES DEL: vie 30/9/2022 Al mar 4/10/2022
+Plazo Periodo de Protección
+Tipo Moneda Emisor (Días) (Días) Cantidad TD TR
+LB MN BCB 28 10.000 0,0500% 0,0500%
+LB MN BCB 63 10.000 0,1000% 0,1000%
+LB MN BCB 91 10.000 0,1300% 0,1300%
+LB MN BCB 182 10.000 0,1700% 0,1700%
+LR MN BCB 273 91 10.000 0,2000% 0,2000%
+2. OFERTA DE REPORTOS DEL: jue 29/9/2022 Al mié 5/10/2022
+Moneda Tasa Premio Base Tasa Premio Base Actual Plazo Monto Máximo Disponible Tasa de
+Anterior Base Mesa a) Máximo Semanal Diario Valoración b)
+MN 6,00% 6,00% 6,50% 60 1.250.000.000 250.000.000 11.00 %
+ME 6,50% 6,50% 7,00% 15 25.000.000 5.000.000 15.00 %
+Nota. Consultar saldos disponibles en mesa de dinero.
+a) ó 50 puntos sobre la tasa máxima adjudicada en la subasta
+b)Tasa utilizada para determinar el Valor de Ida en una operación de reporto. Para MN con valores emisores privados: DPF AAA 12,50% , DPF AA1 13,00%,DPF AA2 13,70%, DPFAA3 14,60% y DPF A1
+15,70%. Para MN-UFV la tasa es 9,00%
+3. OPERACIONES DE REPORTO VIGENTES AL: jue 29/9/2022
+No existen reportos vigentes
+4. ADJUDICACIONES DE OPERACIONES DE REPORTO DE LAS ULTIMAS 4 SEMANAS
+No existen adjudicaciones
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL Pag 2 de 5
+SEMANA N° 39/2022
+5. CRÉDITOS DE LIQUIDEZ CON GARANTÍA DEL FONDO RAL.
+Semana Anterior Semana Actual
+Moneda Extranjera Moneda Nacional Moneda Extranjera Moneda Nacional
+Tramo1 Tramo 2 Tramo 1 Tramo 2 Tramo 1 Tramo 2 Tramo 1 Tramo 2
+Tasa 8,50% 9,00% 8,00% 8,50 % Tasa 8,50% 9,00% 8,00% 8,50 %
+TEA (7 días) 8,86% 9,41% 8,32% 8,86% TEA (7 días) 8,86% 9,41% 8,32% 8,86%
+6. CONDICIONES DE CANCELACIÓN DE VALORES
+Los valores públicos colocados por el BCB con fines de regulación monetaria, serán redimidos anticipadamente sin castigo, es decir a precio de
+curva.
+C. SUBASTA - SEMANA N° 40/2022 DE FECHA: mié 5/10/2022
+1. OFERTA DE VALORES PÚBLICOS.
+Periodo de
+Tipo Emisor Cierre Protección (días) Moneda Plazo (días) Modalidad Valor Nominal
+LB BCB 09:10 MN 28 Competitiva 10.000.000
+LB BCB 09:20 MN 63 Competitiva 10.000.000
+LB BCB 09:30 M 91 Competitiva 10.000.000
+LB BCB 09:40 MN 182 Competitiva 10.000.000
+LR BCB 09:50 91 MN 273 Competitiva 10.000.000
+BT 4,8% TGN 09:30 MN 7.280 Competitiva 200.000.000
+BT 5% TGN 09:40 MN 10.920 Competitiva 200.000.000
+BT 5,1% TGN 09:50 MN 18.200 Competitiva 200.000.000
+2. VENCIMIENTOS SEMANALES DE VALORES EN VALOR NOMINAL (en millones)
+Vencimientos al vie 30/9/2022 vie 7/10/2022 vie 14/10/2022 vie 21/10/2022 vie 28/10/2022
+MN 19 14 26 16 30
+3. VALORES EMITIDOS POR INTERMEDIO DEL BCB (en millones)
+SALDO COLOCACION-V.D. CANCELACIONES-ANT.V.D. SALDO SUBASTA VENCIMIENTOS SALDO
+Al: vie/23/09/2022 Del: sáb/24/09/2022 Del: sáb/24/09/2022 Al: jue/29/09/2022 Del: mié/28/09/2022 Del: vie/30/09/2022 Al:vie/30/09/2022
+Al: jue/29/09/2022 Al: jue/29/09/2022
+Moneda Nacional
+BCB 404 3 1 406 3,5 19 390
+TGN 42.338 0 0 42.338 0 0 42.338
+1 42.744 3,5 19 42.728
+Total: 42.742 3
+Moneda Extranjera
+BCB 0 0 0 0 0 0 0
+TGN 0 0 0 0 0 0 0
+0
+Total: 0 0 0 0 0 0
+Unidad de Fomento a la Vivienda
+BCB 0 0 0 0 0 0 0
+TGN 0 0 0 0 0 0 0
+0
+Total: 0 0 0 0 0 0
+1. Incluye Venta Directa (BCB)
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL Pag 4 de 5
+SEMANA N° 39/2022
+D. OTRAS EMISIONES.
+1. NOTAS DE CRÉDITO FISCAL ENDOSABLES.
+Sub Total: 2.952.576.372,51*
+2. NOTAS DE CRÉDITO FISCAL NO ENDOSABLES.
+Sub Total: 1.214.022.622,46*
+Total : 4.166.598.994,97
+* Información de saldos en MN al 28/09/2022
+Pag 5 de 5
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 39/2022
+E. OPERACIONES DE REPORTO EN LA BOLSA BOLIVANA DE VALORES - Semana del 23/09/2022 al 29/09/2022
+Monto
+negociado
+Valores
+(en dólares
+americanos)
+Bonos Bancarios Bursátiles 5.516.817,55
+Bonos del Banco Central de Bolivia 0,00
+Bonos de Largo Plazo 2.900.282,89
+Bonos Municipales 0,00
+Bonos del Tesoro 10.420.411,92
+Cupones de Bonos 10.881.518,69
+Letras del Tesoro 0,00
+Depósitos a Plazo Fijo 202.161.724,29
+Letras del Banco Central de Bolivia 0,00
+Letras BCB Prepagables 0,00
+Pagarés Bursátiles 0,00
+Valores de Contenido Crediticio 1.070.724,50
+Total 232.951.479,84
+Fuente: BBV
+F. UNIDAD DE FOMENTO A LA VIVIENDA (UFV)
+30/9/2022 1/10/2022 2/10/2022 3/10/2022 4/10/2022 5/10/2022 6/10/2022 7/10/2022
+UFV
+2,39446 2,39456 2,39466 2,39476 2,39486 2,39496 2,39506 2,39516

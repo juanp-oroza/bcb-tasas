@@ -1,0 +1,124 @@
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL Pag 1 de 5
+SEMANA N° 19/2023
+A. SUBASTA DEL: mié 10/5/2023
+1. ADJUDICACIÓN DE VALORES.
+Tipo Emisor Plazo (días) Posturas
+LRMND BCB 364 3
+2. TASA MÁXIMA ADJUDICADA EN SUBASTA
+Tipo Emisor Plazo (días) TR
+LRMND BCB 364 5,9000%
+3. ADJUDICACIONES DE LETRAS MN A 91 DÍAS
+Fecha Cantidad TD TR TEA
+19/4/2023
+26/4/2023
+3/5/2023
+10/5/2023
+B. MESA DE DINERO
+1. OFERTA DE VALORES DEL: vie 12/5/2023 Al mar 16/5/2023
+No existe oferta
+2. OFERTA DE REPORTOS DEL: jue 11/5/2023 Al mié 17/5/2023
+Moneda Tasa Premio Base Tasa Premio Base Actual Plazo Monto Máximo Disponible Tasa de
+Anterior Base Mesa a) Máximo Semanal Diario Valoración b)
+MN 5,00% 5,00% 5,50% 60 5.000.000.000 1.000.000.000 10,00%
+ME 6,00% 6,00% 6,50% 15 10.000.000 2.000.000 14,50%
+Nota. Consultar saldos disponibles en mesa de dinero.
+a) ó 50 puntos sobre la tasa máxima adjudicada en la subasta
+b)Tasa utilizada para determinar el Valor de Ida en una operación de reporto. Para MN con valores emisores privados: DPF AAA 11:50%, DPF AA1 12,00%,DPF AA2 12,70%,
+DPFAA3 13,60% y DPF A1 14,70%.
+Pag 2 de 5
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 19/2023
+3. OPERACIONES DE REPORTO VIGENTES AL : jue 11/05/2023
+MONEDA NACIONAL
+3818500
+Plazo Prom.
+Monto En Bs T.Premio %
+En Días
+1.924.342.793,85 56 5,37
+MONEDA EXTRANJERA
+No existen reportos vigentes
+4. ADJUDICACIONES DE OPERACIONES DE REPORTO DE LAS ULTIMAS 4 SEMANAS
+MONEDA NACIONAL
+Fecha Monto Plazo Prom T.P. base T.P. Prom.
+Del 14/04/2023 al 20/04/2024 58.526.711,56 49 5,50% 5,50%
+Del 21/04/2023 al 27/04/2023 1.341.234.165,28 40 5,00% 5,25%
+Del 28/04/2023 al 04/05/2023 52.908.849,71 52 5,00% 5,00%
+Del 05/05/2023 al 11/05/2023 479.134.073,84 58 5,00% 5,00%
+Pag 3 de 5
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 19/2023
+5. CRÉDITOS DE LIQUIDEZ CON GARANTÍA DEL FONDO RAL.
+Semana Anterior Semana Actual
+Moneda Extranjera Moneda Nacional Moneda Extranjera Moneda Nacional
+Tramo1 Tramo 2 Tramo 1 Tramo 2 Tramo 1 Tramo 2 Tramo 1 Tramo 2
+Tasa 8,00% 8,50% 7,00% 7,50 % Tasa 8,00% 8,50% 7,00% 7,50 %
+TEA (7 días) 8,32% 8,86% 7,25% 7,78% TEA (7 días) 8,32% 8,86% 7,25% 7,78%
+6. CONDICIONES DE CANCELACIÓN DE VALORES
+Los valores públicos colocados por el BCB con fines de regulación monetaria, serán redimidos anticipadamente sin castigo, es decir a precio de
+curva.
+C. SUBASTA - SEMANA N° 20/2023 DE FECHA: mié 17/5/2023
+1. OFERTA DE VALORES PÚBLICOS.
+Periodo de
+Tipo Emisor Cierre Protección (días) Moneda Plazo (días) Modalidad Valor Nominal
+LB BCB 09:10 MN 28 Competitiva 5.000.000
+LB BCB 09:20 MN 63 Competitiva 5.000.000
+LB BCB 09:30 MN 91 Competitiva 5.000.000
+LB BCB 09:40 MN 182 Competitiva 5.000.000
+LR BCB 09:50 91 MN 273 Competitiva 10.000.000
+LR BCB 10:00 91 MN 364 Competitiva 10.000.000
+BR 0,6% BCB 09:10 91 MN-UFV 546 Competitiva 10.000.000
+BR 1% BCB 09:20 91 MN-UFV 728 Competitiva 20.000.000
+BT 4,8% TGN 09:30 MN 7.280 Competitiva 200.000.000
+BT 5% TGN 09:40 MN 10.920 Competitiva 250.000.000
+BT 5,1% TGN 09:50 MN 18.200 Competitiva 250.000.000
+2. VENCIMIENTOS SEMANALES DE VALORES EN VALOR NOMINAL (en millones)
+Vencimientos al vie 12/5/2023 vie 19/5/2023 vie 26/5/2023 vie 2/6/2023 vie 9/6/2023
+ME 0 0 0 0 0
+MN 1 0 1 0 2
+3. VALORES EMITIDOS POR INTERMEDIO DEL BCB (en millones)
+SALDO COLOCACION-V.D. CANCELACIONES-ANT.V.D. SALDO SUBASTA VENCIMIENTOS SALDO
+Al: vie/05/05/2023 Del: sáb/06/05/2023 Del: sáb/06/05/2023 Al: jue/11/05/2023 Del: mié/10/05/2023 Del: vie/12/05/2023 Al:vie/12/05/2023
+Al: jue/11/05/2023 Al: jue/11/05/2023
+Moneda Nacional
+BCB 1.109,04 2,82 1,25 1.110,61 7,00 1,13 1.116,48
+TGN 44.237,56 0,00 0,00 44.237,56 0,00 0,00 44.237,56
+7,00
+Total: 45.346,60 2,82 1,25 45.348,17 1,13 45.354,03
+Moneda Extranjera
+BCB 0,10 0,00 0,00 0,10 0,00 0,00 0,10
+TGN 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+0,00
+Total: 0,10 0,00 0,00 0,10 0,00 0,10
+Unidad de Fomento a la Vivienda
+BCB 215,60 0,00 0,00 215,60 0,00 0,00 215,60
+TGN 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+0,00
+Total: 215,60 0,00 0,00 215,60 0,00 215,60
+1. Incluye Venta Directa (BCB)
+Pag 5 de 5
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 19/2023
+E. OPERACIONES DE REPORTO EN LA BOLSA BOLIVANA DE VALORES - Semana del 05/05/2023 al 11/05/2023
+Monto
+negociado
+Valores
+(en dólares
+americanos)
+Bonos Bancarios Bursátiles 1.981.248,72
+Bonos del Banco Central de Bolivia 0,00
+Bonos de Largo Plazo 455.594,61
+Bonos Municipales 0,00
+Bonos del Tesoro 0,00
+Cupones de Bonos 1.639.534,84
+Letras del Tesoro 0,00
+Depósitos a Plazo Fijo 90.411.207,35
+Letras del Banco Central de Bolivia 0,00
+Letras BCB Prepagables 276.967,93
+Pagarés Bursátiles 0,00
+Valores de Contenido Crediticio 353.201,65
+Total 95.117.755,10
+Fuente: BBV
+F. UNIDAD DE FOMENTO A LA VIVIENDA (UFV)
+12/5/2023 13/5/2023 14/5/2023 15/5/2023 16/5/2023 17/5/2023 18/5/2023 19/5/2023
+UFV
+2,43395 2,43412 2,43429 2,43446 2,43463 2,43480 2,43497 2,43514

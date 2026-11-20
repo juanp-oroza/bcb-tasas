@@ -1,0 +1,238 @@
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 2/2026
+I. BANCO CENTRAL DE BOLIVIA (BCB)
+A. SUBASTA
+1. ADJUDICACIÓN DE VALORES DE LA SUBASTA DE FECHA 7/1/2026
+Periodo de
+Valor Emisor Plazo 1) Cantidad 3) TR (%) TD (%) TEA (%)
+Protección 2)
+LB-MN BCB 91 - 200.000 7,0000 6,8800 7,1900
+LB-MN BCB 182 - 100.000 8,8475 8,4700 9,0400
+LR-MN BCB 273 91 10.000 9,3000 8,6900 9,4000
+LR-MN BCB 364 91 248.603 9,9009 9,0000 9,9000
+1) En días.
+2)Elperiododeprotecciónsecontabilizaapartirdelafechadeemisióndelosvaloresrescatables.Cuandolacolocacióndeestosvaloresserealiceendíasposteriores
+a la fecha de emisión, a través de Mesa de Dinero, el periodo de protección se ajustará según el plazo restante que corresponda.
+3) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+2. TASA MÁXIMA ADJUDICADA EN SUBASTA
+Valor Emisor Plazo 1) TR (%) TD (%) TEA (%)
+LB-MN BCB 91 7,0000 6,8800 7,1900
+LB-MN BCB 182 8,8500 8,4700 9,0400
+LR-MN BCB 273 9,3000 8,6900 9,4000
+LR-MN BCB 364 9,9700 9,0600 9,9600
+1) En días.
+3. ADJUDICACIONES DE LETRAS A 91 DÍAS
+Fecha Cantidad 3) TR (%) TD (%) TEA (%)
+17/12/2025 11.176 7,0000 6,8800 7,1900
+24/12/2025 186.200 7,0000 6,8800 7,1800
+31/12/2025 - - - -
+07/01/2026 200.000 7,0000 6,8800 7,1900
+4. OFERTA PARA LA SUBASTA DE FECHA 14/01/2026
+Apertura de la Subasta Hrs. 9:00 a.m.
+Periodo de
+Valor Emisor Cierre Moneda Plazo 1) Modalidad Cantidad 3)
+Protección 2)
+LB-MN BCB 09:10 - MN 91 Competitiva 200.000
+LB-MN BCB 09:20 - MN 182 Competitiva 350.000
+LR-MN BCB 09:30 91 MN 273 Competitiva 450.000
+LR-MN BCB 09:40 91 MN 364 Competitiva 1.000.000
+1) En días.
+2)Elperiododeprotecciónsecontabilizaapartirdelafechadeemisióndelosvaloresrescatables.Cuandolacolocacióndeestosvaloresserealiceendíasposteriores
+a la fecha de emisión, a través de Mesa de Dinero, el periodo de protección se ajustará según el plazo restante que corresponda.
+3) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+1 de 6
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 2/2026
+I. BANCO CENTRAL DE BOLIVIA (BCB)
+B. MESA DE DINERO
+1. COLOCACIONES DE VALORES DE LA SEMANA N° 1/2026 (del 5/1/2026 al 6/1/2026)
+Periodo de
+Valor Emisor Plazo 1) Cantidad 3) TR (%)
+Protección 2)
+LB-MN BCB 93 0 200.000 7,1000
+LB-MN BCB 184 0 350.000 8,8000
+LR-MN BCB 275 91 305.348 9,2500
+LR-MN BCB 366 91 415.381 9,8500
+1) En días.
+2)Elperiododeprotecciónsecontabilizaapartirdelafechadeemisióndelosvaloresrescatables.Cuandolacolocacióndeestosvaloresserealiceendíasposteriores
+a la fecha de emisión, a través de Mesa de Dinero, el periodo de protección se ajustará según el plazo restante que corresponda.
+3) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+2. OFERTA DE VALORES PARA LA SEMANA N° 2/2026 (del 9/1/2026 al 13/1/2026)
+Periodo de
+Valor Emisor Plazo 1) Cantidad 3) TR (%)
+Protección 2)
+LB-MN BCB 91 - 200.000 7,0000
+LB-MN BCB 182 - 350.000 8,8475
+LR-MN BCB 273 91 450.000 9,3000
+LR-MN BCB 364 91 1.000.000 9,9009
+1) En días.
+2)Elperiododeprotecciónsecontabilizaapartirdelafechadeemisióndelosvaloresrescatables.Cuandolacolocacióndeestosvaloresserealiceendíasposteriores
+a la fecha de emisión, a través de Mesa de Dinero, el periodo de protección se ajustará según el plazo restante que corresponda.
+3) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+3. OPERACIONES DE REPORTO CON EL BCB DE LAS ÚLTIMAS 4 SEMANAS
+Fechas Monto Plazo Prom. Tasa Prom. (%)
+(Días)
+Del 11/12/2025 al 17/12/2025 17.390.000 15 8,7500
+Del 18/12/2025 al 24/12/2025 6.105.000 6 9,2500
+Del 29/12/2025 al 31/12/2025 15.467.000 15 9,7500
+Del 5/1/2026 al 7/1/2026 34.872.000 13 9,7500
+4. SALDOS VIGENTES DE OPERACIONES DE REPORTO CON EL BCB
+4.1. REPORTOS REGULARES
+Fecha Monto Plazo Prom. Tasa Prom. (%)
+(Días)
+Al: 6/1/2026 26.975.000 15 9,7500
+4.2. REPORTOS EXCEPCIONALES1
+Fecha Monto Plazo Prom. Tasa Prom. (%)
+(Días)
+Al: 6/1/2026 98.930.000 90 5,2500
+1) Vigencia del 02/10/2025 hasta 26/11/2025.
+2 de 6
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 2/2026
+I. BANCO CENTRAL DE BOLIVIA (BCB)
+B. MESA DE DINERO
+5. OFERTA DE REPORTOS (del 8/1/2026 al 14/1/2026)
+Moneda Tasa Premio Tasa Mesa 1) Plazo Máximo Monto
+Base (%) (Días) Diario
+MN 10,2500 10,7500 15 250.000.000
+1) ó 50 puntos sobre la tasa máxima adjudicada en la subasta.
+6. TASAS DE VALORACIÓN EN OPERACIONES DE REPORTO CON EL BCB
+Instrumentos Aceptados Calificación Recorte Tasa de
+(Haircut %) Valoración (%)
+AAA 3,25 13,50
+AA1 3,50 13,75
+AA2 3,75 14,00
+Bonos Verdes, Sociales y/o Sostenibles
+AA3 4,00 14,25
+A1 4,25 14,50
+A2 4,50 14,75
+Valores-BCB (MN, UFV y MVDOL) AAA 1,50 11,75
+Valores-TGN (MN, UFV y MVDOL) AAA 5,00 15,25
+AAA 7,00 17,25
+AA1 8,00 18,25
+AA2 8,30 18,55
+Depósitos a Plazo Fijo
+AA3 9,00 19,25
+A1 9,70 19,95
+A2 10,30 20,55
+7. CRÉDITOS DE LIQUIDEZ CON GARANTÍA DEL FONDO RAL
+Semana Actual: 08/01/2026
+Moneda Nacional Moneda Extranjera
+Tramo 1 (%) Tramo 2 (%) Tramo 1 (%) Tramo 2 (%)
+Tasa 10,4500 10,7500 8,0000 8,5000
+TEA (7 dias) 11,0000 11,3400 8,3200 8,8600
+8. CONDICIONES DE REDENCIÓN ANTICIPADA DE VALORES DEL BCB
+LosvalorespúblicoscolocadosporelBCBconfinesderegulaciónmonetariahastalasemana18/2024,podranserredimidosanticipadamentesincastigo,esdecir,a
+preciodecurva.Apartirdelasemana19/2024,losvalorescolocadosporelBCBnopodránserredimidosanticipadamentepordecisióndelinversionista,segúnlo
+establecido en el Comunicado Nro. 04/2024 de 7 de mayo de 2024.
+3 de 6
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 2/2026
+II. TESORO GENERAL DE LA NACIÓN (TGN)
+A. SUBASTA
+1. ADJUDICACIÓN DE VALORES DE LA SUBASTA DE FECHA 7/1/2026
+Periodo de
+Valor Emisor Plazo 1) Cantidad 3) TR (%) TD (%) TEA (%)
+Protección 2)
+No hubo demanda
+2. OFERTA PARA LA SUBASTA DE FECHA 14/01/2026
+Apertura de la Subasta Hrs. 9:00 a.m.
+Periodo de
+Valor Emisor Cierre Moneda Plazo 1) Modalidad Cantidad 3)
+Protección 2)
+BT-MN 7,90% TGN 09:50 - MN 2.912 Competitiva 300.000
+BT-MN 8,00% TGN 10:00 - MN 3.276 Competitiva 300.000
+BT-MN 8,10% TGN 10:10 - MN 3.640 Competitiva 250.000
+BT-MN 8,30% TGN 10:20 - MN 5.460 Competitiva 50.000
+1) En días.
+2) El periodo de protección se contabiliza a partir de la fecha de emisión de los valores rescatables. Cuando la colocación de estos valores se realice en días posteriores a
+la fecha de emisión, a través de Mesa de Dinero, el periodo de protección se ajustará según el plazo restante que corresponda.
+3) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+B. MESA DE DINERO
+1. COLOCACIONES DE VALORES DE LA SEMANA N° 1/2026 (del 5/1/2026 al 6/1/2026)
+Periodo de
+Valor Emisor Plazo 1) Cantidad 3) TR (%)
+Protección 2)
+BT-MN 9,80% TGN 730 - 1.998 9,8000
+BT-MN 10,33% TGN 1.094 - 1.498 10,3300
+1) En días.
+2) El periodo de protección se contabiliza a partir de la fecha de emisión de los valores rescatables. Cuando la colocación de estos valores se realice en días posteriores a
+la fecha de emisión, a través de Mesa de Dinero, el periodo de protección se ajustará según el plazo restante que corresponda.
+3) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+2. OFERTA DE VALORES PARA LA SEMANA N° 2/2026 (del 9/1/2026 al 13/1/2026)
+Periodo de
+Valor Emisor Plazo 1) Cantidad 3) TR (%)
+Protección 2)
+BT-MN 10,15% TGN 728 - 200.000 10,1500
+BT-MN 10,34% TGN 1.092 - 300.000 10,3400
+1) En días.
+2) El periodo de protección se contabiliza a partir de la fecha de emisión de los valores rescatables. Cuando la colocación de estos valores se realice en días posteriores a
+la fecha de emisión, a través de Mesa de Dinero, el periodo de protección se ajustará según el plazo restante que corresponda.
+3) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+4 de 6
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 2/2026
+III. VALORES PUBLICOS EMITIDOS POR INTERMEDIO DEL BCB (en millones)
+A. SALDOS, SUBASTA Y VENCIMIENTOS1
+Saldo al: Saldo al: Saldo al: Subasta Vencimientos
+vie 26/12/2025 vie 2/1/2026 mar 6/1/2026 mié 7/1/2026 vie 9/1/2026
+Moneda Nacional
+BCB 11.440,32 13.238,60 13.234,25 558,60 777,56
+TGN 69.062,83 69.232,66 69.232,66 0,00 0,00
+Total 80.503,16 82.471,26 82.466,91 558,60
+Moneda Extranjera
+BCB 254,14 254,62 254,54 0,00 0,21
+TGN 66,59 66,59 66,59 0,00 0,00
+Total 320,73 321,21 321,13 0,00
+Unidad de Fomento de Vivienda
+BCB 2.198,62 2.095,68 2.095,56 0,00 113,25
+TGN 302,37 207,05 207,05 0,00 15,46
+Total 2.500,99 2.302,73 2.302,61 0,00
+Moneda Nacional con Mantemiento de Valor con Relación al Dólar Estadounidense
+BCB 219,84 219,84 219,84 0,00 0,00
+TGN 250,00 250,00 250,00 0,00 0,00
+Total 469,84 469,84 469,84 0,00
+1) Cifras expresadas a valor nominal.
+B. VENCIMIENTOS SEMANALES DE VALORES BCB Y TGN1
+2026
+Vencimientos
+Sem. 2 Sem. 3 Sem. 4 Sem. 5 Sem. 6
+Moneda Nacional
+BCB 777,56 850,07 616,96 578,56 283,14
+TGN 0,00 0,00 0,00 0,00 0,00
+Moneda Extranjera
+BCB 0,21 0,14 1,57 0,06 0,07
+TGN 0,00 0,00 0,00 0,00 0,00
+Unidad de Fomento de Vivienda
+BCB 113,25 71,12 21,97 56,26 36,30
+TGN 15,46 2,68 48,64 53,23 87,04
+Moneda Nacional con Mantemiento de Valor con Relación al Dólar Estadounidense
+BCB 0,00 0,00 0,00 0,00 0,00
+TGN 0,00 0,00 0,00 0,00 0,00
+1) Cifras expresadas a valor nominal.
+5 de 6
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 2/2026
+III. OTRA INFORMACIÓN
+A. OPERACIONES DE REPORTO EN LA BOLSA BOLIVIANA DE VALORES S.A. (BBV)
+Monto negociado
+(en dólares americanos)
+Instrumentos Sem 52/2025 Sem 1/2026
+Bonos Bancarios Bursátiles 0,00 2.762.999,52
+Bonos del Banco Central de Bolivia 370.382,44 377.194,42
+Bonos de Largo Plazo 707.948,99 1.146.527,50
+Bonos BCB Prepagables 0,00 0,00
+Bonos Verdes, Sociales y/o Sostenibles 0,00 0,00
+Bonos del Tesoro 0,00 84.267,12
+Cupones de Bonos 0,00 0,00
+Letras del Tesoro 1.062.834,71 1.859.421,30
+Depósitos a Plazo Fijo 22.164.250,31 35.543.407,31
+Letras del Banco Central de Bolivia 9.427.361,75 4.968.543,20
+Letras BCB Prepagables 2.045.654,52 1.835.273,54
+Pagarés Bursátiles 445.779,49 1.706.312,20
+Valores de Contenido Crediticio 0,00 0,00
+Total 36.224.212,21 50.283.946,11
+B. UNIDAD DE FOMENTO DE VIVIENDA (UFV)
+09/01/2026 10/01/2026 11/01/2026 12/01/2026 13/01/2026 14/01/2026 15/01/2026 16/01/2026
+3,05966 3,06123 3,06276 3,06429 3,06582 3,06735 3,06888 3,07041
+6 de 6

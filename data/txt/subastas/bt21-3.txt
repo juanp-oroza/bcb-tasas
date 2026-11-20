@@ -1,0 +1,61 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+21/3/2007
+RESULTADO DE SUBASTA BONOS DEL TESORO 12 / 2007 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV
+Monto Ofertado 1.000 Plazo 728 días 3,0522% 3,0522%
+3,0522%
+Serie BTUC1040712 TRN 3,50 %
+1.000 C 100,870 3,0522% -0,4302% -0,4274% 1.000
+1.000 100,850 3,0624% -0,4203% -0,4177% 0 E
+1.000 100,801 3,0874% -0,3961% -0,3937% 0 E
+1.000 100,797 3,0895% -0,3941% -0,3918% 0 E
+1.000 100,700 3,1391% -0,3462% -0,3444% 0 E
+1.000 100,674 3,1524% -0,3333% -0,3316% 0 E
+* 6.000 100,870 3,0522% -0,4302% -0,4274% 1.000
+Monto Ofertado 1.000 Plazo 1456 días 3,7341% 3,7341%
+3,7341%
+Serie BTUC2080712 TRN 4,00 %
+1.000 C 100,988 3,7341% -0,2443% -0,2428% 1.000
+1.000 100,932 3,7490% -0,2304% -0,2291% 0 E
+1.000 100,839 3,7739% -0,2074% -0,2064% 0 E
+1.000 100,781 3,7894% -0,1931% -0,1922% 0 E
+1.000 100,622 3,8321% -0,1538% -0,1532% 0 E
+* 5.000 100,988 3,7341% -0,2443% -0,2428% 1.000
+Monto Ofertado 2.000 Plazo 2184 días 4,4991% 4,4991%
+4,4991%
+Serie BTUC3120712 TRN 4,50 %
+2.000 C 100,005 4,4991% -0,0008% -0,0008% 2.000
+1.000 99,766 4,5446% 0,0386% 0,0386% 0 E
+1.000 99,740 4,5495% 0,0429% 0,0429% 0 E
+1.000 99,583 4,5795% 0,0687% 0,0689% 0 E
+* 5.000 100,005 4,4991% -0,0008% -0,0008% 2.000
+Monto Ofertado 2.000 Plazo 2912 días 5,1895% 5,1895%
+5,1895%
+Serie BTUC4160712 TRN 4,80 %
+2.000 C 97,458 5,1895% 0,3143% 0,3188% 2.000
+1.000 97,038 5,2549% 0,3662% 0,3724% 0 E
+1.000 97,006 5,2599% 0,3701% 0,3765% 0 E
+1.000 96,910 5,2749% 0,3820% 0,3888% 0 E
+* 5.000 97,458 5,1895% 0,3143% 0,3188% 2.000
+Moneda Nacional
+Monto Ofertado 5.000 Plazo 728 días 6,4003% 6,4003%
+6,4003%
+Serie BTNC1040712 TRN 7,00 %
+500 C 101,121 6,4003% -0,5543% -0,5497% 500
+* 500 101,121 6,4003% -0,5543% -0,5497% 500
+Monto Ofertado 10.000 Plazo 2184 días 9,8789% 9,8789%
+9,8789%
+Serie BTNC3120712 TRN 7,80 %
+5.000 C 90,679 9,8789% 1,5364% 1,6259% 5.000
+* 5.000 90,679 9,8789% 1,5364% 1,6259% 5.000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

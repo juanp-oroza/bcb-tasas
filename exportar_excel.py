@@ -38,6 +38,14 @@ TABLAS = [
      "fecha_subasta"),
     ("oferta_subastas.csv", "Oferta subastas",
      "Oferta semanal de valores en subasta publicada en el reporte diario.", "fecha_reporte"),
+    ("estadisticas_mensual.csv", "Estadísticas mensuales",
+     "Información Estadística Semanal del BCB, cierres mensuales desde 1987: base monetaria, emisión, "
+     "agregados M'1-M'3, depósitos, crédito, bolivianización, encaje, RIN, inflación, tipo de cambio. "
+     "Ver la hoja 'Variables' para nombres y unidades.", "fecha"),
+    ("estadisticas_diario.csv", "Estadísticas semanales",
+     "Mismas variables con datos semanales y diarios recientes.", "fecha"),
+    ("estadisticas_variables.csv", "Variables",
+     "Catálogo de las variables de las estadísticas: código, sección, nombre completo y unidad.", "fila_excel"),
     ("macro_diario.csv", "Macro 2010-2016",
      "Emisión monetaria, reservas internacionales, depósitos y excedente/deficiencia de encaje (2010-2016).",
      "fecha"),
@@ -119,7 +127,8 @@ def main() -> None:
         texto = [c for c in ("nota", "periodo_info", "archivo", "fuente") if c in df.columns]
         df = df[[c for c in df.columns if c not in texto] + texto]   # notas al final
         hoja_datos(wb, df, hoja)
-        f = df[col_fecha].dropna() if col_fecha in df.columns else pd.Series(dtype="datetime64[ns]")
+        f = (df[col_fecha].dropna() if col_fecha in df.columns
+             and pd.api.types.is_datetime64_any_dtype(df[col_fecha]) else pd.Series(dtype="datetime64[ns]"))
         valores = [hoja, desc, len(df),
                    f.min().date() if len(f) else None, f.max().date() if len(f) else None]
         for j, v in enumerate(valores, 1):

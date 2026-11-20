@@ -1,0 +1,46 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+4/7/2007
+RESULTADO DE SUBASTA BONOS DEL TESORO 27 / 2007 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV
+Monto Ofertado 30.000 Plazo 728 días 2,7955% 2,8055%
+2,8055%
+Serie BTU01040727 TRN 3,50 %
+20.000 D 101,374 2,7955% -0,6795% -0,6726% 20.000
+15.000 D 101,315 2,8255% -0,6503% -0,6440% 5.000
+15.000 D 101,315 2,8255% -0,6503% -0,6440% 5.000
+15.000 101,300 2,8331% -0,6429% -0,6367% 0 E
+20.000 101,268 2,8493% -0,6270% -0,6212% 0 E
+20.000 101,170 2,8992% -0,5786% -0,5736% 0 E
+1.000 101,000 2,9858% -0,4945% -0,4908% 0 E
+* 106.000 101,354 2,8055% -0,6696% -0,6629% 30.000
+Monto Ofertado 2.000 Plazo 1456 días 3,2239% 3,2392%
+3,2392%
+Serie BTUC2080727 TRN 4,00 %
+1.000 C 102,919 3,2239% -0,7217% -0,7089% 1.000
+1.000 C 102,802 3,2545% -0,6928% -0,6809% 1.000
+1.000 102,707 3,2794% -0,6693% -0,6582% 0 E
+* 3.000 102,861 3,2392% -0,7074% -0,6950% 2.000
+Monto Ofertado 4.000 Plazo 2184 días 3,7189% 3,7240%
+3,7240%
+Serie BTUC3120727 TRN 4,50 %
+2.000 C 104,207 3,7189% -0,6935% -0,6770% 2.000
+4.000 C 104,151 3,7291% -0,6842% -0,6682% 2.000
+* 6.000 104,179 3,7240% -0,6888% -0,6726% 4.000
+Monto Ofertado 2.000 Plazo 2912 días 4,0856% 4,0881%
+4,0881%
+Serie BTUC4160727 TRN 4,80 %
+1.000 C 104,883 4,0856% -0,6037% -0,5877% 1.000
+2.000 C 104,848 4,0906% -0,5993% -0,5836% 1.000
+2.000 104,784 4,0997% -0,5914% -0,5761% 0 E
+* 5.000 104,866 4,0881% -0,6016% -0,5857% 2.000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

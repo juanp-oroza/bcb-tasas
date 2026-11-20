@@ -1,0 +1,142 @@
+Información del 21-10-2014 al 22-10-2014
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us.21-oct-2014 Venta Efectiva $us.22-oct-2014 UFV
+22-oct-2014 6,86 6,96 1.000.000,00 1.000.000,00 1,99814
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+No existe oferta
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN - - - - -
+Total Vigente Bs -
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0,00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 16/10/2014 al 22/10/2014
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible desde 25-07-2014 d) Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 200.000.000 5,50% 5,65% 6,00% 6,18% 15 10,50%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME, para colaterales en UFV es 9,00%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 16/10/2014 al 22/10/2014
+Moneda Saldo Disponible Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 1.000.000.000 5,50% 5,65% 6,00% 6,18% 15
+ME 25.000.000 4,00% 4,08% 4,50% 4,60% 15
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía del Fondo RAL (1)
+Tramos MN TEA a) ME TEA a)
+1er 7,00% 7,25% 5,50% 5,65%
+2do 7,50% 7,78% 6,00% 6,18%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+C. SUBASTA PÚBLICA DE VALORES PÚBLICOS Y SERVICIOS DE DEPÓSITOS BANCARIOS
+i. Subasta Electrónica de Valores Públicos de la semana 43/2014
+miércoles 22/10/14 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo Modalidad Cantidad
+LB-MN BCB 09:10 MN 91 Competitiva 20.000
+LB-MN BCB 09:20 MN 182 Competitiva 50.000
+LB-MN BCB 09:30 MN 273 Competitiva 190.000
+LB-MN BCB 09:40 MN 364 Competitiva 380.000
+BB-MN 2,00% BCB 09:50 MN 728 Competitiva 160.000
+BT-MN 2,50% TGN 09:10 MN 1.456 Competitiva 1.000
+BT-MN 2,80% TGN 09:20 MN 2.184 Competitiva 1.000
+BT-MN 3,00% TGN 09:30 MN 2.912 Competitiva 1.000
+BT-MN 3,20% TGN 09:40 MN 3.640 Competitiva 1.000
+BT-MN 3,60% TGN 09:50 MN 5.460 Competitiva 1.000
+BT-MN 3,80% TGN 10:00 MN 7.280 Competitiva 1.000
+BT-MN 4,00% TGN 10:10 MN 10.920 Competitiva 1.000
+BT-MN 4,10% TGN 10:20 MN 18.200 Competitiva 10.000
+BT-MN 4,50% TGN 10:30 MN 36.400 Competitiva 20.000
+ii.Subasta para Servicio Extendido de Depósitos Bancarios (SED-ME)
+No existe oferta para SED-ME
+iii.Subasta para Servicio Restringido de Depósitos Bancarios (SRD-ME)
+No existe oferta para SRD-ME
+iv. Créditos con cargo al Servicio Extendido de Depósitos (SED-ME)
+No existe oferta para SED-ME
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+15-oct - - - - - - - - - -
+16-oct - - - - - 3,05% 3,10% 3,09% 4 9.000
+17-oct 3,50% 3,50% 3,50% 28 3.500 3,10% 3,10% 3,10% 3 2.000
+20-oct - - - - - 3,10% 3,10% 3,10% 6 3.000
+21-oct - - - - - - - - - -
+B. OPERACIONES INTERBANCARIAS DE OTRAS ENTIDADES (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+15-oct 3,50% 3,50% 3,50% 5 85.000 - - - - -
+16-oct - - - - - 3,05% 3,05% 3,05% 6 3.000
+17-oct 3,30% 3,30% 3,30% 14 35.000 3,00% 3,05% 3,02% 10 3.500
+20-oct 3,65% 3,65% 3,65% 9 140.000 - - - - -
+21-oct 2,90% 3,30% 3,16% 17 18.000 3,00% 3,00% 3,00% 6 1.000
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Banco Los Andes, Banco Solidario, Banco FIE, Banco Fortaleza,Mutuales y FFPs
+III.INDICADORES MACROECONOMICOS (En Millones)
+Fecha al: Emisión Bs (*) Reservas $us (*) Dep. Banc. $us Dep. No Banc. $us
+15-oct 36.712,36 15.414,32 14.194,75 1.085,38
+16-oct 36.653,36 15.461,22 14.225,52 1.085,34
+17-oct 36.579,23 15.430,63 14.197,56 1.084,81
+20-oct 36.644,62 15.425,52 14.174,00 1.081,34
+21-oct 36.741,12 15.492,71 p) n.d n.d
+(
+(
+n
+p)
+.d .
+D
+)
+a
+N
+to
+o
+p
+d
+r
+i
+e
+s
+l
+p
+im
+on
+in
+ib
+a
+l
+r
+e
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+EFECTIVO TITULOS EFECTIVO TITULOS
+Fecha al: MN ME MUFV MN ME MUFV MN ME MUFV MN ME MUFV
+15-oct 3.432,52 39,92 -0,81 -21,93 4,58 -0,01 3.356,86 62,68 -0,84 -4,66 2,42 0,00
+16-oct 3.379,89 35,81 -0,73 -14,89 -4,56 -0,01 3.359,17 59,99 -0,83 -5,68 1,72 0,00
+17-oct 3.663,51 41,06 -0,73 -13,06 2,19 -0,01 3.386,83 58,27 -0,82 -6,35 1,77 0,00
+20-oct 3.301,54 43,63 -0,73 27,21 -1,10 0,02 3.420,27 54,77 -0,80 -4,91 1,62 0,00
+21-oct 3.091,97 50,84 -0,67 -11,55 2,26 0,00 3.091,97 50,84 -0,67 -11,55 2,26 0,00
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 21- E o E ct U -2 U 014 15 A - r o g c t $ -2 ( 0 * 1 ) 4 C 15 h - i o le c t $ -2 0 (* 1 * 4 ) 2 M 1- é o x c t M -2 N 0 ( 1 m 4 ) 21-o L c ib t- o 2 r 014 TIPO DE CAMBIO (e) al 21-octubre-2014
+4 - - 3,04 - 0,156 Argentina 8,489 Japón 106,918
+13 0,01 26,86 - - 0,232 Reino Unido 0,621 México 13,554
+26 0,05 - - - 0,323 Brasil 2,483 Perú 2,902
+36 - 29,00 - - -
+52 - 29,29 - - 0,547 Chile 582,850 Unión Europea 0,7865
+104 - - - - -
+Prime Rate 3,25
+Fed Funds 0,09
+(m) Mercado Secundario (e) Respecto al dólar
+(*) En Argentina, la TR corresponden: a 14,33 y 51 semanas.
+(**) Chile, la TR corresponde a 5 semanas.
+Atentamente.
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

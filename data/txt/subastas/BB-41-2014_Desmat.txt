@@ -1,0 +1,32 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+8/10/2014
+RESULTADO DE SUBASTA BONOS - BCB 41 / 2014 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 180,000 Plazo 728 días / 2 años 3.8584%3.7999%
+3.8584%
+Serie BBN001041441 TRN 2.00 %
+50,000 D 96.528 3.7999% 1.7169% 1.7628% 50,000
+50,000 D 96.434 3.8498% 1.7634% 1.8118% 50,000
+30,000 D 96.340 3.8997% 1.8099% 1.8609% 30,000
+100,000 D 96.338 3.9008% 1.8109% 1.8620% 50,000
+120,000 96.300 3.9210% 1.8297% 1.8819% 0 E
+2,000 96.245 3.9503% 1.8569% 1.9107% 0 E
+150,000 96.160 3.9955% 1.8989% 1.9552% 0 E
+30,000 96.151 4.0003% 1.9034% 1.9599% 0 E
+150,000 95.965 4.0996% 1.9953% 2.0576% 0 E
+70,000 95.890 4.1396% 2.0324% 2.0971% 0 E
+2,000 95.610 4.2896% 2.1709% 2.2448% 0 E
+20,000 95.610 4.2896% 2.1709% 2.2448% 0 E
+10,000 95.610 4.2896% 2.1709% 2.2448% 0 E
+* 784,000 96.418 3.8584% 1.7713% 1.8202% 180,000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV

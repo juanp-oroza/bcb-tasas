@@ -1,0 +1,32 @@
+# Ejecuta los scripts cada día hábil a las 19:00 hora de Bolivia (23:00 UTC)
+# y guarda en el repositorio los datos nuevos.
+name: Tasas BCB diario
+
+on:
+  schedule:
+    - cron: "0 23 * * 1-5"
+  workflow_dispatch: {}   # botón "Run workflow" para ejecutarlo a mano
+
+permissions:
+  contents: write
+
+jobs:
+  registrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python bcb_tasas.py
+      - run: python bcb_oma.py
+      - run: python bcb_estadisticas.py
+      - run: python bcb_semanal.py
+      - name: Guardar datos nuevos
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Datos BCB $(date -u +%F)"
+          git push

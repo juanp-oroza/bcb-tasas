@@ -1,0 +1,62 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+3/10/2007
+RESULTADO DE SUBASTA BONOS DEL TESORO 40 / 2007 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional Indexada a la UFV
+Monto Ofertado 100.000 Plazo 728 días 2,8112% 2,8112%
+2,8112%
+Serie BTU01040740 TRN 3,50%
+5.000 D 101,343 2,8112% -0,6641% -0,6575% 5.000
+500 101,308 2,8290% -0,6468% -0,6406% 0 PI
+* 5.500 101,343 2,8112% -0,6641% -0,6575% 5.000
+Monto Ofertado 80.000 Plazo 1456 días 3,2030% 3,2035%
+3,2035%
+Serie BTU02080740 TRN 4,00%
+18.000 D 102,999 3,2030% -0,7415% -0,7279% 18.000
+20.000 D 102,997 3,2035% -0,7410% -0,7275% 20.000
+7.000 D 102,992 3,2048% -0,7398% -0,7263% 7.000
+* 45.000 102,997 3,2035% -0,7410% -0,7275% 45.000
+Monto Ofertado 2.000 Plazo 2184 días 3,6903% 3,6903%
+3,6903%
+Serie BTUC3120740 TRN 4,50%
+2.000 C 104,365 3,6903% -0,7195% -0,7018% 2.000
+* 2.000 104,365 3,6903% -0,7195% -0,7018% 2.000
+Monto Ofertado 2.000 Plazo 2912 días 4,0199% 4,0199%
+4,0199%
+Serie BTUC4160740 TRN 4,80%
+2.000 C 105,346 4,0199% -0,6609% -0,6418% 2.000
+2.000 105,277 4,0296% -0,6524% -0,6337% 0 E
+2.000 105,138 4,0493% -0,6352% -0,6175% 0 E
+* 6.000 105,346 4,0199% -0,6609% -0,6418% 2.000
+Monto Ofertado 2.000 Plazo 3640 días 4,3470% 4,3470%
+4,3470%
+Serie BTUC5200740 TRN 5,00%
+2.000 C 105,300 4,3470% -0,5242% -0,5095% 2.000
+2.000 105,200 4,3590% -0,5143% -0,5001% 0 E
+* 4.000 105,300 4,3470% -0,5242% -0,5095% 2.000
+Moneda Nacional
+Monto Ofertado 80.000 Plazo 728 días 8,7195% 8,7195%
+8,7195%
+Serie BTN01040740 TRN 7,00%
+1.500 D 96,875 8,7195% 1,5453% 1,5824% 1.500
+* 1.500 96,875 8,7195% 1,5453% 1,5824% 1.500
+Monto Ofertado 30.000 Plazo 2912 días 10,5890% 10,5890%
+10,5890%
+Serie BTNC4160740 TRN 8,00%
+30.000 C 86,160 10,5890% 1,7110% 1,8587% 30.000
+* 30.000 86,160 10,5890% 1,7110% 1,8587% 30.000
+Monto Ofertado 20.000 Plazo 3640 días 11,2102% 11,2102%
+11,2102%
+Serie BTNC5200740 TRN 8,20%
+20.000 C 82,069 11,2102% 1,7734% 1,9736% 20.000
+* 20.000 82,069 11,2102% 1,7734% 1,9736% 20.000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente
+Diseño : NTV

@@ -11,7 +11,7 @@ análisis económico y econométrico.
 
 | | |
 |---|---|
-| **Reportes procesados** | ~3.800 reportes diarios de OMA, ~650 reportes de tasas y ~2.000 resultados de subastas |
+| **Reportes procesados** | ~3.800 reportes diarios de OMA, ~650 reportes de tasas y ~1.450 resultados de subastas |
 | **Cobertura** | Reporte diario: ene-2010 → hoy · Subastas: 2004 → hoy · Tasas TRe: ene-2024 → hoy |
 | **Frecuencia** | Diaria (días hábiles) |
 | **Actualización** | Automática, lunes a viernes 19:00 (hora de Bolivia), vía GitHub Actions |

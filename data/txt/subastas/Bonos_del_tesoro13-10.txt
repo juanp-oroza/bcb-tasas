@@ -1,0 +1,50 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+13/10/2004
+RESULTADO DE SUBASTA BONOS DEL TESORO 42 / 2004 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitva
+Moneda Nacional Indexada a la UFV
+Monto Ofertado 15.000 Plazo 728 días 8,0907% 8,1256%
+8,1256%
+Serie BTU01040442 TRN 5,00 %
+5.000 C 94,3410 8,0907% 2,7984% 2,9226% 5.000
+5.000 C 94,2180 8,1605% 2,8592% 2,9890% 5.000
+* 10.000 94,2795 8,1256% 2,8288% 2,9558% 10.000
+Monto Ofertado 10.000 Plazo 1456 días 9,1008% 9,1008%
+9,1008%
+Serie BTU02080442 TRN 5,50 %
+3.000 C 88,0450 9,1008% 2,9559% 3,1982% 3.000
+3.000 87,4320 9,3011% 3,1075% 3,3766% 0 PI
+* 6.000 88,0450 9,1008% 2,9559% 3,1982% 3.000
+Moneda Extranjera
+Monto Ofertado 6.000 Plazo 728 días 6,5503% 6,6243%
+6,6243%
+Serie BTE01040442 TRN 5,00 %
+500 C 97,1090 6,5503% 1,4296% 1,4613% 500
+2.000 C 97,0360 6,5902% 1,4657% 1,4990% 2.000
+500 C 97,0170 6,6006% 1,4751% 1,5088% 500
+100 C 96,9260 6,6504% 1,5201% 1,5559% 100
+1.000 C 96,9260 6,6504% 1,5201% 1,5559% 1.000
+2.000 C 96,8890 6,6707% 1,5384% 1,5751% 1.900
+1.000 96,8350 6,7003% 1,5651% 1,6031% 0 E
+500 96,7440 6,7502% 1,6101% 1,6504% 0 E
+* 7.600 96,9738 6,6243% 1,4965% 1,5312% 6.000
+Monto Ofertado 2.000 Plazo 1456 días 8,0010% 8,0135%
+8,0135%
+Serie BTE02080442 TRN 5,50 %
+100 C 91,5060 8,0010% 2,1002% 2,2190% 100
+100 C 91,5060 8,0010% 2,1002% 2,2190% 100
+100 C 91,5060 8,0010% 2,1002% 2,2190% 100
+100 C 91,5060 8,0010% 2,1002% 2,2190% 100
+100 C 91,5060 8,0010% 2,1002% 2,2190% 100
+1.000 C 91,5060 8,0010% 2,1002% 2,2190% 1.000
+1.000 C 91,3450 8,0510% 2,1400% 2,2635% 500
+* 2.500 91,4658 8,0135% 2,1101% 2,2301% 2.000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente

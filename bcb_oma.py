@@ -133,13 +133,23 @@ def bajar_y_leer(url: str, sub: str) -> str:
     return texto
 
 
-def enlaces_pdf(html_txt: str) -> list[tuple[str, date | None]]:
-    """(url_pdf, fecha) de los PDF en /webdocs/002_omas/, con la fecha 'DD Mes, AAAA'
-    que aparece justo antes de cada enlace."""
+def enlaces_pdf(html_txt: str, ext: str = "pdf") -> list[tuple[str, date | None]]:
+    """(url, fecha) de los archivos listados en el contenido de una página del BCB, con la
+    fecha 'DD Mes, AAAA' que aparece justo antes de cada enlace. Solo mira el bloque de
+    resultados (view-content): según el año, el BCB guardó los PDF en /webdocs/002_omas/,
+    /webdocs/ u otras carpetas, y el menú del sitio también tiene PDF que no interesan."""
+    i = html_txt.find('class="view-content"')
+    if i >= 0:
+        fin = [k for k in (html_txt.find('class="item-list"', i), html_txt.find("<footer", i)) if k > 0]
+        zona = html_txt[i: min(fin) if fin else len(html_txt)]
+        patron = rf'href="([^"]+\.{ext})"'
+    else:                                   # página sin bloque de resultados: criterio antiguo
+        zona = html_txt
+        patron = rf'href="([^"]*002_omas/[^"]+\.{ext})"'
     out = []
-    for m in re.finditer(r'href="([^"]*002_omas/[^"]+\.pdf)"', html_txt, re.I):
+    for m in re.finditer(patron, zona, re.I):
         url = urljoin(SITE, html.unescape(m.group(1)))
-        previo = re.sub(r"<[^>]+>", " ", html_txt[max(0, m.start() - 1500): m.start()])
+        previo = re.sub(r"<[^>]+>", " ", zona[max(0, m.start() - 1500): m.start()])
         f = None
         for d, mes, a in re.findall(r"(\d{1,2})\s+([A-Za-zéÉ]+),?\s+(\d{4})", previo)[-1:]:
             if mes.lower() in MESES:
@@ -634,6 +644,9 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="OMA y subastas del BCB")
     ap.add_argument("--fecha", help="AAAA-MM-DD para el reporte diario (por defecto, hoy)")
     ap.add_argument("--desde", help="AAAA-MM-DD: rellena el reporte diario hasta hoy")
+    ap.add_argument("--hasta", help="AAAA-MM-DD: último día a revisar con --desde (por defecto, hoy)")
+    ap.add_argument("--forzar", action="store_true",
+                    help="con --desde: vuelve a consultar días ya revisados sin reporte")
     ap.add_argument("--sin-subastas", action="store_true", help="solo el reporte diario")
     ap.add_argument("--solo-subastas", action="store_true", help="omite el reporte diario")
     ap.add_argument("--historico", action="store_true",
@@ -647,8 +660,9 @@ def main() -> None:
         return
     if a.desde:
         d = datetime.strptime(a.desde, "%Y-%m-%d").date()
-        revisadas = fechas_revisadas()
-        while d <= date.today():
+        hasta = datetime.strptime(a.hasta, "%Y-%m-%d").date() if a.hasta else date.today()
+        revisadas = set() if a.forzar else fechas_revisadas()
+        while d <= hasta:
             if d.weekday() < 5 and d.isoformat() not in revisadas:
                 try:
                     oma_diario(d)

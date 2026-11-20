@@ -1,0 +1,142 @@
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N°22/2024 Pág. 1 de 5
+A. SUBASTA DEL: mié 29/5/2024
+1. ADJUDICACIÓN DE VALORES
+Tipo Emisor Plazo (Días) Posturas
+LRMND BCB 364 1
+BBMUD BCB 546 1
+BBMUD BCB 728 2
+2. TASA MÁXIMA ADJUDICADA EN SUBASTA
+2. TASA MÁXIMA ADJUDICADA EN SUBASTA
+Tipo Emisor Plazo (Días) TR máx (%)
+LRMND BCB 364 4,1499
+BBMUD BCB 546 0,9500
+BBMUD BCB 728 1,4000
+3. ADJUDICACIONES DE LETRAS MN A 91 DÍAS
+Fecha Cantidad TR (%) TD (%) TEA (%)
+30/4/2024 - - - -
+8/5/2024 - - - -
+15/5/2024 - - - -
+22/5/2024 - - - -
+29/5/2024 - - - -
+B. MESA DE DINERO:
+1. OFERTA DE VALORES DEL: vie 31/5/2024 AL mar 4/6/2024
+Plazo Periodo de
+Valor Emisor Cantidad TR (%)
+(Días) Protección (Días)
+LR-MN BCB 364 91 200.000 4,1499
+2. OFERTA DE REPORTOS DEL: vie 31/5/2024 AL mié 5/6/2024
+Moneda Tasa Premio Base (%) Tasa Premio Base Actual (%) Plazo Monto Máximo Disponible Tasa de
+Anterior Subasta Mesa (1) Máximo (Días) Semanal Diario Valoración (%) (2)
+MN 5 ,50 5,50 6 ,00 45 1.000.000.000 200.000.000 10,50
+ME 6 ,00 6,00 6 ,50 15 10.000.000 2.000.000 14,50
+1) 50 puntos básicos sobre la tasa máxima adjudicada de subasta.
+2) Tasa utilizada para determinar el Valor de Ida en una operación de reporto:
+Tasa de Valoración
+(%)
+Instrumentos Aceptados en Reporto Calificación Recorte (Haircut %)
+(Tasa Premio Base +
+Haircut)
+BONOS VERDES (BVS) AAA 4,75 10,25
+VALORES PÚBLICOS (BT, LB y LR) AAA 5,00 10,50
+DEPÓSITOS A PLAZO FIJO AAA 6,50 12,00
+AA1 7,00 12,50
+AA2 7,70 13,20
+AA3 8,60 14,10
+A1 9,70 15,20
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N° 22/2024 Pág. 2 de 5
+3. OPERACIONES DE REPORTOS REGULARES
+3.1. SALDOS VIGENTES
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+Vigente al:30/05/2024 131.174.050,00 39 5,50
+3.2. ADJUDICACIONES DE LAS ÚLTIMAS 4 SEMANAS
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+Del 03/05/2024 al 09/05/2024 0,00 0 0,00
+Del 10/05/2024 al 16/05/2024 13.342.000,00 15 5,50
+Del 17/05/2024 al 23/05/2024 400.000.000,00 7 5,75
+Del 24/05/2024 al 30/05/2024 88.418.050,00 36 5,50
+4. OPERACIONES DE REPORTOS EXCEPCIONALES
+4.1. SALDOS VIGENTES
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+No existen reportos vigentes
+4.2. ADJUDICACIONES DE LAS ÚLTIMAS 4 SEMANAS
+Fecha Monto Plazo Prom. (Días) Tasa Prom. (%)
+No existen reportos vigentes
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N°22/2024 Pág. 3 de 5
+5. CRÉDITOS DE LIQUIDEZ CON GARANTÍA DEL FONDO RAL
+Semana Anterior: jue 23/5/2024 Semana Actual: jue 30/5/2024
+Moneda Extranjera Moneda Nacional Moneda Extranjera Moneda Nacional
+Tramo 1 (%) Tramo 2 (%) Tramo 1 (%) Tramo 2 (%) Tramo 1 (%) Tramo 2 (%) Tramo 1 (%) Tramo 2 (%)
+Tasa 8,00 8,50 5 ,70 6 ,00 Tasa 8,00 8,50 5,70 6,00
+TEA (7 días) 8,32 8,86 5,86 6,18 TEA (7 días) 8,32 8,86 5,86 6,18
+6. CONDICIONES DE RESCATE ANTICIPADO DE VALORES
+Los valores públicos colocados por el BCB con fines de regulación monetaria hasta la semana 18/2024, serán redimidos anticipadamente sin castigo, es decir, a precio de curva. A partir de
+la semana 19/2024, los mencionados valores no podrán ser redimidos anticipadamente por decisión del inversionista, según lo establecido en el Comunicado Nro. 04/2024 de 7 de mayo
+de 2024.
+C. SUBASTA DE LA SEMANA N° 23/2024 DE FECHA: mié 5/6/2024
+1. OFERTA DE VALORES PÚBLICOS.
+Valor Emisor Cierre Periodo de Moneda Plazo Modalidad Cantidad (2)
+Protección (Días) (1) (Días)
+LB-MN BCB 09:10 - MN 28 Competitiva 50.000
+LB-MN BCB 09:20 - MN 63 Competitiva 100.000
+LB-MN BCB 09:30 - MN 91 Competitiva 100.000
+LB-MN BCB 09:40 - MN 182 Competitiva 100.000
+LR-MN BCB 09:50 91 MN 273 Competitiva 200.000
+LR-MN BCB 10:00 91 MN 364 Competitiva 200.000
+BB-MU 0,90% BCB 09:10 - UFV 364 Competitiva 20.000
+BB-MU 0,95% BCB 09:20 - UFV 546 Competitiva 20.000
+BB-MU 1,40% BCB 09:30 - UFV 728 Competitiva 40.000
+BT-MN 4,80% TGN 09:10 - MN 3.640 Competitiva 150.000
+BT-MN 5,00% TGN 09:20 - MN 5.460 Competitiva 300.000
+BT-MN 5,23% TGN 09:30 - MN 7.280 Competitiva 150.000
+BT-MN 5,44% TGN 09:40 - MN 10.920 Competitiva 50.000
+BT-MN 5,55% TGN 09:50 - MN 18.200 Competitiva 50.000
+1) El periodo de protección se contabiliza a partir de la fecha de emisión de los valores rescatables. Cuando la colocación de estos valores se realice en días
+2) Cada título tiene un valor nominal de 1.000 unidades en moneda origen.
+2. VENCIMIENTOS SEMANALES DE VALORES EN VALOR NOMINAL (en millones)
+Moneda 31/05/2024 07/06/2024 14/06/2024 21/06/2024 28/06/2024
+MN 4 9,07 9,74 210,96 2 23,29 1 88,94
+ME 0,42 0,54 0 ,40 0,16 0,15
+UFV - - - - -
+Pág. 4 de 5
+3. VALORES EMITIDOS POR INTERMEDIO DEL BCB (en millones)
+Colocación Cancelación Subasta Vencimientos
+Saldo al: Venta Directa Venta Directa Saldo al:
+vie 24/5/2024 sáb 25/5/2024 sáb 25/5/2024 jue 30/5/2024 mié 29/5/2024 vie 31/5/2024
+jue 30/5/2024 jue 30/5/2024 Emisión: vie 31/5/2024 VD del 27/5 al 02/6/2024
+Moneda Nacional
+BCB 13.992,72 2,39 0,43 13.994,68 10,90 49,07
+TGN 53.786,36 - - 53.786,36 - -
+Total 67.779,08 2,39 0,43 67.781,03 10,90 49,07
+Moneda Extranjera
+BCB 58,68 0,10 - 58,54 - 0,42
+TGN - - - - - -
+Total 58,68 0,10 - 58,54 - 0,42
+Unidad de Fomento a la Vivienda
+BCB 259,65 - 0,01 259,65 4 ,40 -
+TGN - - - - - -
+Total 2 59,65 - 0,01 259,65 4 ,40 -
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO SEMANAL
+SEMANA N°22/2024 Pág. 5 de 5
+E. OPERACIONES DE REPORTO EN LA BOLSA BOLIVIANA DE VALORES: Del vie 24/5/2024 al jue 30/5/2024
+Monto negociado
+Valores (en dólares americanos)
+Bonos Bancarios Bursátiles 1.284.608,27
+Bonos del Banco Central de Bolivia -
+Bonos de Largo Plazo 1.392.240,65
+Bonos BCB Prepagables -
+Bonos Municipales -
+Bonos del Tesoro -
+Cupones de Bonos 1.528.979,01
+Letras del Tesoro -
+Depósitos a Plazo Fijo 54.735.045,39
+Letras del Banco Central de Bolivia -
+Letras BCB Prepagables 5.131.413,99
+Pagarés Bursátiles 1.260.932,94
+Valores de Contenido Crediticio 1.354.373,18
+Fuente: BBV 66.687.593,43
+F. UNIDAD DE FOMENTO DE VIVIENDA (UFV)
+Factor UFV 31/5/2024 1/6/2024 2/6/2024 3/6/2024 4/6/2024 5/6/2024 6/6/2024 7/6/2024
+2,49995 2,50019 2,50043 2,50067 2,50091 2,50115 2,50139 2,50163

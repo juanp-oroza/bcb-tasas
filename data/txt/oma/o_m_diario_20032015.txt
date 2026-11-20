@@ -1,0 +1,117 @@
+Información del 19-03-2015 al 20-03-2015
+OPERACIONES DE MERCADO ABIERTO Y MONETARIO DIARIO
+TIPO DE CAMBIO BOLSIN
+Fecha Compra Venta Demanda $us. 19-mar-2015 Venta Efectiva $us. 20-mar-2015 UFV
+20-Mar-2015 6,86 6,96 3.700.000 3.700.000 2,03667
+I.- OPERACIONES DE MERCADO ABIERTO
+A. OFERTA DE VALORES EN MESA DE DINERO
+i. Vigente del 20/03/215 al 24/03/2015
+Título Moneda Plazo (En días) Cantidad de Valores (3) TD TR TEA P U % (2)
+CD (1) MN 182 1.412.378 2,4527% 2,4835% 2,4988% 98,760
+(1) En cumplimiento a las determinaciones del Acta de Directorio N° 02/2015, la oferta está dirigida exclusivamente a las Entidades que Administran los fondos del Sistema Integral de Pensiones y a las Entidades Aseguradoras o Reaseguradoras.
+(2) Precio Unitario calculado para el día viernes 20-03-2015.
+(3) Los horarios admitidos para el registro de la demanda son: a) viernes, lunes y martes de Hrs. 09:00 a Hrs. 15:00.
+B. OPERACIONES DE REPORTO
+i. Operaciones de Reporto vigentes
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+MN - - - - -
+Total Vigente Bs 0,00
+Moneda F. Operación T. Premio % Monto Plazo F. Venc.
+ME - - - - -
+Total Vigente $us. 0,00
+ii. Oferta diaria máxima de Reportos
+(*) Vigente del 19/03/2015 al 25/03/2015
+Moneda Saldo Diario Tasa TEA a) Tasa TEA a) Plazo Tasa de
+Disponible desde 23-10-14 Subasta (*) Subasta Mesa b) Mesa Máximo Valoración c)
+MN 600.000.000 3,30% 3,35% 3,80% 3,87% 15 8,30%
+ME 5.000.000 4,00% 4,08% 4,50% 4,60% 15 12,50%
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+¿0 c) Tasa de valoración utilizada para determinar el valor de ida de una operación de reporto con colaterales en MN y ME, para colaterales en UFV es 6,30%
+iii. Saldo vigente máximo para Reportos
+(*) Vigente del 19/03/2015 al 25/03/2015
+Moneda Saldo Disponible Tasa TEA a) Tasa TEA a) Plazo
+Semanal Subasta (*) Subasta Mesa b) Mesa Máximo
+MN 3.000.000.000 3,30% 3,35% 3,80% 3,87% 15
+ME 25.000.000 4,00% 4,08% 4,50% 4,60% 15
+a) TEA referencial calculada para un plazo de 15 días.
+b) 50 puntos básicos sobre la tasa de subasta.
+iv. Créditos con garantía del Fondo RAL (1)
+Tramos MN TEA a) ME TEA a)
+1er 4,80% 4,91% 5,50% 5,65%
+2do 5,30% 5,44% 6,00% 6,18%
+(1) Estas operaciones se realizan directamente con la Gerencia de Entidades Financieras del BCB.
+a) TEA calculada para un plazo de 7 días.
+c C. DEPÓSITO ESPECIAL DE REGULACIÓN MONETARIA
+i. Operaciones de DERM vigentes
+Moneda Plazo r d e í s a t s a ) nte (En Pla ( z E o n d e d í O as fe ) rta Saldo a) TR TEA
+DERM-2 ** MN 82 90 1.220.000.000 1,9852% 2,0000%
+a) Saldo remanente a fecha 20/03/2015
+** Vigente para constitución del 12/03/215 al 3/04/2015
+D. OFERTA DE VALORES EN SUBASTA
+i. Subasta Electrónica de Valores Públicos de la semana 13/2015
+miércoles 25/03/15 Apertura: Hrs.9:00 am.
+Valor Emisor Cierre Moneda Plazo (En días) Modalidad Cantidad
+LB-MN BCB 09:10 MN 91 Competitiva 150.000
+LB-MN BCB 09:20 MN 182 Competitiva 950.000
+LB-MN BCB 09:30 MN 273 Competitiva 900.000
+LB-MN BCB 09:40 MN 364 Competitiva 470.000
+BB-MN 2,00% BCB 09:50 MN 728 Competitiva 30.000
+BT-MN 2,50% TGN 09:10 MN 1.456 Competitiva 1.000
+BT-MN 2,80% TGN 09:20 MN 2.184 Competitiva 1.000
+BT-MN 3,00% TGN 09:30 MN 2.912 Competitiva 1.000
+BT-MN 3,20% TGN 09:40 MN 3.640 Competitiva 1.000
+BT-MN 3,60% TGN 09:50 MN 5.460 Competitiva 1.000
+BT-MN 3,80% TGN 10:00 MN 7.280 Competitiva 1.000
+BT-MN 4,00% TGN 10:10 MN 10.920 Competitiva 1.000
+BT-MN 4,10% TGN 10:20 MN 18.200 Competitiva 50.000
+BT-MN 4,50% TGN 10:30 MN 36.400 Competitiva 100.000
+II MERCADO MONETARIO
+A. OPERACIONES INTERBANCARIAS DEL SISTEMA BANCARIO (*)
+(en miles)
+i) Moneda Nacional ii) Moneda Extranjera
+Fecha al: Min. Max. Prom. Plazo Prom. Monto Min. Max. Prom. Plazo Prom. Monto
+13-Mar - - - - - - - - - - -
+16-Mar - - - - - - - - - - -
+17-Mar - - - - - - - - - - -
+18-Mar 1,50% 1,50% 1,50% 14 30.000 - - - - - -
+19-Mar 1,60% 1,80% 1,76% 5 81.000 - - - - - -
+Operaciones interbancarias realizadas por sondeo. Datos Preliminares.
+(*) Incluye operaciones de Entidad Financieras de Vivienda.
+III.INDICADORES MACROECONOMICOS (En Millones)
+1128,2 Sistema Financiero ($us)
+Fecha al: Emisión Bs Reservas $us
+Bancos Múltiples Bancos Pymes No Bancos
+13-Mar 39.230,54 15.036,93 15.839,86 1.123,90 982,18
+16-Mar 39.198,36 15.013,67 15.767,39 1.123,32 976,37
+17-Mar 39.174,28 15.004,89 15.653,34 1.123,08 979,18
+18-Mar 39.082,79 15.002,85 15.660,19 1.122,30 979,48
+19-Mar 38.985,47 15.085,93 (p) n.d n.d n.d.
+(n.d.) No disponible
+(p) Dato preliminar
+Encaje diario - Excedente (Deficiencia) Encaje Promedio - Excedente (Deficiencia)
+Fecha al: EFECTIVO TITULOS EFECTIVO TITULOS
+MN ME MUFV MN ME MUFV MN ME MUFV MN ME MUFV
+13-Mar 3.698,75 416,65 -2,53 -25,85 -0,12 0,00 3.949,56 414,31 -2,77 -2,91 5,42 0,00
+16-Mar 3.312,93 417,00 -2,24 4,97 -6,76 0,01 3.786,95 415,36 -2,63 -8,34 2,10 0,00
+17-Mar 2.522,27 418,49 -2,32 32,65 -1,74 -0,01 3.628,87 415,75 -2,59 -3,21 1,62 0,00
+18-Mar 2.089,88 422,98 -2,97 30,95 4,21 0,00 3.457,87 416,55 -2,63 0,58 1,91 0,00
+19-Mar 1.856,05 418,22 -3,04 18,29 3,35 0,00 3.297,69 416,72 -2,67 2,35 2,05 0,00
+(p) datos preliminares.
+A partir de fecha 21-01-2015 los datos del enceje diario y promedio, corresponden al Sistema Financiero. 0
+IV MERCADO INTERNACIONAL - PRINCIPALES INDICADORES
+A. TASAS DE LETRAS DEL TESORO B. TIPOS DE CAMBIO
+se P m la a z n o as 19-m EE a U r- U 2015 17 A -m rg a $ r- 2 ( 0 *) 15 1 C 7- h m il a e r $ - 2 ( 0 ** 1 ) 5 19 M -m éx a M r- N 20 (m 1 ) 5 19-m Li a b r o -2 r 015 TIPO DE CAMBIO (e) al19-mar-15
+4 - - 2,93 - 0,178 Argentina 8,793 Japón 120,900
+13 0,03 - 3,03 - 0,269 Reino Unido 0,679 México 15,301
+26 0,11 28,41 - - 0,406 Brasil 3,300 Perú 3,104
+36 - 28,68 - - -
+52 - 28,94 - - 0,713 Chile 640,080 Unión Europea 0,9399
+104 - - - - -
+Prime Rate 3 ,25
+Fed Funds 0 ,12
+(m) Mercado Secundario (e) Respecto al dólar
+(*) En Argentina, la TR corresponden: a 28, 36 y 51 semanas.
+(**) En Chile, la TR corresponden a 4 y 13 semanas.
+Atentamente,
+LA SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO DEL BANCO CENTRAL DE BOLIVIA

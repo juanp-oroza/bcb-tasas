@@ -1,0 +1,30 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+8/2/2012
+RESULTADO DE SUBASTA BONOS DEL TESORO 06 / 2012 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 80,000 Plazo 728 días / 2 años 2.7997%2.7997%
+2.7997%
+Serie BTN001041206 TRN 2.00 %
+5,000 D 98.438 2.7997% 0.7724% 0.7816% 5,000
+5,000 D 98.438 2.7997% 0.7724% 0.7816% 5,000
+5,000 D 98.438 2.7997% 0.7724% 0.7816% 5,000
+5,000 D 98.438 2.7997% 0.7724% 0.7816% 5,000
+10,000 D 98.438 2.7997% 0.7724% 0.7816% 10,000
+13,600 D 98.438 2.7997% 0.7724% 0.7816% 13,600
+* 43,600 98.438 2.7997% 0.7724% 0.7816% 43,600
+Monto Ofertado: 1,000 Plazo 1456 días / 4 años 0.0000%2.9901%
+0.0000%
+Serie BTNC02081206 TRN 2.50 %
+1,000 98.147 2.9901% 0.4582% 0.4635% 0 PI
+* 1,000 0
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV

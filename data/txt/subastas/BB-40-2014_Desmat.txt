@@ -1,0 +1,35 @@
+BANCO CENTRAL DE BOLIVIA
+GERENCIA DE OPERACIONES MONETARIAS
+SUBGERENCIA DE OPERACIONES DE MERCADO ABIERTO
+1/10/2014
+RESULTADO DE SUBASTA BONOS - BCB 40 / 2014 Pág. 1 de 1
+(en miles)
+Monto Monto Motivo de
+Demandado Emisor P.U. % T.R. T.D. TEA Adjudicado Rechazo
+Modalidad Competitiva
+Moneda Nacional
+Monto Ofertado: 280,000 Plazo 728 días / 2 años 4.2896%4.2896%
+4.2896%
+Serie BBN001041440 TRN 2.00 %
+2,000 D 95.610 4.2896% 2.1709% 2.2448% 1,986
+280,000 D 95.610 4.2896% 2.1709% 2.2448% 278,014
+100,000 94.666 4.7994% 2.6377% 2.7477% 0 E
+90,000 94.665 4.7999% 2.6382% 2.7483% 0 E
+40,000 94.482 4.8995% 2.7287% 2.8466% 0 E
+2,000 94.481 4.9000% 2.7292% 2.8472% 0 E
+2,000 94.463 4.9099% 2.7381% 2.8568% 0 E
+100,000 94.395 4.9469% 2.7717% 2.8935% 0 E
+280,000 94.390 4.9496% 2.7742% 2.8962% 0 E
+2,000 94.389 4.9502% 2.7747% 2.8967% 0 E
+100,000 94.116 5.0994% 2.9097% 3.0442% 0 E
+1,665 94.115 5.0999% 2.9102% 3.0447% 0 E
+2,000 94.115 5.0999% 2.9102% 3.0447% 0 E
+1,665 94.079 5.1196% 2.9280% 3.0642% 0 E
+2,000 94.042 5.1399% 2.9463% 3.0843% 0 E
+2,000 94.024 5.1498% 2.9552% 3.0940% 0 E
+* 1,007,330 95.610 4.2896% 2.1709% 2.2448% 280,000
+* Tasas y promedio ponderado de adjudicación
+Si su solicitud es aceptada, favor confirmar en mesa de dinero Motivo de rechazo:
+Nota. Las tasas promedio de adjudicacion se calculan en E = Exceso de demanda D=BCB
+función al precio promedio ponderado de adjudicación PI = Precio Insuficiente C=TGN
+Diseño : NTV
