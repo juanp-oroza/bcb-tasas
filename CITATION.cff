@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Si usas estos datos o este código, cítalo así. Fuente original de los datos: Banco Central de Bolivia."
+title: "Tasas y operaciones de mercado abierto del BCB"
+type: dataset
+authors:
+  - family-names: "Oroza Zambrana"
+    given-names: "Juan Pablo"
+repository-code: "https://github.com/juanp-oroza/bcb-tasas"
+url: "https://github.com/juanp-oroza/bcb-tasas"
+abstract: >-
+  Registro diario y automático de tasas de interés, operaciones de mercado abierto,
+  reportos, interbancario y subastas de Letras y Bonos publicados por el Banco Central
+  de Bolivia, convertidos de PDF a tablas CSV (2004/2010 en adelante).
+keywords:
+  - Bolivia
+  - banco central
+  - política monetaria
+  - tasas de interés
+  - operaciones de mercado abierto
+license: CC-BY-4.0
+date-released: "2026-11-20"
+references:
+  - type: data
+    title: "Reportes de tasas de interés y de operaciones de mercado abierto"
+    authors:
+      - name: "Banco Central de Bolivia"
+    url: "https://www.bcb.gob.bo"

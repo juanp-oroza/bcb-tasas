@@ -27,3 +27,15 @@ scripts cada día hábil a las 19:00 (hora de Bolivia) y guarda los datos nuevos
 
 Fuente: Banco Central de Bolivia, www.bcb.gob.bo. Los montos y tasas se reproducen tal
 como aparecen en los reportes oficiales; los datos interbancarios son preliminares.
+
+## Cómo citar
+
+> Oroza Zambrana, J. P. (2026). *Tasas y operaciones de mercado abierto del BCB* [Base de datos].
+> GitHub. https://github.com/juanp-oroza/bcb-tasas. Fuente original: Banco Central de Bolivia.
+
+También puedes usar el botón **"Cite this repository"** de GitHub (APA y BibTeX).
+
+## Licencia
+
+- Código (`*.py`): [MIT](LICENSE).
+- Datos (`data/`): [CC BY 4.0](data/LICENSE): libre uso, incluso comercial, citando la fuente.

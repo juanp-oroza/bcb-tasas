@@ -1,0 +1,19 @@
+Base de datos "Tasas y operaciones de mercado abierto del BCB"
+Copyright (c) 2026 Juan Pablo Oroza Zambrana
+
+Los archivos CSV de esta carpeta (data/) se distribuyen bajo la licencia
+Creative Commons Atribución 4.0 Internacional (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/deed.es
+Texto legal completo: https://creativecommons.org/licenses/by/4.0/legalcode.es
+
+Puede copiar, redistribuir, transformar y usar estos datos para cualquier fin,
+incluso comercial, siempre que dé el crédito correspondiente:
+
+  Oroza Zambrana, J. P. (2026). Tasas y operaciones de mercado abierto del BCB
+  [Base de datos]. GitHub. https://github.com/juanp-oroza/bcb-tasas
+  Fuente original: Banco Central de Bolivia (www.bcb.gob.bo).
+
+Los datos de origen son publicados por el Banco Central de Bolivia; esta licencia
+cubre la recopilación, limpieza y estructuración en tablas, no la información
+original del BCB. Se ofrecen tal cual, sin garantía; ante cualquier diferencia,
+prevalecen los reportes oficiales del BCB.
