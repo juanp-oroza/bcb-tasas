@@ -248,7 +248,7 @@ def parsear_oma(texto: str) -> dict[str, list[dict]]:
     for l in lineas[:6]:
         if l.startswith("Información") or l.startswith("OPERACIONES"):
             break
-        if len(l) > 40 and not re.match(r"(Gerencia|Subgerencia|Departamento)", l):
+        if len(l) > 40 and not re.match(r"(Gerencia|Subgerencia|Departamento|Fecha|TIPO|M&M|Al:|\d)", l):
             fila["nota"] = l
 
     # --- Reportos con el BCB (operaciones regulares vigentes) ------------------------
@@ -330,8 +330,8 @@ def parsear_oma(texto: str) -> dict[str, list[dict]]:
             continue
         f_op = (fecha_txt(f"{m.group(1)}-{m.group(2)}-{m.group(3)}") if m.group(3)
                 else fecha_corta(m.group(1), m.group(2), f_rep))
-        if f_op is None:
-            continue
+        if f_op is None or not (f_rep - timedelta(days=45) <= f_op <= f_rep):
+            continue                                  # descarta fechas con errata del BCB
         tok = [x for x in m.group(4).split() if x not in ("(p)", "p)")]
         if seg and len(tok) == 5 * len(pares):
             for j, mon in enumerate(pares):
