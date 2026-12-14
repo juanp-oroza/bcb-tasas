@@ -381,18 +381,27 @@ def parsear_oma(texto: str) -> dict[str, list[dict]]:
         fila["bbv_reporto_total_usd"] = num(m.group(1), us)
 
     # --- Mercado internacional ------------------------------------------------------------
-    # Entre 2018 y 2021 esta sección usa punto decimal con 3 cifras ('607.790' = 607,79
-    # pesos chilenos; '2.345' = 2,345% Libor) aunque el resto del reporte use coma decimal.
-    # Aquí un número con un solo punto y sin coma siempre se lee como decimal.
+    # Esta sección no siempre sigue el separador decimal del resto del reporte: según el
+    # año trae '607.790' o '607,790' (607,79 pesos chilenos), '2,286' o '2.286' (% Libor).
+    # Aquí un número con un solo separador, punto o coma, siempre se lee como decimal; con
+    # los dos ('1.552,25'), el último es el decimal. Ningún valor de la sección llega a miles
+    # sin decimales, así que no hay ambigüedad.
     def ni(tok: str | None) -> float | None:
-        if tok is not None:
-            s0 = tok.strip().rstrip("%")
-            if "," not in s0 and s0.count(".") == 1:
-                try:
-                    return float(s0)
-                except ValueError:
-                    return None
-        return num(tok, us)
+        if tok is None:
+            return None
+        s0 = tok.strip().rstrip("%").strip()
+        if s0 in ("", "-", "n.d.", "n.d", "nd"):
+            return None
+        try:
+            if "," in s0 and "." in s0:
+                return num(s0, us)
+            if s0.count(",") == 1:
+                return float(s0.replace(",", "."))
+            if s0.count(".") == 1:
+                return float(s0)
+        except ValueError:
+            return None
+        return num(s0, us)
 
     sec = t.split("MERCADO INTERNACIONAL", 1)[1] if "MERCADO INTERNACIONAL" in t else ""
     for l in sec.splitlines():
