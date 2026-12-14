@@ -411,7 +411,7 @@ def parsear_oma(texto: str) -> dict[str, list[dict]]:
             continue
         tok = []
         for x in m.group(2).split():
-            if re.fullmatch(r"\([a-z]\)", x):            # llamada a nota al pie: '(n)'
+            if re.fullmatch(r"\(([a-z]|\*+)\)", x):     # llamada a nota al pie: '(n)', '(*)'
                 continue
             if re.match(r"[A-Za-zÁÉÍÓÚ]", x) and x not in ("n.d.", "n.d"):
                 break                                    # empieza el cuadro de tipos de cambio
@@ -439,10 +439,31 @@ def parsear_oma(texto: str) -> dict[str, list[dict]]:
                         and len(tok) - (p_ + 1) >= quedan):
                     p_ += 1                              # variación diaria
         else:                                            # hasta ~2024: EEUU, Arg, Chile, Méx, Libor
-            for c, x in zip(["eeuu", "argentina", "chile", "mexico", "libor"], tok):
+            pares = list(zip(["eeuu", "argentina", "chile", "mexico", "libor"], tok))
+            if 3 <= len(tok) < 5:
+                # El BCB a veces omite el guion de la columna vacía de Chile (2010-2012):
+                # '26 0.13 - 3.82 0.749'. Primero = EEUU, último = Libor; entre medio,
+                # Argentina y México (con un solo valor: Argentina si >9 %, si no México).
+                medio = tok[1:-1]
+                pares = [("eeuu", tok[0]), ("libor", tok[-1])]
+                if len(medio) == 2:
+                    pares += [("argentina", medio[0]), ("mexico", medio[1])]
+                else:
+                    v1 = ni(medio[0])
+                    pares.append(("argentina" if v1 is not None and v1 > 9 else "mexico", medio[0]))
+            for c, x in pares:
                 v = ni(x)
                 if v is not None:
                     fila[f"letras_{c}_{plazo}s"] = v
+    # Errores del propio PDF: tasa argentina impresa en la columna de Chile (ago-2017, >15 %)
+    # y Argentina o Chile en 0,00 (2014).
+    for plazo in ("4", "9", "13", "26", "36", "52", "104"):
+        ch, ar = f"letras_chile_{plazo}s", f"letras_argentina_{plazo}s"
+        if fila.get(ch) is not None and fila[ch] > 15 and fila.get(ar) is None:
+            fila[ar] = fila.pop(ch)
+        for c in (ar, ch):
+            if fila.get(c) == 0:
+                fila.pop(c)
     for etq, col in (("Prime Rate", "prime_rate"), ("Fed Funds", "fed_funds")):
         if (m := re.search(rf"{etq}\s+({NUMTOK})", sec)):
             fila[col] = ni(m.group(1))
