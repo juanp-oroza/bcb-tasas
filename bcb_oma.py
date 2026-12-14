@@ -255,6 +255,17 @@ def parsear_oma(texto: str) -> dict[str, list[dict]]:
     fila = {"fecha": f_rep.isoformat(), **fila}
     if (m := re.search(r"[I1]nformación del (\S+) al (\S+)", t)):
         fila["periodo_info"] = f"{m.group(1)} a {m.group(2)}"
+        # Errata del BCB en el mes del encabezado (p. ej. '25/01/2026' en el reporte del
+        # 25/11/2026): si la fecha queda a más de 10 días del periodo informado, se toma
+        # el mes y el año del periodo y se conserva el día.
+        try:
+            fin = datetime.strptime(m.group(2).replace("/", "-"), "%d-%m-%Y").date()
+            if abs((f_rep - fin).days) > 10:
+                f_rep = f_rep.replace(year=fin.year, month=fin.month)
+                fila["fecha"] = f_rep.isoformat()
+                fila["fecha_corregida"] = True
+        except ValueError:
+            pass
     for l in lineas[:6]:
         if l.startswith("Información") or l.startswith("OPERACIONES"):
             break
@@ -370,6 +381,19 @@ def parsear_oma(texto: str) -> dict[str, list[dict]]:
         fila["bbv_reporto_total_usd"] = num(m.group(1), us)
 
     # --- Mercado internacional ------------------------------------------------------------
+    # Entre 2018 y 2021 esta sección usa punto decimal con 3 cifras ('607.790' = 607,79
+    # pesos chilenos; '2.345' = 2,345% Libor) aunque el resto del reporte use coma decimal.
+    # Aquí un número con un solo punto y sin coma siempre se lee como decimal.
+    def ni(tok: str | None) -> float | None:
+        if tok is not None:
+            s0 = tok.strip().rstrip("%")
+            if "," not in s0 and s0.count(".") == 1:
+                try:
+                    return float(s0)
+                except ValueError:
+                    return None
+        return num(tok, us)
+
     sec = t.split("MERCADO INTERNACIONAL", 1)[1] if "MERCADO INTERNACIONAL" in t else ""
     for l in sec.splitlines():
         m = re.match(r"^(4|13|26|36|52|104)\s+(.+)$", l.strip())
@@ -386,13 +410,13 @@ def parsear_oma(texto: str) -> dict[str, list[dict]]:
             cols, paso = ["eeuu", "argentina", "chile", "mexico", "libor"], 1
         for j, c in enumerate(cols):
             if j * paso < len(tok):
-                fila[f"letras_{c}_{m.group(1)}s"] = num(tok[j * paso], us)
+                fila[f"letras_{c}_{m.group(1)}s"] = ni(tok[j * paso])
     for etq, col in (("Prime Rate", "prime_rate"), ("Fed Funds", "fed_funds")):
         if (m := re.search(rf"{etq}\s+({NUMTOK})", sec)):
-            fila[col] = num(m.group(1), us)
+            fila[col] = ni(m.group(1))
     for m in re.finditer(rf"({PAISES})\s+({NUMTOK})", sec):
         pais = re.sub(r"\W+", "_", m.group(1).lower()).translate(str.maketrans("áéíóú", "aeiou"))
-        fila.setdefault(f"tc_{pais}", num(m.group(2), us))
+        fila.setdefault(f"tc_{pais}", ni(m.group(2)))
 
     return {"oma": [fila], "inter": inter, "reportos": reportos, "oferta": oferta,
             "macro": list(macro.values())}
