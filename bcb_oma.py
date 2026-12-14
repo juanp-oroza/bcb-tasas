@@ -404,22 +404,45 @@ def parsear_oma(texto: str) -> dict[str, list[dict]]:
         return num(s0, us)
 
     sec = t.split("MERCADO INTERNACIONAL", 1)[1] if "MERCADO INTERNACIONAL" in t else ""
+    pareado = bool(re.search(r"Var\.", sec[:1500]))      # desde ~2025: valor y variación diaria
     for l in sec.splitlines():
-        m = re.match(r"^(4|13|26|36|52|104)\s+(.+)$", l.strip())
+        m = re.match(r"^(4|9|13|26|36|52|104)\s+(.+)$", l.strip())
         if not m:
             continue
         tok = []
         for x in m.group(2).split():
+            if re.fullmatch(r"\([a-z]\)", x):            # llamada a nota al pie: '(n)'
+                continue
             if re.match(r"[A-Za-zÁÉÍÓÚ]", x) and x not in ("n.d.", "n.d"):
-                break
+                break                                    # empieza el cuadro de tipos de cambio
             tok.append(x)
-        if len(tok) >= 8:                                  # desde ~2025: valor y variación
-            cols, paso = ["eeuu", "chile", "mexico", "libor"], 2
-        else:                                              # hasta ~2024: EEUU, Arg, Chile, Méx, Libor
-            cols, paso = ["eeuu", "argentina", "chile", "mexico", "libor"], 1
-        for j, c in enumerate(cols):
-            if j * paso < len(tok):
-                fila[f"letras_{c}_{m.group(1)}s"] = ni(tok[j * paso])
+        plazo = m.group(1)
+        if pareado:
+            # Cada país ocupa 'valor variación' ('4,15 0,03', '5,32 -(0,03%)'); si falta el
+            # dato hay uno o dos '-'. Se lee de izquierda a derecha: un segundo '-' se toma
+            # como parte de la misma celda solo si sobran fichas para las columnas restantes.
+            cols = ["eeuu", "chile", "mexico", "libor"]
+            p_ = 0
+            for k, c in enumerate(cols):
+                if p_ >= len(tok):
+                    break
+                quedan = len(cols) - k - 1              # columnas a la derecha de esta
+                if tok[p_] == "-":
+                    p_ += 1
+                    if p_ < len(tok) and tok[p_] == "-" and len(tok) - (p_ + 1) >= quedan:
+                        p_ += 1
+                    continue
+                v = ni(tok[p_]); p_ += 1
+                if v is not None:
+                    fila[f"letras_{c}_{plazo}s"] = v
+                if (p_ < len(tok) and tok[p_] != "-" and re.search(r"\d", tok[p_])
+                        and len(tok) - (p_ + 1) >= quedan):
+                    p_ += 1                              # variación diaria
+        else:                                            # hasta ~2024: EEUU, Arg, Chile, Méx, Libor
+            for c, x in zip(["eeuu", "argentina", "chile", "mexico", "libor"], tok):
+                v = ni(x)
+                if v is not None:
+                    fila[f"letras_{c}_{plazo}s"] = v
     for etq, col in (("Prime Rate", "prime_rate"), ("Fed Funds", "fed_funds")):
         if (m := re.search(rf"{etq}\s+({NUMTOK})", sec)):
             fila[col] = ni(m.group(1))
