@@ -1,0 +1,53 @@
+Gerencia de Operaciones Monetarias
+Subgerencia de Operaciones de Mercado Abierto
+Departamento de Análisis y Control de Operaciones de Mercado
+RESULTADOS DE SUBASTA BONOS TGN 51 / 2026
+TGN
+(en miles)
+Cantidad Cantidad Motivo de
+Emisor TRE(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+Cantidad Ofertada: 200.000 Plazo: 364días / 1 años
+Serie: BTNC00522651 TRN: 10,45 %
+8.000 TGN 10,4500 8.000
+10.010 TGN 10,4500 10.010
+1) 18.010 10,4500 18.010
+Cantidad Ofertada: 200.000 Plazo: 546días / 1.5 años
+Serie: BTNC00782651 TRN: 10,80 %
+35.000 TGN 10,8000 35.000
+6.000 TGN 10,8000 6.000
+500 TGN 10,8000 500
+1) 41.500 10,8000 41.500
+Cantidad Ofertada: 150.000 Plazo: 728días / 2 años
+Serie: BTNC01042651 TRN: 10,89 %
+6.000 TGN 10,8900 6.000
+1) 6.000 10,8900 6.000
+Cantidad Ofertada: 150.000 Plazo: 1092días / 3 años
+Serie: BTNC01562651 TRN: 10,92 %
+4.000 TGN 10,9200 4.000
+1) 4.000 10,9200 4.000
+Cantidad Ofertada: 150.000 Plazo: 1820días / 5 años
+Serie: BTNC02602651 TRN: 10,94 %
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: jvega@bcb.gob.bo
+Página 1 de 2
+SEOMA-reporteResultadoSubasta Fecha:16/12/2026 16:11:29
+Cantidad Cantidad Motivo de
+Emisor TRE(%)
+Demandada Adjudicada Rechazo
+Modalidad Competitiva
+BOLIVIANOS
+40.000 TGN 10,9400 40.000
+1) 40.000 10,9400 40.000
+1) Tasas promedio ponderada de adjudicación Motivo de rechazo:
+ED = Exceso de demanda
+DPM = Decisión de política monetaria
+DPF = Decisión de política fiscal
+Generado por: jvega@bcb.gob.bo
+Página 2 de 2
+SEOMA-reporteResultadoSubasta Fecha:16/12/2026 16:11:29
