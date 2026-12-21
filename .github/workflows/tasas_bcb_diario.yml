@@ -1,11 +1,11 @@
-# Ejecuta los scripts cada día hábil a las 19:00 hora de Bolivia (23:00 UTC)
-# y guarda en el repositorio los datos nuevos.
-name: Tasas BCB diario
+# La actualización diaria ahora corre en la compu del autor (tarea de Windows "BCB",
+# ver actualizar.bat e instalar_tarea.ps1), que sube los datos a este repositorio.
+# Este workflow ya no corre solo: queda como respaldo manual, con el botón
+# "Run workflow" de la pestaña Actions, por si la compu no está disponible.
+name: Tasas BCB (respaldo manual)
 
 on:
-  schedule:
-    - cron: "0 23 * * 1-5"
-  workflow_dispatch: {}   # botón "Run workflow" para ejecutarlo a mano
+  workflow_dispatch: {}
 
 permissions:
   contents: write
@@ -19,12 +19,31 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python bcb_tasas.py
-      - run: python bcb_oma.py
+
+      - name: Tasas TRe
+        run: python bcb_tasas.py
+      - name: Reporte diario de OMA y subastas
+        if: success() || failure()
+        run: python bcb_oma.py
+      - name: Información Estadística Semanal
+        if: success() || failure()
+        run: python bcb_estadisticas.py
+      - name: Moneda y Mercado Semanal
+        if: success() || failure()
+        run: python bcb_semanal.py
+      - name: Tipo de cambio, TCO y vitrina de bancos
+        if: success() || failure()
+        run: python bcb_tc.py
+
       - name: Guardar datos nuevos
+        if: success() || failure()
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add data/
           git diff --cached --quiet || git commit -m "Datos BCB $(date -u +%F)"
           git push
+
+      - name: Validar la base
+        if: success() || failure()
+        run: python validar.py

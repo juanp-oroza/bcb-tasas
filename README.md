@@ -1,8 +1,9 @@
 # Tasas y operaciones de mercado abierto del BCB
 
-**Base de datos de tasas de interés, liquidez, subastas de valores públicos y estadísticas
-monetarias del Banco Central de Bolivia (BCB), construida a partir de sus reportes en PDF y
-Excel (1987 / 2004 / 2010 – hoy) y actualizada automáticamente cada día hábil.**
+**Base de datos de tasas de interés, liquidez, subastas de valores públicos, estadísticas
+monetarias y tipo de cambio del Banco Central de Bolivia (BCB), construida a partir de sus
+reportes en PDF, Excel y HTML (1987 / 2004 / 2008 / 2010 – hoy) y actualizada automáticamente
+cada día.**
 
 El BCB publica esta información en miles de PDF sueltos, con formatos que cambian a lo
 largo de los años y que no se pueden descargar como series de tiempo. Este proyecto los
@@ -12,9 +13,9 @@ análisis económico y econométrico.
 | | |
 |---|---|
 | **Reportes procesados** | ~4.100 reportes diarios de OMA, ~2.050 resultados de subastas, ~650 reportes de tasas, ~1.100 reportes semanales y la Información Estadística Semanal |
-| **Cobertura** | Estadísticas monetarias: dic-1987 → hoy · Subastas: 2004 → hoy · Reporte diario de OMA: ene-2010 → hoy · Tasas TRe: ene-2024 → hoy |
-| **Frecuencia** | Diaria (días hábiles), semanal y mensual según la tabla |
-| **Actualización** | Automática, lunes a viernes 19:00 (hora de Bolivia), vía GitHub Actions, con control de calidad al final de cada corrida |
+| **Cobertura** | Estadísticas monetarias: dic-1987 → hoy · Subastas: 2004 → hoy · Tipo de cambio: ene-2008 → hoy · Reporte diario de OMA: ene-2010 → hoy · Tasas TRe: ene-2024 → hoy · TCO por banco: jun-2026 → hoy |
+| **Frecuencia** | Diaria (días hábiles o calendario), semanal y mensual según la tabla |
+| **Actualización** | Automática, todos los días a las 23:45 (hora de Bolivia), en la compu del autor; los datos se suben a este repositorio al terminar, con control de calidad en cada corrida |
 | **Fuente original** | Banco Central de Bolivia, [www.bcb.gob.bo](https://www.bcb.gob.bo) |
 | **Autor** | Juan Pablo Oroza Zambrana |
 
@@ -34,6 +35,12 @@ análisis económico y econométrico.
 | `data/oferta_subastas.csv` | valor ofrecido × semana | 42.774 | 2010 – hoy | Oferta semanal de valores públicos en subasta: instrumento, emisor, plazo, cantidad, tasa nominal |
 | `data/macro_diario.csv` | día | 1.587 | 2010 – 2016 | Emisión monetaria, reservas internacionales netas, depósitos y excedente / deficiencia de encaje legal |
 | `data/tasas_bcb.csv` | día | 657 | 2024 – hoy | Tasas de interés de referencia (TRe) por moneda, tasa interbancaria promedio y tasas de los valores de venta directa del BCB |
+| `data/tc_cotizaciones.csv` | día hábil (fecha de vigencia) | 4.741 | 2008 – hoy | Tabla de Cotizaciones del BCB: tipo de cambio oficial (Bs/USD), UFV, oro, plata, DEG y SOFR |
+| `data/tc_monedas.csv` | día × moneda | 104.302 | 2008 – hoy | Cotización de 22 monedas extranjeras: Bs por unidad y unidades por USD |
+| `data/tco_vigencia.csv` | día calendario | 178 | jun-2026 – hoy | TCO vigente cada día, incluidos fines de semana y feriados |
+| `data/tco_bancos.csv` | corte × banco | — | jun-2026 – hoy | TC de compra de USD de cada banco con el que el BCB calcula el TCO (mediana ponderada), monto y n.º de transacciones; filas `TOTAL` y `TCO (MEDIANA PONDERADA)` |
+| `data/tco_operaciones.csv` | corte × banco × precio | — | jun-2026 – hoy | Distribución completa de esas compras de USD por precio (microdatos del BCB) |
+| `data/tc_bancos_vitrina.csv` | cambio de cotización × banco | 649 | sep-2026 – hoy | Cotización **al público** de compra y venta de cada banco. Fuente **no oficial**: Monitor Cambiario de Bolivia (Osmar Bolívar) |
 | `BCB_datos.xlsx` | — | — | — | Todas las tablas anteriores en un solo Excel, con índice y formato |
 
 \* Al 20 de noviembre de 2026; crecen con cada actualización.
@@ -100,6 +107,25 @@ cuadro original y la **unidad** (millones de Bs, millones de USD, %, toneladas, 
 `variacion_a_doce_meses_inflacion_total`, `tasas_premio_de_reporto_del_bcb_moneda_nacional`,
 `depositos_en_entidades_de_intermediacion_financiera`, `tipo_de_cambio_oficial`.
 
+### Tipo de cambio (`tc_*`, `tco_*`)
+| Variable | Descripción |
+|---|---|
+| `fecha` (`tc_cotizaciones`) | Fecha de **vigencia** del tipo de cambio: la tabla «del 14-dic» es el TC que rige el 14 |
+| `tabla_no` | Número correlativo de la tabla del BCB (p. ej. `239-26`) |
+| `tc_oficial_bs_usd` | Tipo de cambio oficial (Bs por USD). Hasta junio de 2026 es el de compra (6,86); desde el 29-06-2026, el TCO |
+| `ufv_bs`, `oro_usd_oz`, `plata_usd_oz`, `deg_usd`, `sofr_pct` | UFV, oro y plata (USD por onza troy), DEG (USD por DEG) y tasa SOFR (%) |
+| `bs_por_unidad`, `unidades_por_usd` (`tc_monedas`) | Cotización de cada moneda (indicativa según el BCB; solo la del dólar es oficial) |
+| `fecha_corte`, `vigencia_desde`, `vigencia_hasta` (`tco_bancos`, `tco_operaciones`) | Día de las operaciones y días en que rige el TCO resultante |
+| `entidad`, `compra_bs_usd`, `monto_usd`, `n_transacciones` | Banco, su TC de compra de USD (mediana ponderada), monto en USD y número de transacciones |
+| `tc_bs_usd` (`tco_operaciones`) | Precio al que se hicieron esas compras |
+| `fecha_cotizacion`, `banco`, `compra_bs_usd`, `venta_bs_usd`, `observado_en` (`tc_bancos_vitrina`) | Cotización al público de cada banco y momento en que se registró |
+
+**Vigencia del TCO.** El BCB lo publica cada día hábil hacia las 23:30 y rige **desde el día
+siguiente**; lo publicado el viernes rige sábado, domingo y lunes. Para el TC de un pago en un
+fin de semana o feriado, usa `tco_vigencia.csv` o la tabla del **siguiente** día hábil. La
+consulta `python bcb_tc.py --fecha AAAA-MM-DD --usd MONTO` aplica esa regla y muestra además
+la compra/venta al público del Banco Mercantil Santa Cruz (u otro banco con `--banco`).
+
 ### `macro_diario.csv` (2010–2016)
 `emision_bs_mill` (emisión monetaria, millones de Bs), `rin_usd_mill` (reservas internacionales,
 millones de USD), `dep_banc_usd_mill` y `dep_nobanc_usd_mill` (depósitos), y
@@ -126,13 +152,18 @@ millones de USD), `dep_banc_usd_mill` y `dep_nobanc_usd_mill` (depósitos), y
 4. **Validación.** Se corrigen las erratas de fecha del BCB y se convierten los montos y tasas
    a valores numéricos. El texto de cada reporte se conserva en `data/txt/` para auditar
    cualquier valor contra la fuente.
-5. **Actualización.** Cada día hábil, GitHub Actions ejecuta los cuatro scripts, revisa también
-   los días de las últimas 2–3 semanas que el BCB haya publicado con retraso y guarda los datos nuevos.
+5. **Actualización.** Todos los días a las 23:45, la tarea de Windows «BCB» ejecuta
+   `actualizar.bat` en la compu del autor: corre los cinco scripts, regenera el Excel, valida la
+   base y sube los datos nuevos a GitHub. Cada script revisa también los días recientes que el
+   BCB haya publicado con retraso. Si la compu estaba apagada, la tarea corre apenas se enciende.
+   El workflow de GitHub Actions quedó como respaldo manual.
 6. **Control de calidad.** Al final de cada corrida, `validar.py` revisa que cada tabla esté al
    día y que sus valores sean razonables: tasas, tipos de cambio y UFV dentro de rangos
    plausibles (las tasas en UFV y MVDOL pueden ser negativas), sin fechas repetidas, en fin de
-   semana o en el futuro, sin saltos diarios de la UFV y con las variables clave presentes. Si
-   encuentra un error, la corrida queda en rojo y GitHub avisa por correo.
+   semana o en el futuro, sin saltos diarios de la UFV ni del TC (salvo los saltos reales
+   documentados) y con las variables clave presentes. Además cruza el TC y la UFV del reporte de
+   OMA con la Tabla de Cotizaciones, y el TCO de cada corte con `tco_vigencia`. Si encuentra un
+   error, `actualizar.bat` muestra un aviso en pantalla y lo deja anotado en `logs/actualizar.log`.
 
 ---
 
@@ -150,6 +181,18 @@ millones de USD), `dep_banc_usd_mill` y `dep_nobanc_usd_mill` (depósitos), y
 - **Estadísticas monetarias:** son cifras preliminares según el BCB y pueden revisarse; la
   cobertura de cada variable varía (p. ej. tipo de cambio oficial único desde 2026, encaje
   desde los años noventa). Revisa la unidad de cada variable en `estadisticas_variables.csv`.
+- **Tipo de cambio en el reporte de OMA:** en 7 días el PDF del BCB trae un TC distinto al de la
+  Tabla de Cotizaciones (10 al 19-02-2021, «Compra 8,31»; 17-08-2026, repite el TC del viernes).
+  Son erratas de la fuente y se conservan tal cual; para el tipo de cambio conviene usar
+  `tc_cotizaciones.csv`.
+- **Saltos reales del TC:** el 29-06-2026 (6,86 → 9,73, cambio de régimen) y entre el 9 y el 23
+  de septiembre de 2026 (12,64 → 9,83 → 12,06) el TC oficial se movió mucho; está verificado
+  con los números correlativos de las tablas del BCB.
+- **Vitrina de bancos:** son precios anunciados al público, tomados del
+  [Monitor Cambiario de Bolivia](https://osmarbolivar.github.io/bolivia-exchange-rate-dashboard/)
+  de Osmar Bolívar (fuente no oficial; el BCB dejó de publicar el TC de venta por banco el
+  18-09-2026). El monitor solo muestra el último valor de cada banco: si un día no se corre,
+  las cotizaciones de ese día no quedan. No hay datos del 18 al 29-09-2026.
 - **Venta directa:** las columnas `venta_directa_*` de `tasas_bcb.csv` siguen el orden del
   cuadro del BCB, que cambió de diseño varias veces; conviene revisarlas antes de usarlas
   como serie continua.
@@ -168,6 +211,7 @@ python bcb_tasas.py                 # tasas TRe del día (y días pendientes)
 python bcb_oma.py                   # reporte diario de OMA + subastas nuevas
 python bcb_estadisticas.py          # Información Estadística Semanal (1987 - hoy)
 python bcb_semanal.py               # reporte Moneda y Mercado Semanal
+python bcb_tc.py                    # tipo de cambio, monedas, TCO por banco y vitrina
 python exportar_excel.py            # regenera BCB_datos.xlsx
 python validar.py                   # control de calidad de toda la base
 
@@ -179,7 +223,25 @@ python bcb_oma.py --reprocesar      # reconstruye los CSV desde data/txt (sin in
 python bcb_tasas.py --reprocesar
 python bcb_estadisticas.py --reprocesar
 python bcb_estadisticas.py --historico   # Excel semanales anteriores (serie semanal pasada)
+python bcb_tc.py --desde 2008-01-02      # Tabla de Cotizaciones completa (~1 hora)
+python bcb_tc.py --tco-historico         # TCO por banco desde el 26-06-2026
+
+# consulta: TC vigente en una fecha (p. ej. de un pago en dólares)
+python bcb_tc.py --fecha 2026-12-13 --usd 25000
+python bcb_tc.py --fecha 2026-12-13 --banco BISA
 ```
+
+### Actualización automática (Windows)
+
+`actualizar.bat` corre todo, guarda la salida en `logs/actualizar.log` y sube los datos a
+GitHub; si algo falla, muestra un aviso en pantalla. Para que corra solo cada día a las 23:45:
+
+```
+cd "C:\Users\juanp\.06 Datos y código\Data sets\Scraping\BCB"
+powershell -ExecutionPolicy Bypass -File instalar_tarea.ps1
+```
+
+Para probarla al instante: `schtasks /Run /TN "BCB"`. Para quitarla: `schtasks /Delete /TN "BCB" /F`.
 
 Ejemplo en Python:
 
@@ -220,6 +282,8 @@ También puedes usar el botón **"Cite this repository"** de GitHub (APA y BibTe
 
 - Código (`*.py`): [MIT](LICENSE).
 - Datos (`data/`, `BCB_datos.xlsx`): [CC BY 4.0](data/LICENSE): libre uso, incluso comercial,
-  citando al autor y al Banco Central de Bolivia como fuente original.
+  citando al autor y al Banco Central de Bolivia como fuente original. La tabla
+  `tc_bancos_vitrina.csv` proviene del Monitor Cambiario de Bolivia (Osmar Bolívar): cítalo
+  también y revisa su licencia antes de redistribuirla.
 
 Este proyecto es independiente y no está afiliado al Banco Central de Bolivia.

@@ -49,6 +49,24 @@ TABLAS = [
     ("macro_diario.csv", "Macro 2010-2016",
      "Emisión monetaria, reservas internacionales, depósitos y excedente/deficiencia de encaje (2010-2016).",
      "fecha"),
+    ("tc_cotizaciones.csv", "TC cotizaciones",
+     "Tabla de Cotizaciones del BCB por día hábil desde 2008: TC oficial (Bs/USD), UFV, oro, plata, DEG y "
+     "SOFR. La fecha es la de vigencia del tipo de cambio.", "fecha"),
+    ("tc_monedas.csv", "TC monedas",
+     "Cotización de 22 monedas extranjeras por día (Bs por unidad y unidades por USD). Indicativas según "
+     "el BCB; solo la del dólar es oficial.", "fecha"),
+    ("tco_vigencia.csv", "TCO vigencia",
+     "TCO vigente cada día calendario, incluidos fines de semana y feriados (desde 27-06-2026). Para el TC "
+     "de un pago en una fecha, buscar aquí.", "fecha"),
+    ("tco_bancos.csv", "TCO bancos",
+     "Por corte y banco: TC de compra de USD (mediana ponderada), monto y n.º de transacciones; filas TOTAL "
+     "y TCO (MEDIANA PONDERADA). El corte de un día rige desde el día siguiente.", "fecha_corte"),
+    ("tco_operaciones.csv", "TCO operaciones",
+     "Distribución completa de las compras de USD de cada banco por precio, en cada corte (microdatos del "
+     "BCB).", "fecha_corte"),
+    ("tc_bancos_vitrina.csv", "Vitrina bancos",
+     "Cotización al público (compra y venta) de cada banco, una fila cada vez que cambia. Fuente NO oficial: "
+     "Monitor Cambiario de Bolivia (Osmar Bolívar).", "fecha_cotizacion"),
 ]
 
 FUENTE = Font(name="Arial", size=10)
@@ -60,18 +78,22 @@ BORDE = Border(bottom=Side(style="thin", color="999999"))
 
 def formato_columna(nombre: str, serie: pd.Series) -> str | None:
     n = nombre.lower()
-    if n.startswith("fecha") or n in ("vencimiento", "reportos_ult_fecha"):
+    if n.startswith(("fecha", "vigencia_")) or n in ("vencimiento", "reportos_ult_fecha"):
         return "dd/mm/yyyy"
     if not pd.api.types.is_numeric_dtype(serie):
         return None
     if "pct" in n or n.startswith(("tre_", "interbancaria_", "venta_directa", "letras_")) \
             or n in ("prime_rate", "fed_funds"):
         return "0.00"                         # tasas en porcentaje (ya vienen x100)
-    if n == "ufv":
+    if n.startswith("ufv"):
         return "0.00000"
+    if n.endswith("_bs_usd"):
+        return "0.00"
+    if n in ("bs_por_unidad", "unidades_por_usd", "deg_usd"):
+        return "#,##0.0000"
     if n.startswith("tc_"):
         return "#,##0.000"
-    if "dias" in n or n in ("n_posturas", "cantidad"):
+    if "dias" in n or n in ("n_posturas", "cantidad", "n_transacciones"):
         return "#,##0"
     return "#,##0.00"
 
@@ -106,7 +128,7 @@ def main() -> None:
     ind.title = "Índice"
     ind["A1"] = "Datos del Banco Central de Bolivia"
     ind["A1"].font = TITULO
-    ind["A2"] = ("Recopilados de los reportes en PDF del BCB (www.bcb.gob.bo). Tasas en porcentaje; "
+    ind["A2"] = ("Recopilados de los reportes y tablas del BCB (www.bcb.gob.bo). Tasas en porcentaje; "
                  "montos 'miles' en miles de la moneda indicada. Celdas vacías = sin dato ese día.")
     ind["A2"].font = Font(name="Arial", size=10, italic=True)
     for j, h in enumerate(["Hoja", "Contenido", "Filas", "Desde", "Hasta"], 1):
@@ -120,11 +142,12 @@ def main() -> None:
             continue
         df = pd.read_csv(ruta)
         for c in df.columns:
-            if c.lower().startswith("fecha") or c in ("vencimiento", "reportos_ult_fecha"):
+            if c.lower().startswith(("fecha", "vigencia_")) or c in ("vencimiento", "reportos_ult_fecha"):
                 df[c] = pd.to_datetime(df[c], errors="coerce")
         if col_fecha in df.columns:
             df = df.sort_values(col_fecha, na_position="first")
-        texto = [c for c in ("nota", "periodo_info", "archivo", "fuente") if c in df.columns]
+        texto = [c for c in ("nota", "periodo_info", "archivo", "fuente", "descargado", "observado_en")
+                 if c in df.columns]
         df = df[[c for c in df.columns if c not in texto] + texto]   # notas al final
         hoja_datos(wb, df, hoja)
         f = (df[col_fecha].dropna() if col_fecha in df.columns

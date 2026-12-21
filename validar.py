@@ -150,6 +150,103 @@ if (si := leer("semanal_indice")) is not None:
     frescura(si, "semanal_indice", "fecha_publicacion", 15, "ADVERTENCIA")
 
 # --------------------------------------------------------------------------- #
+# Tipo de cambio (bcb_tc.py)
+# --------------------------------------------------------------------------- #
+# Saltos diarios del TC que son reales (verificados con los números de tabla del BCB):
+# cambio de régimen del 29-06-2026 (6,86 -> 9,73) y el episodio de septiembre de 2026
+# (12,64 -> 9,83 -> 12,06, tablas 166-26 a 177-26).
+SALTOS_REALES = ("2026-06-29", ("2026-09-01", "2026-09-30"))
+# Erratas del propio BCB en el reporte diario de OMA (el PDF trae otro TC que la Tabla de
+# Cotizaciones): 10 al 19-02-2021 dice 'Compra 8,31'; el 17-08-2026 repite el TC del viernes.
+ERRATAS_OMA_TC = {"2021-02-10", "2021-02-11", "2021-02-12", "2021-02-17", "2021-02-18",
+                  "2021-02-19", "2026-08-17"}
+
+
+def es_salto_real(f: str) -> bool:
+    return any(f == x if isinstance(x, str) else x[0] <= f <= x[1] for x in SALTOS_REALES)
+
+
+if (tc := leer("tc_cotizaciones")) is not None:
+    frescura(tc, "tc_cotizaciones", "fecha", 5)
+    f = pd.to_datetime(tc["fecha"])
+    if (n := int(f.duplicated().sum())):
+        anotar("ERROR", "tc_cotizaciones", f"{n} fechas repetidas")
+    if (n := int((f.dt.weekday >= 5).sum())):
+        anotar("ERROR", "tc_cotizaciones", f"{n} fechas en fin de semana")
+    rango(tc, "tc_cotizaciones", ["tc_oficial_bs_usd"], 5, 20)
+    rango(tc, "tc_cotizaciones", ["ufv_bs"], 1, 10)
+    s = tc.sort_values("fecha")
+    salto = s["tc_oficial_bs_usd"].astype(float).pct_change().abs() > 0.10
+    raros = [x for x in s.loc[salto, "fecha"] if not es_salto_real(x)]
+    if raros:
+        anotar("ERROR", "tc_cotizaciones", f"saltos diarios del TC mayores a 10 %: {', '.join(raros[:5])}")
+    ultima_fila_completa(tc, "tc_cotizaciones", "fecha", ["tc_oficial_bs_usd", "ufv_bs"])
+
+    # Cruce con el reporte diario de OMA: mismo TC oficial en las mismas fechas
+    if oma is not None:
+        o = oma[["fecha", "tc_compra", "tc_oficial", "ufv"]].copy()
+        o["tc_oma"] = o["tc_oficial"].fillna(o["tc_compra"])
+        m = o.merge(tc[["fecha", "tc_oficial_bs_usd", "ufv_bs"]], on="fecha")
+        dif = m[((m["tc_oma"] - m["tc_oficial_bs_usd"]).abs() > 0.005) & ~m["fecha"].isin(ERRATAS_OMA_TC)]
+        if len(dif):
+            ej = ", ".join(f"{r.fecha} ({r.tc_oma} vs {r.tc_oficial_bs_usd})" for r in dif.head(3).itertuples())
+            anotar("ERROR", "cruce OMA / TC", f"{len(dif)} días con distinto TC oficial: {ej}")
+        reciente = m[m["fecha"] >= (pd.Timestamp(HOY) - pd.Timedelta(days=60)).strftime("%Y-%m-%d")]
+        dif_u = reciente[(reciente["ufv"] - reciente["ufv_bs"]).abs() > 0.0001]
+        if len(dif_u):
+            anotar("ADVERTENCIA", "cruce OMA / TC",
+                   f"{len(dif_u)} días recientes con distinta UFV (p. ej. {dif_u['fecha'].iloc[0]})")
+
+if (mon := leer("tc_monedas")) is not None:
+    if (n := int(mon.duplicated(["fecha", "codigo"]).sum())):
+        anotar("ERROR", "tc_monedas", f"{n} filas repetidas (fecha, moneda)")
+    if tc is not None and (n := len(set(mon["fecha"]) - set(tc["fecha"]))):
+        anotar("ERROR", "tc_monedas", f"{n} fechas que no están en tc_cotizaciones")
+
+if (vig := leer("tco_vigencia")) is not None:
+    f = pd.to_datetime(vig["fecha"])
+    if (n := int(f.duplicated().sum())):
+        anotar("ERROR", "tco_vigencia", f"{n} fechas repetidas")
+    huecos = pd.date_range(f.min(), f.max()).difference(f)
+    if len(huecos):
+        anotar("ERROR", "tco_vigencia", f"faltan {len(huecos)} días calendario "
+                                        f"(p. ej. {huecos[0].date()})")
+    rango(vig, "tco_vigencia", ["tc_oficial_bs_usd"], 5, 20)
+    if (atraso := (HOY - f.max().date()).days) > 4:
+        anotar("ERROR", "tco_vigencia", f"último día {f.max().date()} ({atraso} días de atraso)")
+
+if (tb := leer("tco_bancos")) is not None:
+    if (n := int(tb.duplicated(["fecha_corte", "entidad"]).sum())):
+        anotar("ERROR", "tco_bancos", f"{n} filas repetidas (corte, entidad)")
+    rango(tb, "tco_bancos", ["compra_bs_usd"], 5, 20)
+    if vig is not None:
+        t = tb[tb["entidad"] == "TCO (MEDIANA PONDERADA)"].merge(
+            vig, left_on="vigencia_desde", right_on="fecha", how="left")
+        mal = t[(t["compra_bs_usd"] - t["tc_oficial_bs_usd"]).abs() > 0.005]
+        if len(mal):
+            anotar("ERROR", "tco_bancos", f"{len(mal)} cortes cuyo TCO no coincide con tco_vigencia "
+                                          f"(p. ej. corte {mal['fecha_corte'].iloc[0]})")
+        # Cada día con TCO vigente debe estar cubierto por algún corte
+        cubiertos = set()
+        for r in t.itertuples():
+            cubiertos.update(d.strftime("%Y-%m-%d") for d in pd.date_range(r.vigencia_desde, r.vigencia_hasta))
+        sin_corte = sorted(set(vig["fecha"]) - cubiertos)
+        if sin_corte:
+            anotar("ADVERTENCIA", "tco_bancos", f"{len(sin_corte)} días de tco_vigencia sin corte "
+                                                f"(p. ej. {sin_corte[0]}); corre bcb_tc.py --tco-historico")
+
+if (vt := leer("tc_bancos_vitrina")) is not None:
+    f = pd.to_datetime(vt["fecha_cotizacion"], errors="coerce", format="%Y-%m-%d")
+    if (n := int(f.isna().sum())):
+        anotar("ERROR", "tc_bancos_vitrina", f"{n} filas sin fecha válida")
+    if (n := int((f.dt.date > HOY).sum())):
+        anotar("ERROR", "tc_bancos_vitrina", f"{n} fechas en el futuro")
+    rango(vt, "tc_bancos_vitrina", ["compra_bs_usd", "venta_bs_usd"], 5, 20)
+    if (n := int((vt["compra_bs_usd"] > vt["venta_bs_usd"]).sum())):
+        anotar("ERROR", "tc_bancos_vitrina", f"{n} cotizaciones con compra mayor que venta")
+    frescura(vt, "tc_bancos_vitrina", "fecha_cotizacion", 5, "ADVERTENCIA")
+
+# --------------------------------------------------------------------------- #
 # Resumen
 # --------------------------------------------------------------------------- #
 errores = [p for p in problemas if p[0] == "ERROR"]

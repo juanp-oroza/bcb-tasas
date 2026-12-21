@@ -3,3 +3,6 @@ data/pdf/
 __pycache__/
 *.pyc
 .venv/
+# Registro de las corridas de la tarea de Windows "BCB"
+logs/
+data/*.tmp
