@@ -6,3 +6,4 @@ __pycache__/
 # Registro de las corridas de la tarea de Windows "BCB"
 logs/
 data/*.tmp
+status.json

@@ -152,7 +152,7 @@ millones de USD), `dep_banc_usd_mill` y `dep_nobanc_usd_mill` (depósitos), y
 4. **Validación.** Se corrigen las erratas de fecha del BCB y se convierten los montos y tasas
    a valores numéricos. El texto de cada reporte se conserva en `data/txt/` para auditar
    cualquier valor contra la fuente.
-5. **Actualización.** Todos los días a las 23:45, la tarea de Windows «BCB» ejecuta
+5. **Actualización.** Todos los días a las 23:45, la tarea de Windows `\Scraping\BCB` ejecuta
    `actualizar.bat` en la compu del autor: corre los cinco scripts, regenera el Excel, valida la
    base y sube los datos nuevos a GitHub. Cada script revisa también los días recientes que el
    BCB haya publicado con retraso. Si la compu estaba apagada, la tarea corre apenas se enciende.
@@ -234,14 +234,18 @@ python bcb_tc.py --fecha 2026-12-13 --banco BISA
 ### Actualización automática (Windows)
 
 `actualizar.bat` corre todo, guarda la salida en `logs/actualizar.log` y sube los datos a
-GitHub; si algo falla, muestra un aviso en pantalla. Para que corra solo cada día a las 23:45:
+GitHub; si algo falla, muestra un aviso en pantalla. Al final de cada corrida escribe
+`status.json` (inicio y fin, estado `ok`/`parcial`/`error`, registros nuevos, fecha del dato más
+reciente, campos críticos vacíos y mensaje de error) y actualiza la entrada `bcb-tasas` de
+`..\scrapers_registry.json`, el registro común de todos los scrapers. Para que corra solo cada
+día a las 23:45:
 
 ```
 cd "C:\Users\juanp\.06 Datos y código\Data sets\Scraping\BCB"
 powershell -ExecutionPolicy Bypass -File instalar_tarea.ps1
 ```
 
-Para probarla al instante: `schtasks /Run /TN "BCB"`. Para quitarla: `schtasks /Delete /TN "BCB" /F`.
+Para probarla al instante: `schtasks /Run /TN "\Scraping\BCB"`. Para quitarla: `schtasks /Delete /TN "\Scraping\BCB" /F`.
 
 Ejemplo en Python:
 

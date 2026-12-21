@@ -231,7 +231,7 @@ def leer_tabla(html: str) -> dict | None:
 
 
 def actualizar_cotizaciones(desde: date | None, hasta: date, sesion: requests.Session,
-                            pausa: float = 0.4) -> None:
+                            pausa: float = 1.0) -> None:
     diario = {f["fecha"]: f for f in leer_csv(CSV_DIARIO)}
     monedas = {(f["fecha"], f["codigo"]): f for f in leer_csv(CSV_MONEDAS)}
 
