@@ -43,151 +43,151 @@ m1_m1,Información monetaria (saldos en millones de Bs),M1 / M’1,%,50
 m2_m2,Información monetaria (saldos en millones de Bs),M2 / M’2,%,51
 m3_m3,Información monetaria (saldos en millones de Bs),M3 / M’3,%,52
 saldos_netos_de_titulos,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD),millones de USD,54
-saldos_netos_de_titulos_a_tesoro_general_de_la_nacion_mn_y_u,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > a) Tesoro General de la Nación (millones de USD) > MN y UFV (millones de Bs),millones de Bs,55
 saldos_netos_de_titulos_a_tesoro_general_de_la_nacion,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > a) Tesoro General de la Nación (millones de USD),millones de USD,55
+saldos_netos_de_titulos_a_tesoro_general_de_la_nacion_mn_y_u,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > a) Tesoro General de la Nación (millones de USD) > MN y UFV (millones de Bs),millones de Bs,56
 saldos_netos_de_titulos_a_tesoro_general_de_la_nacion_mn,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > a) Tesoro General de la Nación (millones de USD) > MN (millones de Bs),millones de Bs,56
-saldos_netos_de_titulos_a_tesoro_general_de_la_nacion_me_y_m,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > a) Tesoro General de la Nación (millones de USD) > ME y MVDOL (millones de USD),millones de USD,56
-saldos_netos_de_titulos_b_banco_central_de_bolivia,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > b) Banco Central de Bolivia (millones de USD),millones de USD,57
-ufv,Operaciones con títulos públicos y financiamiento del BCB (saldos),UFV (millones de UFV),,57
+saldos_netos_de_titulos_a_tesoro_general_de_la_nacion_me_y_m,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > a) Tesoro General de la Nación (millones de USD) > ME y MVDOL (millones de USD),millones de USD,57
+saldos_netos_de_titulos_b_banco_central_de_bolivia,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > b) Banco Central de Bolivia (millones de USD),millones de USD,58
 ufv_me,Operaciones con títulos públicos y financiamiento del BCB (saldos),UFV (millones de UFV) > ME (millones de USD),millones de USD,58
-saldos_netos_de_titulos_b_banco_central_de_bolivia_mn_y_ufv,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > b) Banco Central de Bolivia (millones de USD) > MN y UFV (millones de Bs),millones de Bs,58
-saldos_netos_de_titulos_b_banco_central_de_bolivia_del_cual_,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > b) Banco Central de Bolivia (millones de USD) > Del cual venta directa (millones de Bs),millones de Bs,59
 mvdol,Operaciones con títulos públicos y financiamiento del BCB (saldos),MVDOL (millones de USD),millones de USD,59
-saldos_netos_de_titulos_b_banco_central_de_bolivia_me_y_mvdo,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > b) Banco Central de Bolivia (millones de USD) > ME y MVDOL (millones de USD),millones de USD,60
+saldos_netos_de_titulos_b_banco_central_de_bolivia_mn_y_ufv,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > b) Banco Central de Bolivia (millones de USD) > MN y UFV (millones de Bs),millones de Bs,59
+saldos_netos_de_titulos_b_banco_central_de_bolivia_del_cual_,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > b) Banco Central de Bolivia (millones de USD) > Del cual venta directa (millones de Bs),millones de Bs,60
 mvdol_b_banco_central_de_bolivia,Operaciones con títulos públicos y financiamiento del BCB (saldos),MVDOL (millones de USD) > b) Banco Central de Bolivia (millones de USD),millones de USD,60
 mvdol_b_banco_central_de_bolivia_mn,Operaciones con títulos públicos y financiamiento del BCB (saldos),MVDOL (millones de USD) > b) Banco Central de Bolivia (millones de USD) > MN (millones de Bs),millones de Bs,61
-saldos_netos_de_titulos_b_banco_central_de_bolivia_del_cual__2,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > b) Banco Central de Bolivia (millones de USD) > Del cual venta directa (millones de USD),millones de USD,61
-ufv_2,Operaciones con títulos públicos y financiamiento del BCB (saldos),UFV (millones de UFV),,62
+saldos_netos_de_titulos_b_banco_central_de_bolivia_me_y_mvdo,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > b) Banco Central de Bolivia (millones de USD) > ME y MVDOL (millones de USD),millones de USD,61
+saldos_netos_de_titulos_b_banco_central_de_bolivia_del_cual__2,Operaciones con títulos públicos y financiamiento del BCB (saldos),Saldos netos de títulos (millones de USD) > b) Banco Central de Bolivia (millones de USD) > Del cual venta directa (millones de USD),millones de USD,62
+financiamiento_de_corto_plazo_al_sistema_financiero,Operaciones con títulos públicos y financiamiento del BCB (saldos),Financiamiento de corto plazo al sistema financiero (millones de USD),millones de USD,63
 ufv_me_2,Operaciones con títulos públicos y financiamiento del BCB (saldos),UFV (millones de UFV) > ME (millones de USD),millones de USD,63
 mvdol_2,Operaciones con títulos públicos y financiamiento del BCB (saldos),MVDOL (millones de USD),millones de USD,64
+financiamiento_de_corto_plazo_al_sistema_financiero_a_credit,Operaciones con títulos públicos y financiamiento del BCB (saldos),Financiamiento de corto plazo al sistema financiero (millones de USD) > a) Créditos de Liquidez c/garantía del encaje legal en títulos (millones de USD),millones de USD,64
 venta_directa,Operaciones con títulos públicos y financiamiento del BCB (saldos),Venta directa (millones de USD),millones de USD,65
+financiamiento_de_corto_plazo_al_sistema_financiero_a_credit_2,Operaciones con títulos públicos y financiamiento del BCB (saldos),Financiamiento de corto plazo al sistema financiero (millones de USD) > a) Créditos de Liquidez c/garantía del encaje legal en títulos (millones de USD) > MN y UFV (millones de Bs),millones de Bs,65
 venta_directa_mn,Operaciones con títulos públicos y financiamiento del BCB (saldos),Venta directa (millones de USD) > MN (millones de Bs),millones de Bs,66
+financiamiento_de_corto_plazo_al_sistema_financiero_a_credit_3,Operaciones con títulos públicos y financiamiento del BCB (saldos),Financiamiento de corto plazo al sistema financiero (millones de USD) > a) Créditos de Liquidez c/garantía del encaje legal en títulos (millones de USD) > ME y MVDOL (millones de USD),millones de USD,66
 ufv_3,Operaciones con títulos públicos y financiamiento del BCB (saldos),UFV (millones de UFV),,67
+financiamiento_de_corto_plazo_al_sistema_financiero_b_report,Operaciones con títulos públicos y financiamiento del BCB (saldos),Financiamiento de corto plazo al sistema financiero (millones de USD) > b) Reportos (millones de USD),millones de USD,67
 ufv_me_3,Operaciones con títulos públicos y financiamiento del BCB (saldos),UFV (millones de UFV) > ME (millones de USD),millones de USD,68
+financiamiento_de_corto_plazo_al_sistema_financiero_b_report_2,Operaciones con títulos públicos y financiamiento del BCB (saldos),Financiamiento de corto plazo al sistema financiero (millones de USD) > b) Reportos (millones de USD) > MN y UFV (millones de Bs),millones de Bs,68
+financiamiento_de_corto_plazo_al_sistema_financiero_b_report_3,Operaciones con títulos públicos y financiamiento del BCB (saldos),Financiamiento de corto plazo al sistema financiero (millones de USD) > b) Reportos (millones de USD) > ME y MVDOL (millones de USD),millones de USD,69
 mvdol_3,Operaciones con títulos públicos y financiamiento del BCB (saldos),MVDOL (millones de USD),millones de USD,69
-financiamiento_de_corto_plazo_al_sistema_financiero,Operaciones con títulos públicos y financiamiento del BCB (saldos),Financiamiento de corto plazo al sistema financiero (millones de USD),millones de USD,70
-financiamiento_de_corto_plazo_al_sistema_financiero_a_credit,Operaciones con títulos públicos y financiamiento del BCB (saldos),Financiamiento de corto plazo al sistema financiero (millones de USD) > a) Créditos de Liquidez c/garantía del encaje legal en títulos (millones de USD),millones de USD,71
-financiamiento_de_corto_plazo_al_sistema_financiero_a_credit_2,Operaciones con títulos públicos y financiamiento del BCB (saldos),Financiamiento de corto plazo al sistema financiero (millones de USD) > a) Créditos de Liquidez c/garantía del encaje legal en títulos (millones de USD) > MN y UFV (millones de Bs),millones de Bs,72
-financiamiento_de_corto_plazo_al_sistema_financiero_a_credit_3,Operaciones con títulos públicos y financiamiento del BCB (saldos),Financiamiento de corto plazo al sistema financiero (millones de USD) > a) Créditos de Liquidez c/garantía del encaje legal en títulos (millones de USD) > ME y MVDOL (millones de USD),millones de USD,73
-financiamiento_de_corto_plazo_al_sistema_financiero_b_report,Operaciones con títulos públicos y financiamiento del BCB (saldos),Financiamiento de corto plazo al sistema financiero (millones de USD) > b) Reportos (millones de USD),millones de USD,74
-financiamiento_de_corto_plazo_al_sistema_financiero_b_report_2,Operaciones con títulos públicos y financiamiento del BCB (saldos),Financiamiento de corto plazo al sistema financiero (millones de USD) > b) Reportos (millones de USD) > MN y UFV (millones de Bs),millones de Bs,75
-financiamiento_de_corto_plazo_al_sistema_financiero_b_report_3,Operaciones con títulos públicos y financiamiento del BCB (saldos),Financiamiento de corto plazo al sistema financiero (millones de USD) > b) Reportos (millones de USD) > ME y MVDOL (millones de USD),millones de USD,76
-indice_de_precios_al_consumidor,Precios y tasas de interés,Índice de Precios al Consumidor (2016=100),2016=100,78
-variacion_mensual_inflacion_total,Precios y tasas de interés,Variación mensual inflación total,%,79
-variacion_acumulada_en_el_ano_inflacion_total,Precios y tasas de interés,Variación acumulada en el año inflación total,%,80
-variacion_a_doce_meses_inflacion_total,Precios y tasas de interés,Variación a doce meses inflación total,%,81
-indice_nucleo,Precios y tasas de interés,Índice Núcleo (2016=100),2016=100,82
-variacion_mensual_inflacion_nucleo,Precios y tasas de interés,Variación mensual inflación núcleo,%,83
-variacion_acumulada_en_el_ano_inflacion_nucleo,Precios y tasas de interés,Variación acumulada en el año inflación núcleo,%,84
-variacion_a_doce_meses_inflacion_nucleo,Precios y tasas de interés,Variación a doce meses inflación núcleo,%,85
-indice_subyacente,Precios y tasas de interés,Índice Subyacente (2016=100),2016=100,86
-variacion_mensual_inflacion_subyacente,Precios y tasas de interés,Variación mensual inflación subyacente,%,87
-variacion_acumulada_en_el_ano_inflacion_subyacente,Precios y tasas de interés,Variación acumulada en el año inflación subyacente,%,88
-variacion_a_doce_meses_inflacion_subyacente,Precios y tasas de interés,Variación a doce meses inflación subyacente,%,89
-tasas_premio_de_reporto_del_bcb_moneda_nacional,Precios y tasas de interés,Tasas premio de reporto del BCB > Moneda nacional (%),%,91
-tasas_premio_de_reporto_del_bcb_moneda_extranjera,Precios y tasas de interés,Tasas premio de reporto del BCB > Moneda extranjera (%),%,92
-ahorro_en_el_sistema_financiero,Operaciones del sistema financiero (saldos en millones de USD),Ahorro en el Sistema Financiero,millones de USD,94
-ahorro_en_el_sistema_financiero_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Ahorro en el Sistema Financiero > Moneda nacional,millones de USD,95
-ahorro_en_el_sistema_financiero_pro_memoria_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Ahorro en el Sistema Financiero > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,96
-ahorro_en_el_sistema_financiero_moneda_extranjera,Operaciones del sistema financiero (saldos en millones de USD),Ahorro en el Sistema Financiero > Moneda extranjera,millones de USD,97
-ahorro_en_el_sistema_financiero_bolivianizacion,Operaciones del sistema financiero (saldos en millones de USD),Ahorro en el Sistema Financiero > Bolivianización (%),%,98
-depositos_en_entidades_de_intermediacion_financiera,Operaciones del sistema financiero (saldos en millones de USD),Depósitos en entidades de intermediación financiera,millones de USD,99
-depositos_en_entidades_de_intermediacion_financiera_moneda_n,Operaciones del sistema financiero (saldos en millones de USD),Depósitos en entidades de intermediación financiera > Moneda nacional,millones de USD,100
-depositos_en_entidades_de_intermediacion_financiera_pro_memo,Operaciones del sistema financiero (saldos en millones de USD),Depósitos en entidades de intermediación financiera > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,101
-depositos_en_entidades_de_intermediacion_financiera_moneda_e,Operaciones del sistema financiero (saldos en millones de USD),Depósitos en entidades de intermediación financiera > Moneda extranjera,millones de USD,102
-depositos_en_entidades_de_intermediacion_financiera_bolivian,Operaciones del sistema financiero (saldos en millones de USD),Depósitos en entidades de intermediación financiera > Bolivianización (%),%,103
-a_la_vista,Operaciones del sistema financiero (saldos en millones de USD),A la vista,millones de USD,104
-a_la_vista_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),A la vista > Moneda nacional,millones de USD,105
-a_la_vista_pro_memoria_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),A la vista > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,106
-a_la_vista_moneda_extranjera,Operaciones del sistema financiero (saldos en millones de USD),A la vista > Moneda extranjera,millones de USD,107
-a_la_vista_bolivianizacion,Operaciones del sistema financiero (saldos en millones de USD),A la vista > Bolivianización (%),%,108
-caja_de_ahorro,Operaciones del sistema financiero (saldos en millones de USD),Caja de ahorro,millones de USD,109
-caja_de_ahorro_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Caja de ahorro > Moneda nacional,millones de USD,110
-caja_de_ahorro_pro_memoria_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Caja de ahorro > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,111
-caja_de_ahorro_moneda_extranjera,Operaciones del sistema financiero (saldos en millones de USD),Caja de ahorro > Moneda extranjera,millones de USD,112
-caja_de_ahorro_bolivianizacion,Operaciones del sistema financiero (saldos en millones de USD),Caja de ahorro > Bolivianización (%),%,113
-plazo,Operaciones del sistema financiero (saldos en millones de USD),Plazo,millones de USD,114
-plazo_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Plazo > Moneda nacional,millones de USD,115
-plazo_pro_memoria_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Plazo > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,116
-plazo_moneda_extranjera,Operaciones del sistema financiero (saldos en millones de USD),Plazo > Moneda extranjera,millones de USD,117
-plazo_bolivianizacion,Operaciones del sistema financiero (saldos en millones de USD),Plazo > Bolivianización (%),%,118
-otros,Operaciones del sistema financiero (saldos en millones de USD),Otros,millones de USD,119
-otros_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Otros > Moneda nacional,millones de USD,120
-otros_pro_memoria_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Otros > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,121
-otros_moneda_extranjera,Operaciones del sistema financiero (saldos en millones de USD),Otros > Moneda extranjera,millones de USD,122
-otros_bolivianizacion,Operaciones del sistema financiero (saldos en millones de USD),Otros > Bolivianización (%),%,123
-encaje_constituido_por_el_sistema_financiero,Operaciones del sistema financiero (saldos en millones de USD),Encaje constituido por el sistema financiero (en millones de USD),millones de USD,124
-encaje_constituido_por_el_sistema_financiero_efectivo_mn_ufv,Operaciones del sistema financiero (saldos en millones de USD),"Encaje constituido por el sistema financiero (en millones de USD) > Efectivo MN, UFV",millones de USD,125
-encaje_constituido_por_el_sistema_financiero_pro_memoria_mon,Operaciones del sistema financiero (saldos en millones de USD),Encaje constituido por el sistema financiero (en millones de USD) > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,126
-encaje_constituido_por_el_sistema_financiero_titulos_mn_ufv,Operaciones del sistema financiero (saldos en millones de USD),"Encaje constituido por el sistema financiero (en millones de USD) > Títulos MN, UFV",millones de USD,127
-encaje_constituido_por_el_sistema_financiero_pro_memoria_mon_2,Operaciones del sistema financiero (saldos en millones de USD),Encaje constituido por el sistema financiero (en millones de USD) > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,128
-encaje_constituido_por_el_sistema_financiero_efectivo_me_mvd,Operaciones del sistema financiero (saldos en millones de USD),"Encaje constituido por el sistema financiero (en millones de USD) > Efectivo ME, MVDOL",millones de USD,129
-encaje_constituido_por_el_sistema_financiero_titulos_me_mvdo,Operaciones del sistema financiero (saldos en millones de USD),"Encaje constituido por el sistema financiero (en millones de USD) > Títulos ME, MVDOL",millones de USD,130
-excedente_de_encaje_en_el_bcb_del_sistema_financiero,Operaciones del sistema financiero (saldos en millones de USD),"Excedente de Encaje en el BCB del sistema financiero (en efectivo, en millones de USD)",millones de USD,131
+indice_de_precios_al_consumidor,Precios y tasas de interés,Índice de Precios al Consumidor (2016=100),2016=100,71
+variacion_mensual_inflacion_total,Precios y tasas de interés,Variación mensual inflación total,%,72
+variacion_acumulada_en_el_ano_inflacion_total,Precios y tasas de interés,Variación acumulada en el año inflación total,%,73
+variacion_a_doce_meses_inflacion_total,Precios y tasas de interés,Variación a doce meses inflación total,%,74
+indice_nucleo,Precios y tasas de interés,Índice Núcleo (2016=100),2016=100,75
+variacion_mensual_inflacion_nucleo,Precios y tasas de interés,Variación mensual inflación núcleo,%,76
+variacion_acumulada_en_el_ano_inflacion_nucleo,Precios y tasas de interés,Variación acumulada en el año inflación núcleo,%,77
+variacion_a_doce_meses_inflacion_nucleo,Precios y tasas de interés,Variación a doce meses inflación núcleo,%,78
+indice_subyacente,Precios y tasas de interés,Índice Subyacente (2016=100),2016=100,79
+variacion_mensual_inflacion_subyacente,Precios y tasas de interés,Variación mensual inflación subyacente,%,80
+variacion_acumulada_en_el_ano_inflacion_subyacente,Precios y tasas de interés,Variación acumulada en el año inflación subyacente,%,81
+variacion_a_doce_meses_inflacion_subyacente,Precios y tasas de interés,Variación a doce meses inflación subyacente,%,82
+tasas_premio_de_reporto_del_bcb_moneda_nacional,Precios y tasas de interés,Tasas premio de reporto del BCB > Moneda nacional (%),%,84
+tasas_premio_de_reporto_del_bcb_moneda_extranjera,Precios y tasas de interés,Tasas premio de reporto del BCB > Moneda extranjera (%),%,85
+ahorro_en_el_sistema_financiero,Operaciones del sistema financiero (saldos en millones de USD),Ahorro en el Sistema Financiero,millones de USD,87
+ahorro_en_el_sistema_financiero_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Ahorro en el Sistema Financiero > Moneda nacional,millones de USD,88
+ahorro_en_el_sistema_financiero_pro_memoria_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Ahorro en el Sistema Financiero > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,89
+ahorro_en_el_sistema_financiero_moneda_extranjera,Operaciones del sistema financiero (saldos en millones de USD),Ahorro en el Sistema Financiero > Moneda extranjera,millones de USD,90
+ahorro_en_el_sistema_financiero_bolivianizacion,Operaciones del sistema financiero (saldos en millones de USD),Ahorro en el Sistema Financiero > Bolivianización (%),%,91
+depositos_en_entidades_de_intermediacion_financiera,Operaciones del sistema financiero (saldos en millones de USD),Depósitos en entidades de intermediación financiera,millones de USD,92
+depositos_en_entidades_de_intermediacion_financiera_moneda_n,Operaciones del sistema financiero (saldos en millones de USD),Depósitos en entidades de intermediación financiera > Moneda nacional,millones de USD,93
+depositos_en_entidades_de_intermediacion_financiera_pro_memo,Operaciones del sistema financiero (saldos en millones de USD),Depósitos en entidades de intermediación financiera > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,94
+depositos_en_entidades_de_intermediacion_financiera_moneda_e,Operaciones del sistema financiero (saldos en millones de USD),Depósitos en entidades de intermediación financiera > Moneda extranjera,millones de USD,95
+depositos_en_entidades_de_intermediacion_financiera_bolivian,Operaciones del sistema financiero (saldos en millones de USD),Depósitos en entidades de intermediación financiera > Bolivianización (%),%,96
+a_la_vista,Operaciones del sistema financiero (saldos en millones de USD),A la vista,millones de USD,97
+a_la_vista_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),A la vista > Moneda nacional,millones de USD,98
+a_la_vista_pro_memoria_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),A la vista > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,99
+a_la_vista_moneda_extranjera,Operaciones del sistema financiero (saldos en millones de USD),A la vista > Moneda extranjera,millones de USD,100
+a_la_vista_bolivianizacion,Operaciones del sistema financiero (saldos en millones de USD),A la vista > Bolivianización (%),%,101
+caja_de_ahorro,Operaciones del sistema financiero (saldos en millones de USD),Caja de ahorro,millones de USD,102
+caja_de_ahorro_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Caja de ahorro > Moneda nacional,millones de USD,103
+caja_de_ahorro_pro_memoria_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Caja de ahorro > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,104
+caja_de_ahorro_moneda_extranjera,Operaciones del sistema financiero (saldos en millones de USD),Caja de ahorro > Moneda extranjera,millones de USD,105
+caja_de_ahorro_bolivianizacion,Operaciones del sistema financiero (saldos en millones de USD),Caja de ahorro > Bolivianización (%),%,106
+plazo,Operaciones del sistema financiero (saldos en millones de USD),Plazo,millones de USD,107
+plazo_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Plazo > Moneda nacional,millones de USD,108
+plazo_pro_memoria_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Plazo > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,109
+plazo_moneda_extranjera,Operaciones del sistema financiero (saldos en millones de USD),Plazo > Moneda extranjera,millones de USD,110
+plazo_bolivianizacion,Operaciones del sistema financiero (saldos en millones de USD),Plazo > Bolivianización (%),%,111
+otros,Operaciones del sistema financiero (saldos en millones de USD),Otros,millones de USD,112
+otros_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Otros > Moneda nacional,millones de USD,113
+otros_pro_memoria_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Otros > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,114
+otros_moneda_extranjera,Operaciones del sistema financiero (saldos en millones de USD),Otros > Moneda extranjera,millones de USD,115
+otros_bolivianizacion,Operaciones del sistema financiero (saldos en millones de USD),Otros > Bolivianización (%),%,116
+encaje_constituido_por_el_sistema_financiero,Operaciones del sistema financiero (saldos en millones de USD),Encaje constituido por el sistema financiero (en millones de USD),millones de USD,117
+encaje_constituido_por_el_sistema_financiero_efectivo_mn_ufv,Operaciones del sistema financiero (saldos en millones de USD),"Encaje constituido por el sistema financiero (en millones de USD) > Efectivo MN, UFV",millones de USD,118
+encaje_constituido_por_el_sistema_financiero_pro_memoria_mon,Operaciones del sistema financiero (saldos en millones de USD),Encaje constituido por el sistema financiero (en millones de USD) > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,119
+encaje_constituido_por_el_sistema_financiero_titulos_mn_ufv,Operaciones del sistema financiero (saldos en millones de USD),"Encaje constituido por el sistema financiero (en millones de USD) > Títulos MN, UFV",millones de USD,120
+encaje_constituido_por_el_sistema_financiero_pro_memoria_mon_2,Operaciones del sistema financiero (saldos en millones de USD),Encaje constituido por el sistema financiero (en millones de USD) > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,121
+encaje_constituido_por_el_sistema_financiero_efectivo_me_mvd,Operaciones del sistema financiero (saldos en millones de USD),"Encaje constituido por el sistema financiero (en millones de USD) > Efectivo ME, MVDOL",millones de USD,122
+encaje_constituido_por_el_sistema_financiero_titulos_me_mvdo,Operaciones del sistema financiero (saldos en millones de USD),"Encaje constituido por el sistema financiero (en millones de USD) > Títulos ME, MVDOL",millones de USD,123
+excedente_de_encaje_en_el_bcb_del_sistema_financiero,Operaciones del sistema financiero (saldos en millones de USD),"Excedente de Encaje en el BCB del sistema financiero (en efectivo, en millones de USD)",millones de USD,124
+excedente_de_encaje_en_el_bcb_del_sistema_financiero_mn_ufv,Operaciones del sistema financiero (saldos en millones de USD),"Excedente de Encaje en el BCB del sistema financiero (en efectivo, en millones de USD) > MN, UFV",millones de USD,125
+excedente_de_encaje_en_el_bcb_del_sistema_financiero_pro_mem,Operaciones del sistema financiero (saldos en millones de USD),"Excedente de Encaje en el BCB del sistema financiero (en efectivo, en millones de USD) > Pro Memoria: Moneda nacional (en millones de Bs)",millones de Bs,126
+excedente_de_encaje_en_el_bcb_del_sistema_financiero_me_mvdo,Operaciones del sistema financiero (saldos en millones de USD),"Excedente de Encaje en el BCB del sistema financiero (en efectivo, en millones de USD) > ME, MVDOL",millones de USD,127
+credito_del_sistema_financiero_al_sector_privado,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero al sector privado (en millones de USD),millones de USD,128
+credito_del_sistema_financiero_al_sector_privado_moneda_naci,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero al sector privado (en millones de USD) > Moneda nacional,millones de USD,129
+credito_del_sistema_financiero_al_sector_privado_pro_memoria,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero al sector privado (en millones de USD) > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,130
+credito_del_sistema_financiero_al_sector_privado_moneda_extr,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero al sector privado (en millones de USD) > Moneda extranjera,millones de USD,131
+credito_del_sistema_financiero_al_sector_privado_bolivianiza,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero al sector privado (en millones de USD) > Bolivianización (%),%,132
 credito_a_empresas_publicas,Operaciones del sistema financiero (saldos en millones de USD),Crédito a Empresas públicas,millones de USD,132
-excedente_de_encaje_en_el_bcb_del_sistema_financiero_mn_ufv,Operaciones del sistema financiero (saldos en millones de USD),"Excedente de Encaje en el BCB del sistema financiero (en efectivo, en millones de USD) > MN, UFV",millones de USD,132
 credito_a_empresas_publicas_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Crédito a Empresas públicas > Moneda nacional,millones de USD,133
-excedente_de_encaje_en_el_bcb_del_sistema_financiero_pro_mem,Operaciones del sistema financiero (saldos en millones de USD),"Excedente de Encaje en el BCB del sistema financiero (en efectivo, en millones de USD) > Pro Memoria: Moneda nacional (en millones de Bs)",millones de Bs,133
+credito_del_sistema_financiero_a_empresas_publicas,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Empresas públicas,millones de USD,133
+credito_del_sistema_financiero_a_empresas_publicas_moneda_na,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Empresas públicas > Moneda nacional,millones de USD,134
 credito_a_empresas_publicas_pro_memoria_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Crédito a Empresas públicas > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,134
-excedente_de_encaje_en_el_bcb_del_sistema_financiero_me_mvdo,Operaciones del sistema financiero (saldos en millones de USD),"Excedente de Encaje en el BCB del sistema financiero (en efectivo, en millones de USD) > ME, MVDOL",millones de USD,134
-credito_del_sistema_financiero_al_sector_privado,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero al sector privado (en millones de USD),millones de USD,135
 credito_a_empresas_publicas_moneda_extranjera,Operaciones del sistema financiero (saldos en millones de USD),Crédito a Empresas públicas > Moneda extranjera,millones de USD,135
-credito_del_sistema_financiero_al_sector_privado_moneda_naci,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero al sector privado (en millones de USD) > Moneda nacional,millones de USD,136
+credito_del_sistema_financiero_a_empresas_publicas_pro_memor,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Empresas públicas > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,135
+credito_del_sistema_financiero_a_empresas_publicas_moneda_ex,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Empresas públicas > Moneda extranjera,millones de USD,136
 credito_a_gobernaciones_y_municipios,Operaciones del sistema financiero (saldos en millones de USD),Crédito a Gobernaciones y Municipios,millones de USD,136
 credito_a_gobernaciones_y_municipios_moneda_nacional,Operaciones del sistema financiero (saldos en millones de USD),Crédito a Gobernaciones y Municipios > Moneda nacional,millones de USD,137
-credito_del_sistema_financiero_al_sector_privado_pro_memoria,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero al sector privado (en millones de USD) > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,137
+credito_del_sistema_financiero_a_gobernaciones_y_municipios,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Gobernaciones y Municipios,millones de USD,137
+credito_del_sistema_financiero_a_gobernaciones_y_municipios_,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Gobernaciones y Municipios > Moneda nacional,millones de USD,138
 credito_a_gobernaciones_y_municipios_pro_memoria_moneda_naci,Operaciones del sistema financiero (saldos en millones de USD),Crédito a Gobernaciones y Municipios > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,138
-credito_del_sistema_financiero_al_sector_privado_moneda_extr,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero al sector privado (en millones de USD) > Moneda extranjera,millones de USD,138
 credito_a_gobernaciones_y_municipios_moneda_extranjera,Operaciones del sistema financiero (saldos en millones de USD),Crédito a Gobernaciones y Municipios > Moneda extranjera,millones de USD,139
-credito_del_sistema_financiero_al_sector_privado_bolivianiza,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero al sector privado (en millones de USD) > Bolivianización (%),%,139
-credito_del_sistema_financiero_a_empresas_publicas,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Empresas públicas,millones de USD,140
-credito_del_sistema_financiero_a_empresas_publicas_moneda_na,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Empresas públicas > Moneda nacional,millones de USD,141
-credito_del_sistema_financiero_a_empresas_publicas_pro_memor,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Empresas públicas > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,142
-credito_del_sistema_financiero_a_empresas_publicas_moneda_ex,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Empresas públicas > Moneda extranjera,millones de USD,143
-credito_del_sistema_financiero_a_gobernaciones_y_municipios,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Gobernaciones y Municipios,millones de USD,144
-credito_del_sistema_financiero_a_gobernaciones_y_municipios_,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Gobernaciones y Municipios > Moneda nacional,millones de USD,145
-credito_del_sistema_financiero_a_gobernaciones_y_municipios__2,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Gobernaciones y Municipios > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,146
-credito_del_sistema_financiero_a_gobernaciones_y_municipios__3,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Gobernaciones y Municipios > Moneda extranjera,millones de USD,147
-reservas_internacionales_brutas,Operaciones con el exterior (saldos y flujos en millones de USD),Reservas Internacionales Brutas (I + II + III + IV),millones de USD,149
-oro_en_toneladas,Operaciones con el exterior (saldos y flujos en millones de USD),Oro en toneladas (a + b),toneladas,150
-oro_en_toneladas_a_requerido_segun_ley_n1503,Operaciones con el exterior (saldos y flujos en millones de USD),Oro en toneladas (a + b) > a. Requerido según Ley N°1503,toneladas,151
-oro_en_toneladas_d_c_en_portafolio_de_inversion,Operaciones con el exterior (saldos y flujos en millones de USD),Oro en toneladas (a + b) > d/c En portafolio de inversión,toneladas,152
-oro_en_toneladas_b_oro_convertible_en_divisas,Operaciones con el exterior (saldos y flujos en millones de USD),Oro en toneladas (a + b) > b. Oro convertible en divisas,toneladas,153
-reservas_de_oro_neto_de_pasivos_en_toneladas,Operaciones con el exterior (saldos y flujos en millones de USD),Reservas de Oro neto de Pasivos en toneladas (a + b - c),toneladas,154
-reservas_de_oro_neto_de_pasivos_en_toneladas_c_pasivos_relac,Operaciones con el exterior (saldos y flujos en millones de USD),Reservas de Oro neto de Pasivos en toneladas (a + b - c) > c. Pasivos relacionados con operaciones con oro,toneladas,155
-i_oro,Operaciones con el exterior (saldos y flujos en millones de USD),I. Oro (d + e),millones de USD,156
-i_oro_d_requerido_segun_ley_n1503,Operaciones con el exterior (saldos y flujos en millones de USD),I. Oro (d + e) > d. Requerido según Ley N°1503,millones de USD,157
-i_oro_d_c_en_portafolio_de_inversion,Operaciones con el exterior (saldos y flujos en millones de USD),I. Oro (d + e) > d/c En portafolio de inversión,millones de USD,158
-i_oro_e_oro_convertible_en_divisas,Operaciones con el exterior (saldos y flujos en millones de USD),I. Oro (d + e) > e. Oro convertible en divisas,millones de USD,159
-reservas_de_oro_neto_de_pasivos,Operaciones con el exterior (saldos y flujos en millones de USD),Reservas de Oro neto de Pasivos (d + e - f),millones de USD,160
-reservas_de_oro_neto_de_pasivos_f_pasivos_relacionados_con_o,Operaciones con el exterior (saldos y flujos en millones de USD),Reservas de Oro neto de Pasivos (d + e - f) > f. Pasivos relacionados con operaciones con oro,millones de USD,161
-ii_divisas,Operaciones con el exterior (saldos y flujos en millones de USD),II. Divisas,millones de USD,162
-iii_deg,Operaciones con el exterior (saldos y flujos en millones de USD),III. DEG,millones de USD,163
-iv_posicion_con_el_fmi,Operaciones con el exterior (saldos y flujos en millones de USD),IV. Posición con el FMI,millones de USD,164
-iv_posicion_con_el_fmi_g_obligaciones_de_reservas,Operaciones con el exterior (saldos y flujos en millones de USD),IV. Posición con el FMI > g. Obligaciones de reservas,millones de USD,165
-v_reservas_internacionales_netas,Operaciones con el exterior (saldos y flujos en millones de USD),V. Reservas Internacionales Netas (I + II + III + IV - g),millones de USD,166
-v_reservas_internacionales_netas_d_c_recursos_de_alta_liquid,Operaciones con el exterior (saldos y flujos en millones de USD),V. Reservas Internacionales Netas (I + II + III + IV - g) > d/c Recursos de Alta Liquidez (I.e + II),millones de USD,167
-vi_reservas_internacionales_netas_incluyendo_obligaciones_re,Operaciones con el exterior (saldos y flujos en millones de USD),VI. Reservas Internacionales Netas incluyendo obligaciones relativas al oro (V - f),millones de USD,168
-vii_activos_externos_netos_de_entidades_financieras_de_inter,Operaciones con el exterior (saldos y flujos en millones de USD),VII. Activos externos netos de entidades financieras de intermediación,millones de USD,169
-vii_activos_externos_netos_de_entidades_financieras_de_inter_2,Operaciones con el exterior (saldos y flujos en millones de USD),VII. Activos externos netos de entidades financieras de intermediación > d/c Fondo RAL en ME,millones de USD,170
-viii_fondo_para_la_revolucion_industrial_productiva,Operaciones con el exterior (saldos y flujos en millones de USD),VIII. Fondo para la Revolución Industrial Productiva (FINPRO),millones de USD,171
-ix_fondos_de_proteccion,Operaciones con el exterior (saldos y flujos en millones de USD),IX. Fondos de Protección (FPA y FPAH en ME),millones de USD,172
-x_fondo_para_la_inversion_exploracion_y_explotacion_de_hidro,Operaciones con el exterior (saldos y flujos en millones de USD),X. Fondo Para la Inversión Exploración y Explotación de Hidrocarburos (FPIEEH),millones de USD,173
-total_activos_externos,Operaciones con el exterior (saldos y flujos en millones de USD),Total Activos Externos (V + VII + VIII + IX + X),millones de USD,174
-adjudicacion_de_dolares_en_el_bolsin_sistema_financiero,Operaciones con el exterior (saldos y flujos en millones de USD),Adjudicación de dólares en el Bolsín - Sistema Financiero,millones de USD,175
-adjudicacion_de_dolares_en_el_bolsin_sector_privado,Operaciones con el exterior (saldos y flujos en millones de USD),Adjudicación de dólares en el Bolsín - Sector Privado,millones de USD,176
-adjudicacion_de_dolares_en_ventas_directas_sistema_financier,Operaciones con el exterior (saldos y flujos en millones de USD),Adjudicación de dólares en Ventas Directas - Sistema Financiero,millones de USD,177
-adjudicacion_de_dolares_en_ventas_directas_sector_privado,Operaciones con el exterior (saldos y flujos en millones de USD),Adjudicación de dólares en Ventas Directas - Sector Privado,millones de USD,178
-compras_de_dolares_al_sistema_financiero_por_el_bcb,Operaciones con el exterior (saldos y flujos en millones de USD),Compras de dólares al Sistema Financiero por el BCB,millones de USD,179
-transferencias_del_exterior_al_sistema_financiero_a_traves_d,Operaciones con el exterior (saldos y flujos en millones de USD),Transferencias del exterior al Sistema Financiero a través del BCB,millones de USD,180
-transferencias_del_sistema_financiero_al_exterior_a_traves_d,Operaciones con el exterior (saldos y flujos en millones de USD),Transferencias del Sistema Financiero al exterior a través del BCB,millones de USD,181
-transferencias_al_exterior_a_traves_del_sistema_financiero,Operaciones con el exterior (saldos y flujos en millones de USD),Transferencias al exterior a través del sistema financiero,millones de USD,182
-transferencias_del_exterior_a_traves_del_sistema_financiero,Operaciones con el exterior (saldos y flujos en millones de USD),Transferencias del exterior a través del sistema financiero,millones de USD,183
-tipo_de_cambio_de_venta_en_el_bolsin,Tipos de cambio y valor de la UFV,Tipo de cambio de venta en el Bolsín (Bs/USD),Bs/USD,185
-tipo_de_cambio_oficial_compra_bcb,Tipos de cambio y valor de la UFV,Tipo de Cambio Oficial compra BCB (Bs/USD),Bs/USD,186
-tipo_de_cambio_oficial,Tipos de cambio y valor de la UFV,Tipo de Cambio Oficial (Bs/USD),Bs/USD,187
-valor_referencial_de_venta_del_dolar_estadounidense,Tipos de cambio y valor de la UFV,Valor referencial de venta del dólar estadounidense,Bs/USD,188
-valor_referencial_de_compra_del_dolar_estadounidense,Tipos de cambio y valor de la UFV,Valor referencial de compra del dólar estadounidense,Bs/USD,189
-indice_de_tipo_de_cambio_real,Tipos de cambio y valor de la UFV,Índice de tipo de cambio real (base diciembre 2022=100),base diciembre 2022=100,190
+credito_del_sistema_financiero_a_gobernaciones_y_municipios__2,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Gobernaciones y Municipios > Pro Memoria: Moneda nacional (en millones de Bs),millones de Bs,139
+credito_del_sistema_financiero_a_gobernaciones_y_municipios__3,Operaciones del sistema financiero (saldos en millones de USD),Crédito del sistema financiero a Gobernaciones y Municipios > Moneda extranjera,millones de USD,140
+reservas_internacionales_brutas,Operaciones con el exterior (saldos y flujos en millones de USD),Reservas Internacionales Brutas (I + II + III + IV),millones de USD,142
+oro_en_toneladas,Operaciones con el exterior (saldos y flujos en millones de USD),Oro en toneladas (a + b),toneladas,143
+oro_en_toneladas_a_requerido_segun_ley_n1503,Operaciones con el exterior (saldos y flujos en millones de USD),Oro en toneladas (a + b) > a. Requerido según Ley N°1503,toneladas,144
+oro_en_toneladas_d_c_en_portafolio_de_inversion,Operaciones con el exterior (saldos y flujos en millones de USD),Oro en toneladas (a + b) > d/c En portafolio de inversión,toneladas,145
+oro_en_toneladas_b_oro_convertible_en_divisas,Operaciones con el exterior (saldos y flujos en millones de USD),Oro en toneladas (a + b) > b. Oro convertible en divisas,toneladas,146
+reservas_de_oro_neto_de_pasivos_en_toneladas,Operaciones con el exterior (saldos y flujos en millones de USD),Reservas de Oro neto de Pasivos en toneladas (a + b - c),toneladas,147
+reservas_de_oro_neto_de_pasivos_en_toneladas_c_pasivos_relac,Operaciones con el exterior (saldos y flujos en millones de USD),Reservas de Oro neto de Pasivos en toneladas (a + b - c) > c. Pasivos relacionados con operaciones con oro,toneladas,148
+i_oro,Operaciones con el exterior (saldos y flujos en millones de USD),I. Oro (d + e),millones de USD,149
+i_oro_d_requerido_segun_ley_n1503,Operaciones con el exterior (saldos y flujos en millones de USD),I. Oro (d + e) > d. Requerido según Ley N°1503,millones de USD,150
+i_oro_d_c_en_portafolio_de_inversion,Operaciones con el exterior (saldos y flujos en millones de USD),I. Oro (d + e) > d/c En portafolio de inversión,millones de USD,151
+i_oro_e_oro_convertible_en_divisas,Operaciones con el exterior (saldos y flujos en millones de USD),I. Oro (d + e) > e. Oro convertible en divisas,millones de USD,152
+reservas_de_oro_neto_de_pasivos,Operaciones con el exterior (saldos y flujos en millones de USD),Reservas de Oro neto de Pasivos (d + e - f),millones de USD,153
+reservas_de_oro_neto_de_pasivos_f_pasivos_relacionados_con_o,Operaciones con el exterior (saldos y flujos en millones de USD),Reservas de Oro neto de Pasivos (d + e - f) > f. Pasivos relacionados con operaciones con oro,millones de USD,154
+ii_divisas,Operaciones con el exterior (saldos y flujos en millones de USD),II. Divisas,millones de USD,155
+iii_deg,Operaciones con el exterior (saldos y flujos en millones de USD),III. DEG,millones de USD,156
+iv_posicion_con_el_fmi,Operaciones con el exterior (saldos y flujos en millones de USD),IV. Posición con el FMI,millones de USD,157
+iv_posicion_con_el_fmi_g_obligaciones_de_reservas,Operaciones con el exterior (saldos y flujos en millones de USD),IV. Posición con el FMI > g. Obligaciones de reservas,millones de USD,158
+v_reservas_internacionales_netas,Operaciones con el exterior (saldos y flujos en millones de USD),V. Reservas Internacionales Netas (I + II + III + IV - g),millones de USD,159
+v_reservas_internacionales_netas_d_c_recursos_de_alta_liquid,Operaciones con el exterior (saldos y flujos en millones de USD),V. Reservas Internacionales Netas (I + II + III + IV - g) > d/c Recursos de Alta Liquidez (I.e + II),millones de USD,160
+vi_reservas_internacionales_netas_incluyendo_obligaciones_re,Operaciones con el exterior (saldos y flujos en millones de USD),VI. Reservas Internacionales Netas incluyendo obligaciones relativas al oro (V - f),millones de USD,161
+vii_activos_externos_netos_de_entidades_financieras_de_inter,Operaciones con el exterior (saldos y flujos en millones de USD),VII. Activos externos netos de entidades financieras de intermediación,millones de USD,162
+vii_activos_externos_netos_de_entidades_financieras_de_inter_2,Operaciones con el exterior (saldos y flujos en millones de USD),VII. Activos externos netos de entidades financieras de intermediación > d/c Fondo RAL en ME,millones de USD,163
+viii_fondo_para_la_revolucion_industrial_productiva,Operaciones con el exterior (saldos y flujos en millones de USD),VIII. Fondo para la Revolución Industrial Productiva (FINPRO),millones de USD,164
+ix_fondos_de_proteccion,Operaciones con el exterior (saldos y flujos en millones de USD),IX. Fondos de Protección (FPA y FPAH en ME),millones de USD,165
+x_fondo_para_la_inversion_exploracion_y_explotacion_de_hidro,Operaciones con el exterior (saldos y flujos en millones de USD),X. Fondo Para la Inversión Exploración y Explotación de Hidrocarburos (FPIEEH),millones de USD,166
+total_activos_externos,Operaciones con el exterior (saldos y flujos en millones de USD),Total Activos Externos (V + VII + VIII + IX + X),millones de USD,167
+adjudicacion_de_dolares_en_el_bolsin_sistema_financiero,Operaciones con el exterior (saldos y flujos en millones de USD),Adjudicación de dólares en el Bolsín - Sistema Financiero,millones de USD,168
+adjudicacion_de_dolares_en_el_bolsin_sector_privado,Operaciones con el exterior (saldos y flujos en millones de USD),Adjudicación de dólares en el Bolsín - Sector Privado,millones de USD,169
+adjudicacion_de_dolares_en_ventas_directas_sistema_financier,Operaciones con el exterior (saldos y flujos en millones de USD),Adjudicación de dólares en Ventas Directas - Sistema Financiero,millones de USD,170
+adjudicacion_de_dolares_en_ventas_directas_sector_privado,Operaciones con el exterior (saldos y flujos en millones de USD),Adjudicación de dólares en Ventas Directas - Sector Privado,millones de USD,171
+compras_de_dolares_al_sistema_financiero_por_el_bcb,Operaciones con el exterior (saldos y flujos en millones de USD),Compras de dólares al Sistema Financiero por el BCB,millones de USD,172
+transferencias_del_exterior_al_sistema_financiero_a_traves_d,Operaciones con el exterior (saldos y flujos en millones de USD),Transferencias del exterior al Sistema Financiero a través del BCB,millones de USD,173
+transferencias_del_sistema_financiero_al_exterior_a_traves_d,Operaciones con el exterior (saldos y flujos en millones de USD),Transferencias del Sistema Financiero al exterior a través del BCB,millones de USD,174
+transferencias_al_exterior_a_traves_del_sistema_financiero,Operaciones con el exterior (saldos y flujos en millones de USD),Transferencias al exterior a través del sistema financiero,millones de USD,175
+transferencias_del_exterior_a_traves_del_sistema_financiero,Operaciones con el exterior (saldos y flujos en millones de USD),Transferencias del exterior a través del sistema financiero,millones de USD,176
+tipo_de_cambio_de_venta_en_el_bolsin,Tipos de cambio y valor de la UFV,Tipo de cambio de venta en el Bolsín (Bs/USD),Bs/USD,178
+tipo_de_cambio_oficial_compra_bcb,Tipos de cambio y valor de la UFV,Tipo de Cambio Oficial compra BCB (Bs/USD),Bs/USD,179
+tipo_de_cambio_oficial,Tipos de cambio y valor de la UFV,Tipo de Cambio Oficial (Bs/USD),Bs/USD,180
+valor_referencial_de_venta_del_dolar_estadounidense,Tipos de cambio y valor de la UFV,Valor referencial de venta del dólar estadounidense,Bs/USD,181
+valor_referencial_de_compra_del_dolar_estadounidense,Tipos de cambio y valor de la UFV,Valor referencial de compra del dólar estadounidense,Bs/USD,182
+indice_de_tipo_de_cambio_real,Tipos de cambio y valor de la UFV,Índice de tipo de cambio real (base diciembre 2022=100),base diciembre 2022=100,183
+ufv,Tipos de cambio y valor de la UFV,UFV (Bs/UFV día hábil ),Bs/UFV día hábil,184
+ufv_2,Tipos de cambio y valor de la UFV,UFV (Bs/UFV último día del mes),Bs/UFV último día del mes,185
 ufv_4,Tipos de cambio y valor de la UFV,UFV (Bs/UFV día hábil ),Bs/UFV día hábil,191
 ufv_5,Tipos de cambio y valor de la UFV,UFV (Bs/UFV último día del mes),Bs/UFV último día del mes,192
