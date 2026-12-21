@@ -388,8 +388,18 @@ def parsear_oma(texto: str) -> dict[str, list[dict]]:
         k = m.group(1).lower()
         fila.update({f"bbv_{k}_prom_cvt_pct": num(m.group(2), us), f"bbv_{k}_reporto_pct": num(m.group(3), us),
                      f"bbv_{k}_min_pct": num(m.group(4), us), f"bbv_{k}_max_pct": num(m.group(5), us)})
-    if (m := re.search(rf"^Total\s+({NUMTOK})\b", t, re.M)):
-        fila["bbv_reporto_total_usd"] = num(m.group(1), us)
+    # Total del cuadro de la BBV (en dólares). Se busca DESPUÉS del título de la sección:
+    # antes hay otra línea 'Total' (vencimientos de reportos con el BCB, en bolivianos).
+    # pdfplumber a veces separa el primer dígito: 'Total 4 5.245.057' = 45.245.057.
+    i_bbv = t.find("BOLSA BOLIVIANA DE VALORES")
+    if i_bbv >= 0 and (m := re.search(r"^Total\s+((?:[\d.,]+\s+)*[\d.,]*\d)(?=\s|$)",
+                                         t[i_bbv:], re.M)):
+        partes = []
+        for p in m.group(1).split():
+            if not re.fullmatch(r"[\d.,]+", p) or (partes and re.search(r",\d+$", partes[-1])):
+                break                                 # termina en el primer valor completo
+            partes.append(p)
+        fila["bbv_reporto_total_usd"] = num("".join(partes), us)
 
     # --- Mercado internacional ------------------------------------------------------------
     # Esta sección no siempre sigue el separador decimal del resto del reporte: según el

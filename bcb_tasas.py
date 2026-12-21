@@ -6,7 +6,9 @@ El BCB publica cada día hábil un PDF ("TD") en:
 con tasas activas, pasivas, interbancarias, TRe y valores de venta directa.
 
 Este script:
-  1. Construye la URL del día (prueba las variantes de nombre que usa el BCB).
+  1. Busca el enlace exacto del día en la página de tasas (https://www.bcb.gob.bo/?q=tasas_interes);
+     si no está, prueba las variantes de nombre que usa el BCB ('TD_15 12 2026.pdf',
+     'TD_11 12 2026 (1).pdf'...).
   2. Descarga el PDF y lo guarda en  data/pdf/   (respaldo: nunca se pierde el dato).
   3. Guarda el texto completo en      data/txt/   (para revisar o re-procesar).
   4. Extrae las series clave y las agrega a data/tasas_bcb.csv (una fila por día).
@@ -23,10 +25,12 @@ Requisitos:  pip install requests pdfplumber pandas
 from __future__ import annotations
 
 import argparse
+import html
 import re
 import time
 from datetime import date, datetime, timedelta
 from pathlib import Path
+from urllib.parse import unquote, urljoin
 
 import pandas as pd
 import pdfplumber
@@ -36,6 +40,51 @@ BASE = "https://www.bcb.gob.bo/webdocs/tasas_interes/"
 DATA = Path(__file__).parent / "data"
 CSV = DATA / "tasas_bcb.csv"
 HEADERS = {"User-Agent": "Mozilla/5.0 (registro academico de tasas BCB)"}
+PAGINA = "https://www.bcb.gob.bo/?q=tasas_interes"
+RE_TD = re.compile(r"TD[ _]*(\d{1,2})[ _\-.]+(\d{1,2})[ _\-.]+(\d{4})[^/]*\.pdf$", re.I)
+_LISTADO: dict[date, list[str]] | None = None
+
+
+def listado(paginas: int = 3) -> dict[date, list[str]]:
+    """{fecha: [url del PDF]} según los enlaces de la página de tasas del BCB.
+    Se lee una sola vez por corrida. El BCB nombra los archivos de forma irregular
+    ('TD_15 12 2026.pdf', 'TD_11 12 2026 (1).pdf'), así que el enlace real es más
+    confiable que adivinar el nombre."""
+    global _LISTADO
+    if _LISTADO is not None:
+        return _LISTADO
+    _LISTADO = {}
+    for p in range(paginas):
+        url = PAGINA + (f"&page={p}" if p else "")
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=40)
+            r.raise_for_status()
+        except requests.RequestException as e:
+            print(f"  página de tasas {p}: no se pudo leer ({e})")
+            break
+        nuevos = 0
+        for m in re.finditer(r'href="([^"]+\.pdf)"', r.text, re.I):
+            u = urljoin(PAGINA, html.unescape(m.group(1)))
+            if "/tasas_interes/" not in u:
+                continue
+            t = RE_TD.search(unquote(u).rsplit("/", 1)[-1])
+            if not t:
+                continue
+            try:
+                d = date(int(t.group(3)), int(t.group(2)), int(t.group(1)))
+            except ValueError:
+                continue
+            _LISTADO.setdefault(d, [])
+            if u not in _LISTADO[d]:
+                _LISTADO[d].append(u)
+                nuevos += 1
+        if not nuevos:
+            break
+        time.sleep(1)
+    if _LISTADO:
+        print(f"  página de tasas: {len(_LISTADO)} días publicados "
+              f"({min(_LISTADO)} a {max(_LISTADO)})")
+    return _LISTADO
 
 NUM = re.compile(r"\d{1,3}[.,]\d{2}")  # 2.37 / 2,37 ; separa '1.743.20' -> 1.74, 3.20
 
@@ -62,7 +111,8 @@ def descargar_pdf(d: date) -> Path | None:
     destino = DATA / "pdf" / f"TD_{d.isoformat()}.pdf"
     if destino.exists():
         return destino
-    for url in urls_candidatas(d):
+    candidatas = listado().get(d, []) + [u for u in urls_candidatas(d) if u not in listado().get(d, [])]
+    for url in candidatas:
         r = None
         for k in range(3):                      # reintentos si el BCB tarda o se cae
             try:
@@ -211,13 +261,17 @@ def main() -> None:
     elif a.fecha:
         procesar(datetime.strptime(a.fecha, "%Y-%m-%d").date())
     else:
-        # Uso diario: hoy y los días hábiles de las últimas 3 semanas que aún no están
-        # en el CSV (el BCB suele subir estos PDF con varios días de retraso).
+        # Uso diario: los días hábiles de las últimas 8 semanas que aún no están en el CSV
+        # (el BCB sube estos PDF con varios días de retraso y a veces con otro nombre).
         hechas = set(pd.read_csv(CSV)["fecha"]) if CSV.exists() else set()
-        for k in range(21, -1, -1):
+        publicados = listado()
+        for k in range(56, -1, -1):
             d = date.today() - timedelta(days=k)
             if d.weekday() < 5 and d.isoformat() not in hechas:
-                procesar(d)
+                # Fuera de la página solo se adivina el nombre para los últimos 7 días
+                if d in publicados or k <= 7:
+                    procesar(d)
+                    time.sleep(1)  # cortesía con el servidor del BCB
 
 
 if __name__ == "__main__":
