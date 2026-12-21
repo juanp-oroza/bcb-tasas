@@ -63,10 +63,17 @@ def descargar_pdf(d: date) -> Path | None:
     if destino.exists():
         return destino
     for url in urls_candidatas(d):
-        try:
-            r = requests.get(url, headers=HEADERS, timeout=30)
-        except requests.RequestException as e:
-            print(f"  error de red con {url}: {e}")
+        r = None
+        for k in range(3):                      # reintentos si el BCB tarda o se cae
+            try:
+                r = requests.get(url, headers=HEADERS, timeout=30)
+                if r.status_code < 500:
+                    break
+            except (requests.ConnectionError, requests.Timeout) as e:
+                print(f"  error de red con {url} (intento {k + 1}): {e}")
+            if k < 2:
+                time.sleep(5 if k == 0 else 15)
+        if r is None:
             continue
         if r.status_code == 200 and r.content[:4] == b"%PDF":
             destino.parent.mkdir(parents=True, exist_ok=True)

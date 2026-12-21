@@ -67,10 +67,21 @@ MES_ABR = {m[:3]: i for m, i in MESES.items()}
 # --------------------------------------------------------------------------- #
 # Utilidades
 # --------------------------------------------------------------------------- #
-def get(url: str) -> requests.Response:
-    r = requests.get(url, headers=HEADERS, timeout=40)
-    r.raise_for_status()
-    return r
+def get(url: str, intentos: int = 3) -> requests.Response:
+    """GET con reintentos: si el BCB tarda, corta la conexión o responde 5xx, espera y
+    vuelve a intentar (5 s, 15 s). Un 404 u otro error 4xx no se reintenta."""
+    for k in range(intentos):
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=40)
+            if r.status_code < 500:
+                r.raise_for_status()
+                return r
+            error: Exception = requests.HTTPError(f"{r.status_code} en {url}", response=r)
+        except (requests.ConnectionError, requests.Timeout) as e:
+            error = e
+        if k < intentos - 1:
+            time.sleep(5 if k == 0 else 15)
+    raise error
 
 
 def n(s: str | None) -> float | None:
@@ -475,8 +486,28 @@ def parsear_oma(texto: str) -> dict[str, list[dict]]:
             "macro": list(macro.values())}
 
 
+def limpiar_erratas_fecha(csv: Path) -> None:
+    """Quita filas con la fecha mal escrita en el encabezado del BCB (p. ej. 25/01/2026 en
+    el reporte del 25/11/2026) que hayan quedado de versiones anteriores del script o de una
+    fusión de git: si la fecha está a más de 10 días del periodo informado, la fila se elimina
+    (la versión corregida de ese día ya está en la tabla)."""
+    if not csv.exists():
+        return
+    df = pd.read_csv(csv, low_memory=False)
+    if "periodo_info" not in df:
+        return
+    fin = pd.to_datetime(df["periodo_info"].astype(str).str.split(" a ").str[1],
+                         format="%d-%m-%Y", errors="coerce")
+    lejos = (pd.to_datetime(df["fecha"]) - fin).abs().dt.days > 10
+    if lejos.any():
+        print(f"OMA   se quitan {int(lejos.sum())} filas con fecha errada: "
+              f"{', '.join(df.loc[lejos, 'fecha'])}")
+        df.loc[~lejos].to_csv(csv, index=False)
+
+
 def guardar_oma(res: dict[str, list[dict]]) -> None:
     anexar(DATA / "oma_diario.csv", res.get("oma", []), ["fecha"], ["fecha"])
+    limpiar_erratas_fecha(DATA / "oma_diario.csv")
     anexar(DATA / "interbancario.csv", res.get("inter", []), ["fecha_operacion", "moneda", "segmento"],
            ["fecha_operacion", "segmento", "moneda"])
     anexar(DATA / "reportos_bcb.csv", res.get("reportos", []),
@@ -762,6 +793,7 @@ def main() -> None:
                     print(f"{d}: error ({e})")
     if not a.sin_subastas:
         subastas(historico=a.historico)
+    limpiar_erratas_fecha(DATA / "oma_diario.csv")
 
 
 if __name__ == "__main__":
