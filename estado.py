@@ -38,7 +38,8 @@ LOG = LOGS / "actualizar.log"
 NOMBRE = "bcb-tasas"
 NOMBRE_LARGO = "BCB – Tasas, OMA, subastas, estadísticas monetarias y tipo de cambio"
 TAREA_WINDOWS = "\\Scraping\\BCB"   # ruta de la tarea en el Programador de tareas (instalar_tarea.ps1)
-FRECUENCIA = "diaria, todos los días a las 23:45 (si la PC está apagada, corre al encenderla)"
+HORARIO = "03:40"
+FRECUENCIA = f"diaria, todos los días a las {HORARIO} (si la PC está apagada, corre al encenderla)"
 MAX_LOG = 5 * 1024 * 1024
 PASOS_SCRAPING = ["tasas", "oma", "estadisticas", "semanal", "tc"]
 
@@ -144,6 +145,7 @@ def actualizar_registro() -> None:
         "archivo_status": str(STATUS),
         "archivos_salida": [str(DATA / t) for t, _, _ in TABLAS] + [str(CARPETA / "BCB_datos.xlsx")],
         "frecuencia_esperada": FRECUENCIA,
+        "horario_programado": f"{HORARIO} todos los días (America/La_Paz)",
         "campos_criticos": criticos,
         "fuente": "https://www.bcb.gob.bo/ (y Monitor Cambiario de Bolivia para la vitrina de bancos)",
         "comando": str(CARPETA / "actualizar.bat"),

@@ -1,16 +1,24 @@
 @echo off
 REM Actualiza toda la base del BCB en esta compu y sube los datos nuevos a GitHub.
-REM La llama la tarea programada "BCB" (ver instalar_tarea.ps1); tambien se puede
+REM La llama la tarea programada "\Scraping\BCB" a las 03:40 (ver instalar_tarea.ps1); tambien se puede
 REM ejecutar a mano con doble clic. Cada corrida queda en logs\actualizar.log y su
 REM resultado en status.json (y en ..\scrapers_registry.json).
 chcp 65001 >nul
 cd /d "%~dp0"
 if not exist logs mkdir logs
 set PYTHONIOENCODING=utf-8
+set PYTHONUTF8=1
 set "LOG=logs\actualizar.log"
 
-where python >nul 2>nul
-if %errorlevel%==0 (set "PY=python") else (set "PY=py")
+REM La tarea programada pasa la ruta absoluta de python.exe como primer argumento.
+REM Si se ejecuta a mano (sin argumento), se usa el python del PATH.
+if "%~1"=="" goto py_del_path
+set "PY="%~1""
+goto py_listo
+:py_del_path
+set "PY=python"
+where python >nul 2>nul || set "PY=py"
+:py_listo
 
 REM Si el log pasa de 5 MB se archiva con la fecha y se empieza uno nuevo
 %PY% estado.py rotar

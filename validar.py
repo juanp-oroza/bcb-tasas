@@ -66,7 +66,7 @@ def fechas_limpias(df: pd.DataFrame, tabla: str, col: str) -> None:
     f = pd.to_datetime(df[col], errors="coerce")
     if (n := int(f.duplicated().sum())):
         anotar("ERROR", tabla, f"{n} fechas repetidas")
-    if (n := int((f.dt.weekday >= 5).sum())):
+    if (n := int((f.dt.day_of_week >= 5).sum())):
         anotar("ERROR", tabla, f"{n} fechas en fin de semana")
     if (n := int((f.dt.date > HOY).sum())):
         anotar("ERROR", tabla, f"{n} fechas en el futuro")
@@ -171,7 +171,7 @@ if (tc := leer("tc_cotizaciones")) is not None:
     f = pd.to_datetime(tc["fecha"])
     if (n := int(f.duplicated().sum())):
         anotar("ERROR", "tc_cotizaciones", f"{n} fechas repetidas")
-    if (n := int((f.dt.weekday >= 5).sum())):
+    if (n := int((f.dt.day_of_week >= 5).sum())):
         anotar("ERROR", "tc_cotizaciones", f"{n} fechas en fin de semana")
     rango(tc, "tc_cotizaciones", ["tc_oficial_bs_usd"], 5, 20)
     rango(tc, "tc_cotizaciones", ["ufv_bs"], 1, 10)

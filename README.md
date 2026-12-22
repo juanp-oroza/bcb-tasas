@@ -15,7 +15,7 @@ análisis económico y econométrico.
 | **Reportes procesados** | ~4.100 reportes diarios de OMA, ~2.050 resultados de subastas, ~650 reportes de tasas, ~1.100 reportes semanales y la Información Estadística Semanal |
 | **Cobertura** | Estadísticas monetarias: dic-1987 → hoy · Subastas: 2004 → hoy · Tipo de cambio: ene-2008 → hoy · Reporte diario de OMA: ene-2010 → hoy · Tasas TRe: ene-2024 → hoy · TCO por banco: jun-2026 → hoy |
 | **Frecuencia** | Diaria (días hábiles o calendario), semanal y mensual según la tabla |
-| **Actualización** | Automática, todos los días a las 23:45 (hora de Bolivia), en la compu del autor; los datos se suben a este repositorio al terminar, con control de calidad en cada corrida |
+| **Actualización** | Automática, todos los días a las 03:40 (hora de Bolivia), en la compu del autor; los datos se suben a este repositorio al terminar, con control de calidad en cada corrida |
 | **Fuente original** | Banco Central de Bolivia, [www.bcb.gob.bo](https://www.bcb.gob.bo) |
 | **Autor** | Juan Pablo Oroza Zambrana |
 
@@ -152,7 +152,7 @@ millones de USD), `dep_banc_usd_mill` y `dep_nobanc_usd_mill` (depósitos), y
 4. **Validación.** Se corrigen las erratas de fecha del BCB y se convierten los montos y tasas
    a valores numéricos. El texto de cada reporte se conserva en `data/txt/` para auditar
    cualquier valor contra la fuente.
-5. **Actualización.** Todos los días a las 23:45, la tarea de Windows `\Scraping\BCB` ejecuta
+5. **Actualización.** Todos los días a las 03:40, la tarea de Windows `\Scraping\BCB` ejecuta
    `actualizar.bat` en la compu del autor: corre los cinco scripts, regenera el Excel, valida la
    base y sube los datos nuevos a GitHub. Cada script revisa también los días recientes que el
    BCB haya publicado con retraso. Si la compu estaba apagada, la tarea corre apenas se enciende.
@@ -238,7 +238,7 @@ GitHub; si algo falla, muestra un aviso en pantalla. Al final de cada corrida es
 `status.json` (inicio y fin, estado `ok`/`parcial`/`error`, registros nuevos, fecha del dato más
 reciente, campos críticos vacíos y mensaje de error) y actualiza la entrada `bcb-tasas` de
 `..\scrapers_registry.json`, el registro común de todos los scrapers. Para que corra solo cada
-día a las 23:45:
+día a las 03:40:
 
 ```
 cd "C:\Users\juanp\.06 Datos y código\Data sets\Scraping\BCB"
