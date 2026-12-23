@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import json
 import re
 import time
 from datetime import date, datetime, timedelta
@@ -39,6 +40,7 @@ import requests
 BASE = "https://www.bcb.gob.bo/webdocs/tasas_interes/"
 DATA = Path(__file__).parent / "data"
 CSV = DATA / "tasas_bcb.csv"
+PUBLICACION = DATA / "tasas_publicacion.json"   # último día publicado en la página del BCB
 HEADERS = {"User-Agent": "Mozilla/5.0 (registro academico de tasas BCB)"}
 PAGINA = "https://www.bcb.gob.bo/?q=tasas_interes"
 RE_TD = re.compile(r"TD[ _]*(\d{1,2})[ _\-.]+(\d{1,2})[ _\-.]+(\d{4})[^/]*\.pdf$", re.I)
@@ -84,6 +86,12 @@ def listado(paginas: int = 3) -> dict[date, list[str]]:
     if _LISTADO:
         print(f"  página de tasas: {len(_LISTADO)} días publicados "
               f"({min(_LISTADO)} a {max(_LISTADO)})")
+        # validar.py lo usa para distinguir un atraso del BCB de un fallo del scraper
+        DATA.mkdir(exist_ok=True)
+        PUBLICACION.write_text(json.dumps({
+            "ultima_fecha_publicada": max(_LISTADO).isoformat(),
+            "revisado": datetime.now().astimezone().isoformat(timespec="seconds"),
+            "fuente": PAGINA}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return _LISTADO
 
 NUM = re.compile(r"\d{1,3}[.,]\d{2}")  # 2.37 / 2,37 ; separa '1.743.20' -> 1.74, 3.20

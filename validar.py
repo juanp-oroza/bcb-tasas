@@ -10,8 +10,9 @@ Uso:
 """
 from __future__ import annotations
 
+import json
 import sys
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 
 import numpy as np
@@ -110,7 +111,29 @@ if (oma := leer("oma_diario")) is not None:
 # Tasas TRe
 # --------------------------------------------------------------------------- #
 if (t := leer("tasas_bcb")) is not None:
-    frescura(t, "tasas_bcb", "fecha", 5)
+    # Si el BCB no publicó días nuevos en su página de tasas, el atraso es de la fuente
+    # (aviso); si publicó días que la base no tiene, es un fallo del scraper (error).
+    nivel_tasas = "ERROR"
+    pub = DATA / "tasas_publicacion.json"
+    if pub.exists():
+        try:
+            info = json.loads(pub.read_text(encoding="utf-8"))
+            revisado = datetime.fromisoformat(info["revisado"]).date()
+            ultima_pub = info["ultima_fecha_publicada"]
+            ultima_csv = str(pd.to_datetime(t["fecha"]).max().date())
+            if (HOY - revisado).days <= 2:
+                if ultima_csv >= ultima_pub:
+                    nivel_tasas = "ADVERTENCIA"
+                    if dias_habiles_desde(pd.Timestamp(ultima_csv)) > 5:
+                        anotar("ADVERTENCIA", "tasas_bcb", f"el BCB no publica tasas diarias desde el "
+                               f"{ultima_pub} (atraso de la fuente; la base tiene todo lo publicado)")
+                else:
+                    anotar("ERROR", "tasas_bcb", f"el BCB publicó hasta el {ultima_pub} pero la base "
+                                                 f"llega al {ultima_csv}")
+        except (ValueError, KeyError) as e:
+            anotar("ADVERTENCIA", "tasas_bcb", f"no se pudo leer tasas_publicacion.json ({e})")
+    if nivel_tasas == "ERROR":
+        frescura(t, "tasas_bcb", "fecha", 5)
     fechas_limpias(t, "tasas_bcb", "fecha")
     rango(t, "tasas_bcb", [c for c in t if c.startswith(("tre_", "interbancaria_", "venta_directa_"))
                            and c != "tre_vigencia"], -1, 30)

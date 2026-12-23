@@ -171,6 +171,17 @@ millones de USD), `dep_banc_usd_mill` y `dep_nobanc_usd_mill` (depósitos), y
 
 - **Huecos de la fuente:** las tasas TRe en PDF solo existen desde enero de 2024. En los
   listados de subastas del BCB casi no hay resultados entre **2018 y 2022**.
+- **Atrasos de publicación de las tasas diarias:** el BCB sube los PDF «TD» a su
+  [página de tasas](https://www.bcb.gob.bo/?q=tasas_interes) con días o semanas de retraso, a
+  veces con nombres irregulares (`TD_11 12 2026 (1).pdf`). Ejemplo: al 23-12-2026 el último
+  publicado era el del 15-12-2026; los del 16 al 22 de diciembre no existían en el servidor. El
+  scraper lee los enlaces de esa página y revisa las últimas 8 semanas en cada corrida, así que
+  los días atrasados se incorporan solos cuando aparecen. `bcb_tasas.py` anota en
+  `data/tasas_publicacion.json` el último día publicado: si la base ya lo tiene, `validar.py`
+  lo informa como aviso (atraso de la fuente) y no como error.
+- **Días sin operaciones interbancarias:** el cuadro del BCB lista también días sin operaciones
+  (incluso sábados), con «-» en todas las columnas; quedan como filas vacías en
+  `interbancario.csv` y no cuentan como datos faltantes.
 - **Cambios de cobertura:** algunas variables solo existen en ciertos años porque el BCB las
   agregó o dejó de publicarlas (p. ej. indicadores macro hasta 2016, reporto BBV desde 2018,
   MVDOL desde 2026). La comparabilidad entre segmentos interbancarios antes y después de
@@ -236,7 +247,8 @@ python bcb_tc.py --fecha 2026-12-13 --banco BISA
 `actualizar.bat` corre todo, guarda la salida en `logs/actualizar.log` y sube los datos a
 GitHub; si algo falla, muestra un aviso en pantalla. Al final de cada corrida escribe
 `status.json` (inicio y fin, estado `ok`/`parcial`/`error`, registros nuevos, fecha del dato más
-reciente, campos críticos vacíos y mensaje de error) y actualiza la entrada `bcb-tasas` de
+reciente, campos críticos vacíos, mensaje de error y, en `detalle.avisos`, los avisos que no
+cambian el estado, como un atraso de publicación del BCB) y actualiza la entrada `bcb-tasas` de
 `..\scrapers_registry.json`, el registro común de todos los scrapers. Para que corra solo cada
 día a las 03:40:
 

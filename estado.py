@@ -118,6 +118,15 @@ def revisar_tablas() -> tuple[dict, list[str]]:
             continue
         # Filas de la fecha más reciente: un campo falta si viene vacío en todas
         ult = df[f == f.max()]
+        if archivo == "interbancario.csv":
+            # Un día sin operaciones (monto vacío, '-' en el cuadro del BCB) no es un faltante:
+            # se revisa la última fecha que tuvo operaciones.
+            con_monto = df[df["monto_miles"].notna()]
+            if con_monto.empty:
+                faltan.append("interbancario.monto_miles (ninguna operación registrada)")
+                continue
+            fo = pd.to_datetime(con_monto[col], errors="coerce")
+            ult = con_monto[fo == fo.max()]
         for c in criticos:
             opciones = [x for x in c.split("|") if x in ult.columns]
             if not opciones or ult[opciones].isna().all().all():
@@ -125,11 +134,15 @@ def revisar_tablas() -> tuple[dict, list[str]]:
     return fechas, faltan
 
 
-def errores_validacion() -> list[str]:
+def lineas_validacion(nivel: str) -> list[str]:
     if not VALIDAR_TXT.exists():
         return []
     return [" ".join(l.split()) for l in VALIDAR_TXT.read_text(encoding="utf-8", errors="replace").splitlines()
-            if l.strip().startswith("ERROR")]
+            if l.strip().startswith(nivel)]
+
+
+def errores_validacion() -> list[str]:
+    return lineas_validacion("ERROR")
 
 
 def actualizar_registro() -> None:
@@ -236,6 +249,8 @@ def _fin(args: list[str], previo: dict) -> int:
         "campos_faltantes_o_nulos": faltan,
         "mensaje_error": ("; ".join(partes)[:500] or None) if partes else None,
         "detalle": {
+            # Avisos que no cambian el estado (p. ej. el BCB no publicó días nuevos)
+            "avisos": lineas_validacion("ADVERTENCIA"),
             "pasos": {p: ("ok" if c == 0 else f"error (código {c})") for p, c in pasos.items()},
             "fecha_mas_reciente_por_tabla": fechas,
         },
