@@ -179,6 +179,13 @@ millones de USD), `dep_banc_usd_mill` y `dep_nobanc_usd_mill` (depósitos), y
   los días atrasados se incorporan solos cuando aparecen. `bcb_tasas.py` anota en
   `data/tasas_publicacion.json` el último día publicado: si la base ya lo tiene, `validar.py`
   lo informa como aviso (atraso de la fuente) y no como error.
+- **Fechas imposibles en la tabla de vigencias del TCO:** el 01-01-2027 la tabla diaria del
+  reporte del TCO del BCB traía, después del «lunes 4 de enero de 2027», una fila «sábado 4 de
+  diciembre de 2027» (11,90), aunque ese reporte rige solo del 1 al 4 de enero. `bcb_tc.py`
+  descarta toda fila posterior a la vigencia del reporte y lo anota en el log, y `validar.py`
+  rechaza cualquier fecha de dato a más de 7 días en el futuro. Las fechas se leen siempre con
+  día, mes y año del texto; donde el BCB omite el año («24-Dic»), se toma el año más cercano a
+  la fecha del reporte, para que el paso de diciembre a enero no cambie de año.
 - **Días sin operaciones interbancarias:** el cuadro del BCB lista también días sin operaciones
   (incluso sábados), con «-» en todas las columnas; quedan como filas vacías en
   `interbancario.csv` y no cuentan como datos faltantes.

@@ -227,14 +227,18 @@ def fecha_txt(s: str) -> date | None:
 
 
 def fecha_corta(dd: str, mes: str, ref: date) -> date | None:
-    """'24-Dic' sin año: el año que deja la fecha justo antes del reporte."""
+    """'24-Dic' sin año: el año se toma de la fecha del reporte, eligiendo entre el año
+    anterior, el mismo y el siguiente el que deja la fecha más cerca del reporte. Así
+    '24-Dic' en un reporte del 04-01-2027 es 2026, y '04-Ene' en uno del 29-12-2026 es 2027."""
     if mes.lower() not in MES_ABR:
         return None
-    try:
-        f = date(ref.year, MES_ABR[mes.lower()], int(dd))
-    except ValueError:
-        return None
-    return f.replace(year=f.year - 1) if f > ref + timedelta(days=5) else f
+    candidatas = []
+    for a in (ref.year - 1, ref.year, ref.year + 1):
+        try:
+            candidatas.append(date(a, MES_ABR[mes.lower()], int(dd)))
+        except ValueError:
+            pass
+    return min(candidatas, key=lambda f: abs((f - ref).days)) if candidatas else None
 
 
 def parsear_oma(texto: str) -> dict[str, list[dict]]:

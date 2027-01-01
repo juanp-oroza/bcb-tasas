@@ -270,6 +270,27 @@ if (vt := leer("tc_bancos_vitrina")) is not None:
     frescura(vt, "tc_bancos_vitrina", "fecha_cotizacion", 5, "ADVERTENCIA")
 
 # --------------------------------------------------------------------------- #
+# Fechas imposibles: ninguna fecha de dato puede estar a más de 7 días en el futuro
+# (el TCO se publica a lo sumo para el fin de semana o feriado siguiente). Vencimientos de
+# reportos y vigencias hasta quedan fuera porque sí son fechas futuras legítimas.
+# --------------------------------------------------------------------------- #
+LIMITE_FUTURO = pd.Timestamp(HOY) + pd.Timedelta(days=7)
+for tabla, col in [("oma_diario", "fecha"), ("tasas_bcb", "fecha"), ("interbancario", "fecha_operacion"),
+                   ("reportos_bcb", "fecha_operacion"), ("subastas", "fecha_subasta"),
+                   ("oferta_subastas", "fecha_reporte"), ("estadisticas_mensual", "fecha"),
+                   ("estadisticas_diario", "fecha"), ("tc_cotizaciones", "fecha"), ("tc_monedas", "fecha"),
+                   ("tco_vigencia", "fecha"), ("tco_bancos", "fecha_corte"), ("tco_operaciones", "fecha_corte"),
+                   ("tc_bancos_vitrina", "fecha_cotizacion")]:
+    ruta = DATA / f"{tabla}.csv"
+    if not ruta.exists():
+        continue
+    fechas = pd.to_datetime(pd.read_csv(ruta, usecols=[col], low_memory=False)[col], errors="coerce")
+    futuras = fechas[fechas > LIMITE_FUTURO]
+    if len(futuras):
+        anotar("ERROR", tabla, f"{len(futuras)} fechas a más de 7 días en el futuro "
+                               f"(p. ej. {futuras.min().date()}); revisar el parseo o la fuente")
+
+# --------------------------------------------------------------------------- #
 # Resumen
 # --------------------------------------------------------------------------- #
 errores = [p for p in problemas if p[0] == "ERROR"]

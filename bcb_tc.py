@@ -306,16 +306,41 @@ def leer_reporte_tco(html: str) -> dict:
             "n_transacciones": int(n) if n is not None else None,
         })
 
-    serie = []
+    # Serie diaria. Cada fecha se lee con día, mes y año explícitos del texto
+    # ('lunes 4 de enero de 2027'), nunca con el año en curso. Una fila posterior al último
+    # día de vigencia del reporte no puede ser un TCO publicado: el 01-01-2027 la tabla del
+    # BCB traía 'sábado 4 de diciembre de 2027' después del 4 de enero. Esas filas se
+    # descartan y se informan.
+    serie, descartadas = [], []
     for tr in sopa.select("table.tco-daily-table tbody tr"):
         c = [_limpio(td.get_text()) for td in tr.find_all("td")]
         f = _fechas_texto(c[0]) if c else []
         if len(c) >= 2 and f:
-            serie.append({"fecha": f[0].isoformat(), "tc_oficial_bs_usd": _numero_bo(c[1])})
+            fila = {"fecha": f[0].isoformat(), "tc_oficial_bs_usd": _numero_bo(c[1])}
+            (descartadas if f[0] > hasta else serie).append(fila | {"texto": c[0]})
+    for d in descartadas:
+        print(f"TCO: se descarta la fila '{d['texto']}' ({d['fecha']}, {d['tc_oficial_bs_usd']}): "
+              f"es posterior a la vigencia del reporte ({hasta}); error en la tabla del BCB")
+    serie = [{k: v for k, v in f.items() if k != "texto"} for f in serie]
 
     if not bancos:
         raise ValueError("El reporte del TCO no trae la tabla de entidades")
     return {"bancos": bancos, "serie": serie}
+
+
+def limpiar_vigencia(vigencia: dict[str, dict], hasta: str) -> list[dict]:
+    """Quita de tco_vigencia las fechas posteriores al último día de vigencia publicado
+    (o a más de 7 días de hoy): no son TCO reales, sino errores de la fuente o de lectura.
+    Cada fila quitada queda anotada en el log."""
+    limite = min(hasta or "9999-12-31", (date.today() + timedelta(days=7)).isoformat())
+    buenas = []
+    for f, fila in vigencia.items():
+        if f > limite:
+            print(f"TCO vigencia: se quita la fila {f} ({fila.get('tc_oficial_bs_usd')}): fecha posterior "
+                  f"a la última vigencia publicada ({hasta}); error de la tabla del BCB, no es un dato real")
+        else:
+            buenas.append(fila)
+    return buenas
 
 
 def actualizar_reporte_tco(sesion: requests.Session) -> None:
@@ -324,7 +349,8 @@ def actualizar_reporte_tco(sesion: requests.Session) -> None:
     guardar_bancos(rep["bancos"])
     vigencia = {f["fecha"]: f for f in leer_csv(CSV_VIGENCIA)}
     vigencia.update({f["fecha"]: f for f in rep["serie"]})
-    guardar_csv(CSV_VIGENCIA, list(vigencia.values()), COLS_VIGENCIA, lambda f: f["fecha"])
+    guardar_csv(CSV_VIGENCIA, limpiar_vigencia(vigencia, rep["bancos"][0]["vigencia_hasta"]),
+                COLS_VIGENCIA, lambda f: f["fecha"])
     c = rep["bancos"][0]
     print(f"TCO: corte {c['fecha_corte']}, vigente del {c['vigencia_desde']} al {c['vigencia_hasta']}")
 

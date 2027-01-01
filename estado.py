@@ -110,6 +110,12 @@ def revisar_tablas() -> tuple[dict, list[str]]:
         if f is None or f.isna().all():
             faltan.append(f"{archivo}.{col}")
             continue
+        # Una fecha a más de 7 días en el futuro es un error (lo marca validar.py); no se
+        # informa como "dato más reciente".
+        f = f.where(f <= pd.Timestamp(datetime.now().date()) + pd.Timedelta(days=7))
+        if f.isna().all():
+            faltan.append(f"{archivo}.{col} (solo fechas futuras)")
+            continue
         fechas[archivo] = f.max().date().isoformat()
         if archivo == "tco_bancos.csv":           # el TCO del último corte
             ult = df[(f == f.max()) & (df["entidad"] == "TCO (MEDIANA PONDERADA)")]
